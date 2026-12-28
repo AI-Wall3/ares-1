@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Mars-Sprite-Galerie</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f6ebe1;
+      --muted: #c6b1a4;
+      --line: #55423b;
+      --surface: #211a19;
+      --copper: #f3a77e;
+      font-family: system-ui, sans-serif;
+      background: #171313;
+      color: var(--ink);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(1120px, 100% - 36px); margin: 0 auto; padding: 36px 0; }
+    header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+    header::before {
+      content: "";
+      width: 9px;
+      height: 28px;
+      flex: 0 0 auto;
+      background: var(--copper);
+      border-radius: 2px;
+      transform: skew(-12deg);
+    }
+    h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); letter-spacing: -.045em; margin: 0; }
+    form {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 1.4fr 1.7fr .7fr .55fr .55fr auto;
+      align-items: end;
+      gap: 10px;
+    }
+    label { display: grid; gap: 5px; font-size: .76rem; font-weight: 650; color: var(--muted); }
+    input, select, button, textarea {
+      font: inherit;
+      font-size: .88rem;
+      min-height: 38px;
+      padding: 6px 9px;
+      color: var(--ink);
+      background: #171313;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+    }
+    input, select { width: 100%; min-width: 0; }
+    .route-sides {
+      grid-column: 1 / -1;
+      min-width: 0;
+      margin: 0;
+      padding: 5px 9px 8px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+    }
+    .route-sides:not([hidden]) { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+    .route-sides legend { padding-inline: 3px; color: var(--muted); font-size: .76rem; font-weight: 650; }
+    .route-sides label { display: flex; align-items: center; }
+    .route-sides input { width: auto; min-height: 0; margin: 0; accent-color: var(--copper); }
+    button { cursor: pointer; font-weight: 680; white-space: nowrap; }
+    button.primary { color: #211512; background: var(--copper); border-color: transparent; padding-inline: 16px; }
+    button:hover { border-color: var(--copper); }
+    button.primary:hover { background: #ffc6a7; }
+    button:disabled { cursor: wait; opacity: .6; }
+    :focus-visible { outline: 2px solid #f8b38e; outline-offset: 3px; }
+    details {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+    summary { cursor: pointer; padding: 12px; color: var(--muted); font-size: .85rem; font-weight: 650; }
+    #recipe-form { border: 0; padding-top: 0; grid-template-columns: minmax(0, 1fr); align-items: start; }
+    .recipe-actions { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+    .recipe-actions label { flex: 1 1 220px; max-width: 360px; min-width: 0; }
+    textarea {
+      width: 100%;
+      min-width: 0;
+      resize: vertical;
+      font-family: ui-monospace, monospace;
+      font-size: .83rem;
+      line-height: 1.5;
+      tab-size: 2;
+    }
+    .recipe-footer { align-items: center; }
+    #recipe-status { margin: 0; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+    #recipe-status[data-error] { color: #ffac90; }
+    #status { color: var(--muted); font-size: .8rem; margin: 11px 2px; min-height: 1.3em; }
+    #status[data-error] { color: #ffac90; }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .gallery.single { grid-template-columns: minmax(0, 1fr); }
+    article { overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+    .stage {
+      display: grid;
+      place-items: center;
+      height: 216px;
+      padding: 15px;
+      background: radial-gradient(ellipse at 40% 45%, #985c47, #60392e 65%, #422a24);
+    }
+    .single .stage { height: clamp(235px, 65vh, 620px); padding: clamp(12px, 3vw, 32px); }
+    canvas { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; }
+    .info { min-height: 65px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 11px; }
+    h2 { margin: 0 0 2px; font-size: .94rem; line-height: 1.18; }
+    .size { color: var(--muted); font: .72rem ui-monospace, monospace; }
+    .traffic { color: var(--muted); font-size: .72rem; margin-top: 3px; }
+    .info button { min-height: 34px; font-size: .76rem; }
+    @media (max-width: 860px) {
+      form { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 505px) {
+      main { width: calc(100% - 24px); padding-top: 20px; }
+      form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gallery { grid-template-columns: minmax(0, 1fr); }
+      .stage { height: 202px; }
+    }
+  </style>
+  <script src="mars_asset_generator.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Mars-Sprite-Galerie</h1></header>
+    <form id="settings">
+      <label>Seed <input name="seed" value="ARES-1" autocomplete="off"></label>
+      <label>Archetyp
+        <select name="type">
+          <option value="all">Alle</option>
+        </select>
+      </label>
+      <label>Tier
+        <select name="tier">
+          <option value="1">1</option>
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+        </select>
+      </label>
+      <label>Breite <input name="width" type="number" value="3" min="1" max="24" required></label>
+      <label>Tiefe <input name="height" type="number" value="2" min="1" max="24" required></label>
+      <button class="primary" type="submit">Rendern</button>
+      <fieldset id="route-sides" class="route-sides" hidden>
+        <legend>Rasteranschlüsse</legend>
+        <label><input type="checkbox" name="connections" value="north"> Nord</label>
+        <label><input type="checkbox" name="connections" value="east"> Ost</label>
+        <label><input type="checkbox" name="connections" value="south"> Süd</label>
+        <label><input type="checkbox" name="connections" value="west"> West</label>
+      </fieldset>
+    </form>
+    <details id="recipe-editor">
+      <summary>Archetyp-Rezept bearbeiten</summary>
+      <form id="recipe-form">
+        <div class="recipe-actions">
+          <label>Rezept
+            <select name="example" aria-label="Registriertes Rezept"></select>
+          </label>
+          <button type="button" id="load-recipe">JSON laden</button>
+        </div>
+        <label>Rezept-JSON
+          <textarea name="json" rows="11" spellcheck="false" required></textarea>
+        </label>
+        <div class="recipe-actions recipe-footer">
+          <button class="primary" type="submit">Registrieren und rendern</button>
+          <p id="recipe-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </details>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="gallery" class="gallery" aria-label="Gerenderte Sprites"></section>
+  </main>
+  <script>
+    "use strict";
+
+    const form = document.querySelector("#settings");
+    const status = document.querySelector("#status");
+    const gallery = document.querySelector("#gallery");
+    const recipeForm = document.querySelector("#recipe-form");
+    const recipeStatus = document.querySelector("#recipe-status");
+    const routeSides = document.querySelector("#route-sides");
+    const sideInputs = Array.from(routeSides.querySelectorAll("input"));
+    const sideLabels = { north: "N", east: "O", south: "S", west: "W" };
+    const topologyLabels = { end: "Endstück", straight: "Gerade", corner: "Kurve", tee: "T-Abzweig", cross: "Kreuzung" };
+    const trafficLabels = { rover: "Rover", freight: "Fracht", pedestrian: "Fußverkehr",
+      "landing-service": "Landefeldbetrieb", pressurized: "Druckverbindung" };
+
+    function syncRoute() {
+      const route = window.MarsAssetGenerator.getBlueprint(form.elements.type.value)?.route;
+      routeSides.hidden = !route;
+      for (const input of sideInputs) {
+        input.disabled = !route;
+        input.checked = route?.connections.includes(input.value) ?? false;
+      }
+      validateRoute();
+    }
+
+    function validateRoute() {
+      const hasConnection = routeSides.hidden || sideInputs.some(input => input.checked);
+      sideInputs[0].setCustomValidity(hasConnection ? "" : "Mindestens einen Rasteranschluss auswählen.");
+    }
+
+    function refreshChoices(type, recipe) {
+      const entries = window.MarsAssetGenerator.listArchetypes();
+      form.elements.type.replaceChildren(new Option("Alle", "all"),
+        ...entries.map(entry => new Option(entry.label, entry.id)));
+      form.elements.type.value = type;
+      recipeForm.elements.example.replaceChildren(...entries.filter(entry => entry.hasBlueprint)
+        .map(entry => new Option(entry.label, entry.id)));
+      recipeForm.elements.example.value = recipe;
+      syncRoute();
+    }
+
+    function loadRecipe() {
+      const blueprint = window.MarsAssetGenerator.getBlueprint(recipeForm.elements.example.value);
+      recipeForm.elements.json.value = JSON.stringify(blueprint, null, 2);
+      recipeStatus.textContent = "";
+      recipeStatus.removeAttribute("data-error");
+    }
+
+    function applyRecipe(event) {
+      event.preventDefault();
+      if (!form.elements.width.reportValidity() || !form.elements.height.reportValidity()) return;
+      try {
+        const id = window.MarsAssetGenerator.registerBlueprint(recipeForm.elements.json.value);
+        refreshChoices(id, id);
+        recipeStatus.textContent = "Rezept registriert.";
+        recipeStatus.removeAttribute("data-error");
+        render();
+      } catch (error) {
+        recipeStatus.textContent = error.message;
+        recipeStatus.setAttribute("data-error", "");
+      }
+    }
+
+    function showStatus(message, error = false) {
+      status.textContent = message;
+      status.toggleAttribute("data-error", error);
+    }
+
+    function spriteCard(api, { id: type, label: name }, spec, sprite) {
+      const card = document.createElement("article");
+      card.innerHTML = '<div class="stage"></div><div class="info"><div><h2></h2>' +
+        '<div class="size"></div></div><button type="button">PNG laden</button></div>';
+      const canvas = document.createElement("canvas");
+      canvas.width = sprite.canvas.width;
+      canvas.height = sprite.canvas.height;
+      canvas.setAttribute("role", "img");
+      canvas.setAttribute("aria-label", name);
+      canvas.getContext("2d").drawImage(sprite.canvas, 0, 0);
+      card.querySelector(".stage").append(canvas);
+      card.querySelector("h2").textContent = name;
+      const route = sprite.route;
+      const sides = route?.connections.map(side => sideLabels[side]).join("");
+      const dimensions = `${canvas.width} × ${canvas.height} px`;
+      const size = card.querySelector(".size");
+      size.textContent = route ? `${dimensions} · ${topologyLabels[route.topology]} ${sides}` : dimensions;
+      if (route) {
+        const traffic = document.createElement("div");
+        traffic.className = "traffic";
+        traffic.textContent = route.traffic.map(kind => trafficLabels[kind]).join(" · ");
+        size.after(traffic);
+      }
+      const button = card.querySelector("button");
+      button.setAttribute("aria-label", `PNG laden – ${name}`);
+      button.addEventListener("click", async () => {
+        button.disabled = true;
+        try {
+          const blob = await api.toPNG(sprite);
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          const seed = spec.seed.trim().replace(/[^a-z0-9_-]+/gi, "-").slice(0, 52) || "seed";
+          link.href = url;
+          const suffix = route ? `-${sides.toLowerCase()}` : "";
+          link.download = `mars-${type}-${seed}-${spec.width}x${spec.height}-t${spec.tier}${suffix}.png`;
+          document.body.append(link);
+          link.click();
+          link.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 30000);
+          showStatus(`Download gestartet · ${link.download}`);
+        } catch (error) {
+          showStatus(`PNG-Export fehlgeschlagen. ${error.message}`, true);
+        } finally {
+          button.disabled = false;
+        }
+      });
+      return card;
+    }
+
+    function render() {
+      try {
+        const api = window.MarsAssetGenerator;
+        if (!api) throw new Error("mars_asset_generator.js konnte nicht geladen werden.");
+        const fields = new FormData(form);
+        const choice = fields.get("type");
+        const entries = api.listArchetypes().filter(entry => choice === "all" || entry.id === choice);
+        const spec = {
+          seed: fields.get("seed"), width: Number(fields.get("width")),
+          height: Number(fields.get("height")), tier: Number(fields.get("tier"))
+        };
+        if (!routeSides.hidden) spec.connections = fields.getAll("connections");
+        const next = document.createDocumentFragment();
+        for (const entry of entries) {
+          next.append(spriteCard(api, entry, spec, api.generateModuleSprite({ ...spec, type: entry.id })));
+        }
+        gallery.classList.toggle("single", entries.length === 1);
+        gallery.replaceChildren(next);
+        showStatus(`${entries.length} ${entries.length === 1 ? "Sprite" : "Sprites"} · ${spec.width} × ${spec.height} Raster · Tier ${spec.tier}`);
+      } catch (error) {
+        gallery.replaceChildren();
+        showStatus(error.message, true);
+      }
+    }
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      render();
+    });
+    form.elements.type.addEventListener("change", syncRoute);
+    routeSides.addEventListener("change", validateRoute);
+    recipeForm.addEventListener("submit", applyRecipe);
+    document.querySelector("#load-recipe").addEventListener("click", loadRecipe);
+    window.addEventListener("DOMContentLoaded", () => {
+      if (window.MarsAssetGenerator) {
+        refreshChoices("all", "library");
+        loadRecipe();
+      }
+      render();
+    });
+  </script>
+</body>
+</html>

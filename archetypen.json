@@ -1,0 +1,271 @@
+[
+  {
+    "id": "habitat",
+    "label": "Habitat-Kuppel",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "greenhouse",
+    "label": "Gewächshaus",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "isru",
+    "label": "ISRU-Raffinerie",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "solar",
+    "label": "Solar-Array",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "workshop",
+    "label": "Werkstatt",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "command",
+    "label": "Kommandozentrale",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "terrain",
+    "label": "Mars-Terrain",
+    "version": 1,
+    "hasBlueprint": false
+  },
+  {
+    "id": "library",
+    "label": "Bibliothek · Wissensarchiv",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "production",
+    "label": "Produktionsanlage · Fertigungswerk",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "compute-core",
+    "label": "Rechenkern",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "robot-depot",
+    "label": "Roboterdepot",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "relay-station",
+    "label": "Relaisstation",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "ore-processing",
+    "label": "Erzaufbereitung",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "research-lab",
+    "label": "Forschungslabor",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "fission-power",
+    "label": "Kernreaktor · Fission Surface Power",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "propellant-plant",
+    "label": "Treibstoffproduktion",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "landing-pad",
+    "label": "Landeplatz",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "approach",
+      "connections": [
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "logistics-hub",
+    "label": "Logistikzentrum",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "cargo",
+      "connections": [
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "airlock-module",
+    "label": "Druckschleuse",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "plates",
+      "connections": [
+        "east",
+        "west"
+      ]
+    }
+  },
+  {
+    "id": "radiation-shelter",
+    "label": "Strahlungsschutzraum",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "rover-depot",
+    "label": "Garage · Rover-Depot",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "regolith",
+      "connections": [
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "regolith-processing",
+    "label": "Regolith-Verarbeitung",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "ice-mining",
+    "label": "Eisbergbau",
+    "version": 1,
+    "hasBlueprint": true
+  },
+  {
+    "id": "agri-sector",
+    "label": "Agrarsektor · Gewächshausverbund",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "grating",
+      "connections": [
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "regolith-track",
+    "label": "Piste · Verdichteter Regolith",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "regolith",
+      "connections": [
+        "north",
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "plate-walkway",
+    "label": "Plattenweg",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "plates",
+      "connections": [
+        "north",
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "grate-walkway",
+    "label": "Gittersteg",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "grating",
+      "connections": [
+        "east",
+        "west"
+      ]
+    }
+  },
+  {
+    "id": "landing-access",
+    "label": "Landefeld-Zufahrt",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "approach",
+      "connections": [
+        "north",
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "guidance-route",
+    "label": "Leitweg · Markierungen und Baken",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "guidance",
+      "connections": [
+        "north",
+        "east",
+        "south"
+      ]
+    }
+  },
+  {
+    "id": "pressure-tube",
+    "label": "Drucktunnel · Verbindungsröhre",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "tube",
+      "connections": [
+        "east",
+        "west"
+      ]
+    }
+  },
+  {
+    "id": "cargo-route",
+    "label": "Logistikweg · Frachtkorridor",
+    "version": 1,
+    "hasBlueprint": true,
+    "route": {
+      "style": "cargo",
+      "connections": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    }
+  }
+]

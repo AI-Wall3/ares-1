@@ -1,0 +1,87 @@
+{
+ "zweck": "Forschungserbe als Hypothesen für LABDEV/DUO – keine Fakten, am Weltzustand prüfen",
+ "stand": {
+  "runden": 894,
+  "letzte_runde": 960
+ },
+ "phasen": {
+  "CHECK_B": 238,
+  "HYP_A": 234,
+  "MODEL_A": 223,
+  "VERIFY_B": 199
+ },
+ "artefakte": {
+  "hypothesen": 234,
+  "gegenpruefungen": 238,
+  "modelle": 223,
+  "gegenrechnungen": 199
+ },
+ "urteile": {
+  "widerlegt": 86,
+  "akzeptiert": 38,
+  "präzisiert": 15
+ },
+ "top_themen": [
+  {
+   "thema": "Validierung",
+   "treffer": 402
+  },
+  {
+   "thema": "Krisen-Schwelle CSI",
+   "treffer": 309
+  },
+  {
+   "thema": "Ressourcenabbau",
+   "treffer": 116
+  },
+  {
+   "thema": "geschlossenes System",
+   "treffer": 105
+  },
+  {
+   "thema": "Arbeitsteilung",
+   "treffer": 55
+  }
+ ],
+ "invarianten": [
+  {
+   "name": "CSI-Krisenband",
+   "treffer": 75,
+   "hypothese": "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen."
+  },
+  {
+   "name": "Zeitabhängiger Abbau",
+   "treffer": 4,
+   "hypothese": "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz."
+  },
+  {
+   "name": "Arbeitsteilung",
+   "treffer": 59,
+   "hypothese": "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass."
+  },
+  {
+   "name": "Individuelle Kompensation",
+   "treffer": 18,
+   "hypothese": "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt."
+  },
+  {
+   "name": "Geschlossene Bilanz",
+   "treffer": 9,
+   "hypothese": "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+  }
+ ],
+ "lessons": [
+  "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen.",
+  "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz.",
+  "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass.",
+  "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt.",
+  "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+ ],
+ "stagnation": {
+  "befund": "Forschung produziert Formeln, aber seit runde 9 keine neue Labor-Version",
+  "lab_versionen": 9,
+  "hinweis": "LABDEV soll echten Fortschritt (Areal/Asset/Hash) liefern, nicht nur neue Formeln"
+ },
+ "fakten": false,
+ "hypothesen": true
+}

@@ -1,0 +1,290 @@
+{
+ "v": 2,
+ "sol": 2,
+ "seed": 2026,
+ "tokenVersion": "warm-colonial-1",
+ "worldHash": "12ccbec7",
+ "map": {
+  "w": 92,
+  "h": 47
+ },
+ "active": [
+  {
+   "id": "postbox3",
+   "version": 1,
+   "activatedSol": 2,
+   "hash": "89a895d0",
+   "draw": [],
+   "snapshot": {
+    "map": {
+     "w": 88,
+     "h": 47
+    },
+    "theme": {
+     "palette": "warm-colonial",
+     "terrain": "#6b4430",
+     "road": "#b79a78",
+     "label": "#2a1e16",
+     "font": "bold 10px sans-serif"
+    },
+    "modules": [
+     {
+      "id": "hab",
+      "n": "Habitat",
+      "x": 34,
+      "y": 18,
+      "w": 12,
+      "h": 9,
+      "c": "#b98a62",
+      "label": 1
+     },
+     {
+      "id": "gh",
+      "n": "Gewächshaus",
+      "x": 8,
+      "y": 6,
+      "w": 14,
+      "h": 8,
+      "c": "#8fa86b",
+      "label": 1
+     },
+     {
+      "id": "isru",
+      "n": "ISRU-Anlage",
+      "x": 58,
+      "y": 6,
+      "w": 13,
+      "h": 8,
+      "c": "#9baec4",
+      "label": 1
+     },
+     {
+      "id": "sol",
+      "n": "Solarfeld",
+      "x": 8,
+      "y": 30,
+      "w": 16,
+      "h": 9,
+      "c": "#d9a441",
+      "label": 1
+     },
+     {
+      "id": "fab",
+      "n": "Fabrik",
+      "x": 56,
+      "y": 31,
+      "w": 14,
+      "h": 8,
+      "c": "#c4774c",
+      "label": 1
+     },
+     {
+      "id": "lab",
+      "n": "Labor",
+      "x": 34,
+      "y": 5,
+      "w": 12,
+      "h": 7,
+      "c": "#a98ba6",
+      "label": 1
+     },
+     {
+      "id": "med",
+      "n": "Klinik",
+      "x": 20,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#c88c80",
+      "label": 1
+     },
+     {
+      "id": "gov",
+      "n": "Rat",
+      "x": 52,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#e8a33d",
+      "label": 1
+     },
+     {
+      "id": "pad",
+      "n": "Landepad",
+      "x": 34,
+      "y": 33,
+      "w": 12,
+      "h": 8,
+      "c": "#cfc0ae",
+      "label": 1
+     }
+    ],
+    "roads": [
+     [
+      "hab",
+      "gh"
+     ],
+     [
+      "hab",
+      "isru"
+     ],
+     [
+      "hab",
+      "sol"
+     ],
+     [
+      "hab",
+      "fab"
+     ],
+     [
+      "hab",
+      "lab"
+     ],
+     [
+      "hab",
+      "med"
+     ],
+     [
+      "hab",
+      "gov"
+     ],
+     [
+      "hab",
+      "pad"
+     ]
+    ],
+    "networks": [],
+    "decor": [],
+    "zones": [],
+    "terrainPatches": [],
+    "assets": {
+     "buildings": {
+      "proc_house": {
+       "id": "proc_house",
+       "kind": "buildings",
+       "proc": "house",
+       "svg": null,
+       "w": 48,
+       "h": 48,
+       "colors": null,
+       "note": "prozedurales Haus",
+       "sol": 1
+      }
+     },
+     "props": {
+      "proc_tree": {
+       "id": "proc_tree",
+       "kind": "props",
+       "proc": "tree",
+       "svg": null,
+       "w": 32,
+       "h": 40,
+       "colors": null,
+       "note": "Baum",
+       "sol": 1
+      },
+      "proc_fence": {
+       "id": "proc_fence",
+       "kind": "props",
+       "proc": "fence",
+       "svg": null,
+       "w": 40,
+       "h": 16,
+       "colors": null,
+       "note": "Zaun",
+       "sol": 1
+      },
+      "proc_crop": {
+       "id": "proc_crop",
+       "kind": "props",
+       "proc": "crop",
+       "svg": null,
+       "w": 36,
+       "h": 36,
+       "colors": null,
+       "note": "Beet",
+       "sol": 1
+      },
+      "proc_rock": {
+       "id": "proc_rock",
+       "kind": "props",
+       "proc": "rock",
+       "svg": null,
+       "w": 20,
+       "h": 16,
+       "colors": null,
+       "note": "Fels",
+       "sol": 1
+      },
+      "proc_beacon": {
+       "id": "proc_beacon",
+       "kind": "props",
+       "proc": "beacon",
+       "svg": null,
+       "w": 16,
+       "h": 28,
+       "colors": null,
+       "note": "Bake",
+       "sol": 1
+      }
+     },
+     "tiles": {},
+     "styleGuide": {
+      "bg": "#12100e",
+      "panel": "#221d18",
+      "line": "#3a3128",
+      "text": "#f2e8dc",
+      "muted": "#b6a895",
+      "accent": "#e8a33d",
+      "warn": "#c86b3c",
+      "danger": "#c4553b",
+      "exe": "#8fa876",
+      "arc": "#7fa6c4",
+      "night": "#1c2033",
+      "draft": "#c9bca8",
+      "terrain": "#6b4430",
+      "road": "#b79a78",
+      "label": "#2a1e16"
+     }
+    },
+    "version": 1
+   }
+  }
+ ],
+ "history": [
+  {
+   "sol": 2,
+   "type": "deploy",
+   "id": "postbox3",
+   "version": 1,
+   "diff": 1,
+   "hash": "12ccbec7",
+   "visual": 1
+  },
+  {
+   "sol": 3,
+   "type": "deploy",
+   "id": "postbox2",
+   "version": 1,
+   "diff": 3,
+   "hash": "588f0a86",
+   "visual": 2
+  },
+  {
+   "sol": 2,
+   "type": "deploy",
+   "id": "postbox1",
+   "version": 1,
+   "diff": 1,
+   "hash": "5019e9cd",
+   "visual": 1
+  }
+ ],
+ "lessons": [
+  "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen.",
+  "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz.",
+  "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass.",
+  "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt.",
+  "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+ ]
+}

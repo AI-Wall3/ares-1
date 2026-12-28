@@ -1,0 +1,25 @@
+{
+  "workerStarts": 6,
+  "simultaneousDistinctProcesses": true,
+  "localStopAtMin": 0,
+  "isolatedAt48Min": true,
+  "earliestEarthReplyMin": 54,
+  "peerCrashBlocksCommit": true,
+  "localVoteSurvivesRestart": true,
+  "delayedCommitDelivered": true,
+  "rejected": [
+    "early_earth_reply",
+    "wrong_local_evidence",
+    "stale_revision",
+    "missing_peer",
+    "mismatched_signature",
+    "duplicate_signer",
+    "unconfirmed_commit",
+    "previous_incident"
+  ],
+  "duplicateCommitIdempotent": true,
+  "debitAfterBothAndRestartKg": [
+    30,
+    0
+  ]
+}

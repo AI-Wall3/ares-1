@@ -1,0 +1,133 @@
+{
+  "ticket": "S1/Baumeister-Postkasten/Ingrid Cohen",
+  "artifact": "duo_data/gov_redesign_s1.json",
+  "map": {
+    "w": 80,
+    "h": 45
+  },
+  "target": {
+    "gov": {
+      "id": "gov",
+      "n": "Rat / Entscheidungszentrum",
+      "c": "#e8a33d",
+      "assetId": "asset_gov_command"
+    },
+    "zone": {
+      "id": "ratsplatz",
+      "n": "Ratsplatz",
+      "x": 46,
+      "y": 20,
+      "w": 6,
+      "h": 5,
+      "kind": "plaza"
+    },
+    "asset": {
+      "id": "asset_gov_command",
+      "kind": "building",
+      "proc": "house",
+      "w": 8,
+      "h": 7,
+      "colors": [
+        "#e8a33d",
+        "#c9bca8",
+        "#2a1e16"
+      ]
+    }
+  },
+  "actions": [
+    {
+      "type": "recolor_module",
+      "id": "gov",
+      "c": "#e8a33d",
+      "n": "Rat / Entscheidungszentrum"
+    },
+    {
+      "type": "applyModuleSpec",
+      "id": "gov",
+      "tier": 2,
+      "generatorType": "command"
+    },
+    {
+      "type": "register_asset",
+      "id": "asset_gov_command",
+      "kind": "building",
+      "proc": "house",
+      "w": 8,
+      "h": 7,
+      "colors": [
+        "#e8a33d",
+        "#c9bca8",
+        "#2a1e16"
+      ]
+    },
+    {
+      "type": "setModuleAsset",
+      "id": "gov",
+      "assetId": "asset_gov_command"
+    },
+    {
+      "type": "define_zone",
+      "id": "ratsplatz",
+      "n": "Ratsplatz",
+      "x": 46,
+      "y": 20,
+      "w": 6,
+      "h": 5,
+      "kind": "plaza"
+    },
+    {
+      "type": "add_decor",
+      "kind": "beacon",
+      "x": 46,
+      "y": 20,
+      "r": 1,
+      "c": "#e8a33d"
+    },
+    {
+      "type": "add_decor",
+      "kind": "beacon",
+      "x": 51,
+      "y": 20,
+      "r": 1,
+      "c": "#e8a33d"
+    },
+    {
+      "type": "add_decor",
+      "kind": "beacon",
+      "x": 46,
+      "y": 24,
+      "r": 1,
+      "c": "#c9bca8"
+    },
+    {
+      "type": "add_decor",
+      "kind": "beacon",
+      "x": 51,
+      "y": 24,
+      "r": 1,
+      "c": "#c9bca8"
+    },
+    {
+      "type": "scatter_decor",
+      "kind": "path",
+      "n": 6,
+      "x": 46,
+      "y": 20,
+      "w": 6,
+      "h": 5
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "bounds": "ok",
+    "collisions": [],
+    "road_to_hab": true,
+    "zone_clear": true,
+    "errors": [],
+    "actions_count": 10,
+    "bounds_errors": [],
+    "zone_colliders": [],
+    "road_existed": true,
+    "gov_found": true
+  }
+}

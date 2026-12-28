@@ -1,0 +1,10 @@
+# Ares1 Gegenprüfung 76
+## Prüfpunkte
+- **Schnittstellenrealität**: start_ares1.ps1 und duo_server.py erkennen autonome Krisen ausschließlich bei `puffer < -R`. Der Bereich `[-R, CRITICAL_THRESHOLD)` löst keine Krise aus.
+- **Hypothese-Konflikt**: Entwickler-A-01 definiert für den Bereich `[-R, CRITICAL_THRESHOLD)` eine 'Automatische_Aufgaben_Priorisierung', was impliziert, dass das System hier aktiv reagiert. Dies steht im Widerspruch zur Beobachtung, dass Werte wie P=-4.0 (im Warnbereich) keine Krise auslösen und keine automatische Prioritätsänderung durch den Agenten ausgelöst wird.
+- **Zustandssplitter-Risiko**: Die Annahme einer automatischen Priorisierung in diesem Bereich führt zu einem logischen Widerspruch: Der Agent erwartet eine Aktion, das System aber nicht als 'Krise' klassifiziert. Dies erzeugt einen tödlichen Zustandssplitter zwischen erwarteter und tatsächlicher Systemreaktion.
+- **Ressourcen & Arbeitsteilung**: Die Hypothese unterstellt eine aktive Ressourcenzuteilung im Warnbereich, während die Schnittstellenrealität nur passive Überwachung erlaubt. Eine automatische Priorisierung würde die Ressourcenallokation logisch verzerren.
+## Urteil
+GEGENHYPOTHESE: Die Definition der 'Automatischen_Aufgaben_Priorisierung' für den Bereich `[-R, CRITICAL_THRESHOLD)` ist inkonsistent mit den Schnittstellen von start_ares1.ps1 und duo_server.py. Autonome Krisen treten nur bei `puffer < -R` auf; im Warnbereich muss keine automatische Prioritätsänderung durch den Agenten erfolgen, um den Zustandssplitter zu vermeiden.
+## Korrektur
+Die Regel 'Automatische_Aufgaben_Priorisierung' ist ungültig für den Bereich `[-R, CRITICAL_THRESHOLD)`. Die korrekte Logik besagt: Nur wenn `puffer < -R` wird eine autonome Krise erkannt. Im Warnbereich `[-R, CRITICAL_THRESHOLD)` erfolgt keine automatische Prioritätsänderung durch den Agenten, da dies die Schnittstellenrealität und die Definition der autonomen Krisen verletzt.

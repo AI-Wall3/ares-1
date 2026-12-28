@@ -1,0 +1,212 @@
+{
+  "ticket": "S1/Dario Solberg: Solarmodule",
+  "artifact": "duo_data/sol_expansion_s1.json",
+  "map": {
+    "w": 80,
+    "h": 45
+  },
+  "actions": [
+    {
+      "type": "upsert_module",
+      "id": "sol2",
+      "n": "Solarfeld Ost",
+      "x": 26,
+      "y": 30,
+      "w": 8,
+      "h": 5,
+      "c": "#d9a441"
+    },
+    {
+      "type": "set_roads",
+      "add": [
+        {
+          "from": "sol2",
+          "to": "hab"
+        }
+      ]
+    },
+    {
+      "type": "upsert_module",
+      "id": "sol3",
+      "n": "Solarfeld Nordost",
+      "x": 60,
+      "y": 24,
+      "w": 8,
+      "h": 5,
+      "c": "#d9a441"
+    },
+    {
+      "type": "set_roads",
+      "add": [
+        {
+          "from": "sol3",
+          "to": "hab"
+        }
+      ]
+    }
+  ],
+  "expected_effect": {
+    "summary": "Erhoehte Solarreserve/Redundanz bei Staubsturm oder Ausfall; Pufferkapazitaet steigt.",
+    "current_power_sim_pct": 100,
+    "model_status": "erfunden/nochnichtbestätigt, im Simulationsmodell zu verifizieren",
+    "new_modules": [
+      "sol2",
+      "sol3"
+    ]
+  },
+  "validation": {
+    "Kollisionen": 0,
+    "Bounds": "ok",
+    "Roads": "ok",
+    "collisions": 0,
+    "collision_pairs": [],
+    "bounds_ok": true,
+    "roads_ok": true,
+    "roads_targets_exist": true,
+    "roads_shape_ok": true,
+    "new_module_count": 2,
+    "errors": [],
+    "ok": true,
+    "report": "Kollisionen=0, Bounds=ok, Roads=ok"
+  },
+  "placements": [
+    {
+      "id": "sol2",
+      "requested": {
+        "x": 26,
+        "y": 30,
+        "w": 8,
+        "h": 5,
+        "min_x": 26,
+        "min_y": 28
+      },
+      "attempts_logged": [
+        {
+          "x": 26,
+          "y": 30,
+          "bounds": true,
+          "colliders": []
+        }
+      ],
+      "status": "ok",
+      "placed": {
+        "id": "sol2",
+        "n": "Solarfeld Ost",
+        "x": 26,
+        "y": 30,
+        "w": 8,
+        "h": 5,
+        "c": "#d9a441"
+      }
+    },
+    {
+      "id": "sol3",
+      "requested": {
+        "x": 50,
+        "y": 24,
+        "w": 8,
+        "h": 5,
+        "min_x": 50,
+        "min_y": 24
+      },
+      "attempts_logged": [
+        {
+          "x": 50,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 51,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 52,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 53,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 54,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 55,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 56,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 57,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 58,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 59,
+          "y": 24,
+          "bounds": true,
+          "colliders": [
+            "gov"
+          ]
+        },
+        {
+          "x": 60,
+          "y": 24,
+          "bounds": true,
+          "colliders": []
+        }
+      ],
+      "status": "ok",
+      "placed": {
+        "id": "sol3",
+        "n": "Solarfeld Nordost",
+        "x": 60,
+        "y": 24,
+        "w": 8,
+        "h": 5,
+        "c": "#d9a441"
+      }
+    }
+  ]
+}

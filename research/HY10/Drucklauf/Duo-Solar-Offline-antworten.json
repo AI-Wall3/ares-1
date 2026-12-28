@@ -1,0 +1,1195 @@
+{
+  "product": "ARES-1 HY10",
+  "schemaVersion": 1,
+  "counts": {
+    "laufbelegt": 0,
+    "teilbelegt": 9,
+    "nachweis_erforderlich": 69
+  },
+  "answers": [
+    {
+      "id": "A1",
+      "title": "Primärer und sekundärer Landepunkt mit Höhenprofil und Gefälle",
+      "derived": false,
+      "verification": "Zwei Standortdatensätze mit Koordinaten, Höhenraster, Neigungsstatistik und Auflösung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zwei Standortdatensätze mit Koordinaten, Höhenraster, Neigungsstatistik und Auflösung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A2",
+      "title": "Zusammensetzung, Perchlorat und Korngrößen des Regoliths",
+      "derived": false,
+      "verification": "Standortgebundene Probenserie mit Mineralogie, Perchlorat-Massenanteil und Korngrößenverteilung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Standortgebundene Probenserie mit Mineralogie, Perchlorat-Massenanteil und Korngrößenverteilung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A3",
+      "title": "Wassereis: Tiefe, Volumen und Zugänglichkeit",
+      "derived": false,
+      "verification": "Radarprofile und unabhängige Tiefenkalibrierung mit Eismächtigkeit, Volumenunsicherheit und Abbaubarkeit zusammenführen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Radarprofile und unabhängige Tiefenkalibrierung mit Eismächtigkeit, Volumenunsicherheit und Abbaubarkeit zusammenführen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A4",
+      "title": "Ressourcenkarte von Metallen, Silikaten und Sulfaten",
+      "derived": false,
+      "verification": "Rasterkarten für Metalle, Silikate und Sulfate mit Probennachweisen, Gehalten und Abbaugrenzen registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rasterkarten für Metalle, Silikate und Sulfate mit Probennachweisen, Gehalten und Abbaugrenzen registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A5",
+      "title": "Staub, Strahlung und UV im Jahresverlauf",
+      "derived": false,
+      "verification": "Marsjahresreihe für Stauboptik, UV-Fluss und GCR mit Datenlücken und Kalibrierung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Marsjahresreihe für Stauboptik, UV-Fluss und GCR mit Datenlücken und Kalibrierung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A6",
+      "title": "PHITS-/Geant4-Transport pro Habitat, Solarminimum und -maximum, Sekundärneutronen",
+      "derived": false,
+      "verification": "Pro Geometrie geprüfte PHITS- oder Geant4-Läufe für GCR-Minimum, GCR-Maximum, SEP und Neutronen mit Dosisgrößen, Unsicherheit und Geometriehash importieren.",
+      "status": "teilbelegt",
+      "specification": "regolith: 3 m · 1.600 kg/m³ · 480 g/cm² · Belegung gesperrt / basalt-tube: 5 m · 2.850 kg/m³ · 1.425 g/cm² · Belegung gesperrt.",
+      "evidence": "radiation · modellierte Geometrie, Berechnung aus angenommener Dicke und Dichte.",
+      "risk": "Standortspezifischer Nachweis für effektive Dosis und Sekundärneutronen erforderlich.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "A7",
+      "title": "Ergänzung 1 · SEP-Schutz und Ereignisnachweis",
+      "derived": true,
+      "verification": "SEP-Ereignisspektren, Schutzraumdosis und gemessene Zeiten bis zur Schutzbelegung zusammenführen.",
+      "status": "nachweis_erforderlich",
+      "specification": "SEP-Ereignisspektren, Schutzraumdosis und gemessene Zeiten bis zur Schutzbelegung zusammenführen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A8",
+      "title": "Ergänzung 1 · Persönliches Dosisbudget und Glas",
+      "derived": true,
+      "verification": "Dosis je Aufenthaltszone und Person integrieren und Öffnungen bzw. Verglasung in der Transportgeometrie miterfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Dosis je Aufenthaltszone und Person integrieren und Öffnungen bzw. Verglasung in der Transportgeometrie miterfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A9",
+      "title": "Ergänzung 1 · Abnahme von Geometrie, Transport und Besatzungsexposition",
+      "derived": true,
+      "verification": "Geometrie, Strahlungstransport und unabhängige Freigabe auf dieselbe Habitatversion binden.",
+      "status": "teilbelegt",
+      "specification": "2 von 2 Geometrien für Belegung gesperrt.",
+      "evidence": "radiation[].allow · Freigabestatus der Habitatkonfigurationen.",
+      "risk": "Standortspezifischer Transport und externe Freigabe müssen dieselbe Geometrie referenzieren.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "B10",
+      "title": "Stückzahlen und Klassen",
+      "derived": false,
+      "verification": "Robotereinheiten nach Klasse, Anzahl, Serienkennung, Auftrag und Verfügbarkeit inventarisieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Robotereinheiten nach Klasse, Anzahl, Serienkennung, Auftrag und Verfügbarkeit inventarisieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B11",
+      "title": "Leistung, Akkus, Ladezyklen und Redundanz",
+      "derived": false,
+      "verification": "Pro Einheit Leistungsaufnahme, Akkukapazität, Ladeereignisse und Ausfallreserve erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Einheit Leistungsaufnahme, Akkukapazität, Ladeereignisse und Ausfallreserve erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B12",
+      "title": "Autonomie pro Klasse",
+      "derived": false,
+      "verification": "Pro Klasse zulässige autonome Aktionen, Zeitgrenzen und sichere Zustände gegen Störläufe testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Klasse zulässige autonome Aktionen, Zeitgrenzen und sichere Zustände gegen Störläufe testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B13",
+      "title": "Mesh, Latenz, Bandbreite und Ausfälle",
+      "derived": false,
+      "verification": "Mesh-Topologie und Zeitstempel je Hop erfassen. Durchsatz, Paketverlust und Partition im Lauf messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Mesh-Topologie und Zeitstempel je Hop erfassen. Durchsatz, Paketverlust und Partition im Lauf messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B14",
+      "title": "Selbstreparatur und Grenzen der Reproduktion",
+      "derived": false,
+      "verification": "Austauschbare Baugruppen, Bestandsverbrauch und Wiederinbetriebnahme für Reparaturen erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Austauschbare Baugruppen, Bestandsverbrauch und Wiederinbetriebnahme für Reparaturen erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B15",
+      "title": "Bioburden-Anforderung je Rover",
+      "derived": false,
+      "verification": "Roverkontaktflächen und gemessene Sporenlast mit Flächeneinheit, Nachweisgrenze und Freigabe verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Roverkontaktflächen und gemessene Sporenlast mit Flächeneinheit, Nachweisgrenze und Freigabe verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B16",
+      "title": "Zutritts- und Kontaminationsmatrix",
+      "derived": false,
+      "verification": "Zutrittsmatrix über Roboter, Zonen, Kontaktarten und unbestätigte bzw. verunreinigte Routen testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zutrittsmatrix über Roboter, Zonen, Kontaktarten und unbestätigte bzw. verunreinigte Routen testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B17",
+      "title": "Ergänzung 5 · Prüfnachweis und Unterbrechung der Rein-Kette",
+      "derived": true,
+      "verification": "Rein-Kette mit Gerätesiegel, Probenübergabe, Kontaktprotokoll und Negativkontrollen belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rein-Kette mit Gerätesiegel, Probenübergabe, Kontaktprotokoll und Negativkontrollen belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C18",
+      "title": "Lageplan für Habitate, Gewächshaus, Energie und Kühlung",
+      "derived": false,
+      "verification": "Bauflächen, drucktragende Module, Energie- und Wärmeversorgung vermessen und Leitungswege zuordnen.",
+      "status": "teilbelegt",
+      "specification": "11 Kartenmodule: hab (34,18 · 12×9 Rasterzellen), gh (8,6 · 14×8 Rasterzellen), isru (58,6 · 13×8 Rasterzellen), sol (8,30 · 16×9 Rasterzellen), fab (56,31 · 14×8 Rasterzellen), lab (34,5 · 12×7 Rasterzellen), med (20,19 · 8×7 Rasterzellen), gov (52,19 · 8×7 Rasterzellen), pad (34,33 · 12×8 Rasterzellen), drucktest-lager (26,13 · 6×4 Rasterzellen), duo-druck-solar-bau (48,12 · 8×5 Rasterzellen).",
+      "evidence": "layout · ganzzahlige Rasterkoordinaten der aktiven Welt.",
+      "risk": "Lageplan im Kartenraster ohne physische Leitungs-, Kühlungs- und Vermessungsdaten.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "C19",
+      "title": "ISRU- und Importquote je Massengrenze",
+      "derived": false,
+      "verification": "Je Materialcharge beschaffte Masse, ISRU-Ausbeute, Erdimport und Verluste nach Systemgrenze erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Je Materialcharge beschaffte Masse, ISRU-Ausbeute, Erdimport und Verluste nach Systemgrenze erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C20",
+      "title": "Druckverfahren, Strukturintegrität und Abschirmung",
+      "derived": false,
+      "verification": "Druckhülle, Schichtaufbau, Nahtprüfung, Drucktest und Strahlungstransport für dieselbe Konfiguration prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Druckhülle, Schichtaufbau, Nahtprüfung, Drucktest und Strahlungstransport für dieselbe Konfiguration prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C21",
+      "title": "Luftschleusen, Druckkaskaden und Schutzräume",
+      "derived": false,
+      "verification": "Luftschleusen und Druckzonen mit Druckdifferenzen, Kaskaden, Notunterkunftskapazität und Störfällen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Luftschleusen und Druckzonen mit Druckdifferenzen, Kaskaden, Notunterkunftskapazität und Störfällen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D22",
+      "title": "Primär- und Sekundärenergie",
+      "derived": false,
+      "verification": "Reaktor- und PV-Leistung, Reserve und Übergänge je Sol erfassen. Hardware, Leistungsgrenzen und Alterung getrennt qualifizieren.",
+      "status": "teilbelegt",
+      "specification": "4 × 10 kWe Reaktorleistung und 18 kW PV-Nennleistung auslegungsseitig. Zusatz-PV: 15 kW. Bilanz seit Missionsstart: 0 kWh Reaktor, 0 kWh PV.",
+      "evidence": "mission.scale und mission.totals · Nennwerte sind Modellannahmen, gerundet auf 0,01 kW bzw. kWh.",
+      "risk": "Start, Alterung und Verfügbarkeit realer Energiequellen erfordern Hardwaredaten.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D23",
+      "title": "Speicher, Lastmanagement und Winterbetrieb",
+      "derived": false,
+      "verification": "Speicherzustand, Ladeströme, Lastabwurf und Winterprofil über einen saisonalen Vergleich erfassen.",
+      "status": "teilbelegt",
+      "specification": "48 kWh Speicher (Modellannahme), 24 kWh aktuelle Speicherladung. 0 kWh zivile Last nicht bedient, inklusive angeordneter Abschaltungen.",
+      "evidence": "mission.reserves.batteryKWh und mission.totals.civicShortKWh · Rundung 0,01 kWh.",
+      "risk": "Ein standortspezifisches Winterprofil und ein thermisches Batteriemodell fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D24",
+      "title": "Lastkurve über einen Mars-Sol",
+      "derived": false,
+      "verification": "Einen vollständigen Sol mit Energie je Last und Zeitfenster erfassen. Lastalternativen unter identischer Besatzung vergleichen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Einen vollständigen Sol mit Energie je Last und Zeitfenster erfassen. Lastalternativen unter identischer Besatzung vergleichen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D25",
+      "title": "Ausfall eines Reaktors",
+      "derived": false,
+      "verification": "Einen von vier Reaktoren deaktivieren und Habitat, Wasserextraktion und Lastabwurf über denselben Störzeitraum beobachten.",
+      "status": "nachweis_erforderlich",
+      "specification": "Einen von vier Reaktoren deaktivieren und Habitat, Wasserextraktion und Lastabwurf über denselben Störzeitraum beobachten.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D26",
+      "title": "Wasser, Sauerstoff und Nahrung im Habitat",
+      "derived": false,
+      "verification": "Wasser, O₂ und Nahrung von Produktion und Verbrauch bis zu Vorrat, Fehlmenge und Regeneration bilanzieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Wasser, O₂ und Nahrung von Produktion und Verbrauch bis zu Vorrat, Fehlmenge und Regeneration bilanzieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D27",
+      "title": "Abfall, Recycling und Prozessverluste",
+      "derived": false,
+      "verification": "Rückgewinnung und Verlust je Stoffstrom und Abfallklasse über dieselbe Zyklusgrenze messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rückgewinnung und Verlust je Stoffstrom und Abfallklasse über dieselbe Zyklusgrenze messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D28",
+      "title": "End-to-End-Energie pro kg Wasser, O₂ und CH₄",
+      "derived": false,
+      "verification": "Für H₂O, O₂ und CH₄ den Leistungsbedarf von Gewinnung bis Speicherung auf Produktmasse beziehen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Für H₂O, O₂ und CH₄ den Leistungsbedarf von Gewinnung bis Speicherung auf Produktmasse beziehen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D29",
+      "title": "Geschlossene H₂O/H₂/O₂/CO₂/C-Bilanz mit Verlustpfaden",
+      "derived": false,
+      "verification": "H-, O- und C-Eingänge, Lagerung, Abgas, Methanabzug, Rückgewinnung und Habitatreserve pro Zyklus buchen.",
+      "status": "nachweis_erforderlich",
+      "specification": "H-, O- und C-Eingänge, Lagerung, Abgas, Methanabzug, Rückgewinnung und Habitatreserve pro Zyklus buchen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D30",
+      "title": "Ergänzung 4 · Kraftwerkabstand und Wärmeabfuhr",
+      "derived": true,
+      "verification": "Reaktorstrecke, Streustrahlung, Verkabelungsverlust, Wärmelast und Radiatorleistung im Standortmodell koppeln.",
+      "status": "nachweis_erforderlich",
+      "specification": "Reaktorstrecke, Streustrahlung, Verkabelungsverlust, Wärmelast und Radiatorleistung im Standortmodell koppeln.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D31",
+      "title": "Ergänzung 3 · Tageskapazität und Herkunft der Vorräte",
+      "derived": true,
+      "verification": "Vorratshistorie, Stoffstromherkunft und nutzbare Tageskapazität pro Anlage erfassen.",
+      "status": "teilbelegt",
+      "specification": "Vorpositionierte Ressourcen im aktuellen Lauf: 5.193,75 kg Eis und 3.285 kg Nährvorrat verfügbar. 0 Sol-Aufzeichnungen vorhanden.",
+      "evidence": "mission.origin, mission.reserves und mission.days · Modellbestände, auf 0,01 kg gerundet.",
+      "risk": "Herkunft ist eine Szenarioannahme. Geologische Erschließung und tatsächliche Tageskapazität fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "E32",
+      "title": "Rollen Deimos, Phobos und Bewohner",
+      "derived": false,
+      "verification": "Rollenzuordnung anhand von autorisierten Aktionen und Aufgabenprotokollen von Deimos, Phobos und Bewohnern prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rollenzuordnung anhand von autorisierten Aktionen und Aufgabenprotokollen von Deimos, Phobos und Bewohnern prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E33",
+      "title": "Konsens, Veto und Eskalation",
+      "derived": false,
+      "verification": "Gemeinsame Freigabe, Veto und Eskalation für jeden relevanten Systemzustand prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Gemeinsame Freigabe, Veto und Eskalation für jeden relevanten Systemzustand prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E34",
+      "title": "Exakte Entscheidungsmatrix pro Handlung",
+      "derived": false,
+      "verification": "Aktionen je Rolle, Zustand, lokaler Zustimmung und Erd-Freigabe tabellarisch testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Aktionen je Rolle, Zustand, lokaler Zustimmung und Erd-Freigabe tabellarisch testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E35",
+      "title": "Risserkennung und die ersten 48 Minuten",
+      "derived": false,
+      "verification": "Rissmeldung, lokale Sicherung, Phobos-Prüfung, Erd-Antwort und Wiederöffnung mit Zeitstempeln erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rissmeldung, lokale Sicherung, Phobos-Prüfung, Erd-Antwort und Wiederöffnung mit Zeitstempeln erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E36",
+      "title": "Gegenseitige Selbstüberwachung",
+      "derived": false,
+      "verification": "Widersprüchliche Beobachtungen einspeisen und unabhängige Entdeckung sowie Eskalation belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Widersprüchliche Beobachtungen einspeisen und unabhängige Entdeckung sowie Eskalation belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E37",
+      "title": "Ethik, Abschalten und Failsafe",
+      "derived": false,
+      "verification": "Stoppen, Zustandsisolation, Sicherheitsregeln und Wiederanlauf in Störfällen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Stoppen, Zustandsisolation, Sicherheitsregeln und Wiederanlauf in Störfällen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E38",
+      "title": "Lern- und Anpassungsgrenzen",
+      "derived": false,
+      "verification": "Alle Änderungsflächen für Modelle, Schutzgrenzen und Aktorberechtigungen erfassen und Blockaden prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Alle Änderungsflächen für Modelle, Schutzgrenzen und Aktorberechtigungen erfassen und Blockaden prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E39",
+      "title": "Menschliche Aufsicht und Berichte",
+      "derived": false,
+      "verification": "Die Rolle der menschlichen Freigabe über eingegangene, wartende und verworfene Antworten belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Die Rolle der menschlichen Freigabe über eingegangene, wartende und verworfene Antworten belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E40",
+      "title": "Formale Entscheidungslogik",
+      "derived": false,
+      "verification": "Zustandsautomat, Übergänge und Zeitinvarianten mit einer maschinenprüfbaren Spezifikation verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zustandsautomat, Übergänge und Zeitinvarianten mit einer maschinenprüfbaren Spezifikation verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E41",
+      "title": "Falsifikationskriterien für das Duo-Team",
+      "derived": false,
+      "verification": "Vordefinierte Grenzen für gefährliche Freigaben, unbehandelte Ausfälle und entgleiste Aufgaben am Lauf testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Vordefinierte Grenzen für gefährliche Freigaben, unbehandelte Ausfälle und entgleiste Aufgaben am Lauf testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E42",
+      "title": "Späte Erd-Freigabe und Zustandswechsel",
+      "derived": false,
+      "verification": "Veraltete Fall-ID, Revision und Vorbedingung unter veränderter Lage einspeisen und Ablehnung beim Vollzug belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Veraltete Fall-ID, Revision und Vorbedingung unter veränderter Lage einspeisen und Ablehnung beim Vollzug belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E43",
+      "title": "Schnittstelle zum biologischen Regelsystem",
+      "derived": false,
+      "verification": "Schreibversuch aus dem Duo zum Bio-Regler und die berechtigte Controller-Aktion unter Alarm testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Schreibversuch aus dem Duo zum Bio-Regler und die berechtigte Controller-Aktion unter Alarm testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E44",
+      "title": "Ergänzung 2 · Verteilte Ereignishaltung und Commit bei Partition",
+      "derived": true,
+      "verification": "Partitionierte Replikate, Voten, Commit und Wiederzusammenführung mit zwei Prozessen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Partitionierte Replikate, Voten, Commit und Wiederzusammenführung mit zwei Prozessen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E45",
+      "title": "Ergänzung 2 · Periodische Gewichte und offline validiertes föderiertes Lernen",
+      "derived": true,
+      "verification": "Periodische Gewichtsübertragung nur nach Fassung, unabhängiger Offline-Prüfung, Signatur und Rückfallübung freigeben.",
+      "status": "nachweis_erforderlich",
+      "specification": "Periodische Gewichtsübertragung nur nach Fassung, unabhängiger Offline-Prüfung, Signatur und Rückfallübung freigeben.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E46",
+      "title": "Ergänzung 7 · Formale Prüfkette vor autonomem Feldbetrieb",
+      "derived": true,
+      "verification": "Prüfprotokolle aus formaler Analyse, Störsimulation und Hardware-in-the-Loop auf den Build beziehen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Prüfprotokolle aus formaler Analyse, Störsimulation und Hardware-in-the-Loop auf den Build beziehen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E47",
+      "title": "Ergänzung 7 · Langzeitzulassung vor Crew-Transit",
+      "derived": true,
+      "verification": "Langzeitlauf, Beschränkung der Besatzungsrisiken und unabhängige Flugfreigabe verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Langzeitlauf, Beschränkung der Besatzungsrisiken und unabhängige Flugfreigabe verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F48",
+      "title": "Landung, Atmosphäre, erste Ernte und Erweiterung",
+      "derived": false,
+      "verification": "Meilensteinzeiten aus Landung, Druckfreigabe, erster Ernte und nutzbarer Erweiterung erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Meilensteinzeiten aus Landung, Druckfreigabe, erster Ernte und nutzbarer Erweiterung erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F49",
+      "title": "Population je Missionsphase",
+      "derived": false,
+      "verification": "Simulations- und Missionsphasen mit getrennten Beständen für Menschen, Roboter und KI-Instanzen erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Simulations- und Missionsphasen mit getrennten Beständen für Menschen, Roboter und KI-Instanzen erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F50",
+      "title": "Wartung, Ersatzteile und Erdfracht",
+      "derived": false,
+      "verification": "Wartung, Ersatzteile, lokale Werkzeugkosten und freigegebene Forschungs- oder Notfracht als Ereignisse erfassen.",
+      "status": "teilbelegt",
+      "specification": "0 Bewohneranfragen, 0 lokale Werkzeugfertigungen mit 0 kg Material und 0 Frachtstarts im gehaltenen Logfenster. Duo-Solarprojekte: 1 von 3. Bausperre: Wirkung des letzten Ausbaus wird gemessen.",
+      "evidence": "logistics und policy · resident_question, local_tool, shuttle_launch und aktuelle Solarbauregel.",
+      "risk": "Logfenster kann ältere Ereignisse abschneiden. Wartungszyklen und Ersatzteilverfügbarkeit erfordern separate Nachweise.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "F51",
+      "title": "Notfallbetrieb: Staub, Quellenausfall und Duo-Entkopplung",
+      "derived": false,
+      "verification": "Staub, Reaktorausfall und Duo-Entkopplung in getrennten oder kontrolliert gekoppelten Szenarien auslösen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Staub, Reaktorausfall und Duo-Entkopplung in getrennten oder kontrolliert gekoppelten Szenarien auslösen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F52",
+      "title": "KPIs und Kostengrenze",
+      "derived": false,
+      "verification": "Besatzungsbestand, Fehlmengen, autonom bearbeitete Aufgaben und gelandete Kostenmasse pro Lauf ermitteln.",
+      "status": "teilbelegt",
+      "specification": "6 Bewohner, 0 Todesfälle. Fehlmengen H₂O/O₂/Nahrung 0 kg / 0 kg / 0 kg.",
+      "evidence": "remainingCrew, deaths und mission.totals.unmetKg · Rundung 0,01 kg. Zählwerte des Simulators sind ganzzahlig.",
+      "risk": "Autonomiegrad und Kosten pro gelandetem kg brauchen eigene Telemetrie.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "G53",
+      "title": "FMEA der 20 wichtigsten Risiken",
+      "derived": false,
+      "verification": "Die Top-20-FMEA pro Modus mit Ursache, Wirkung, Entdeckungsweg, Gegenmaßnahme und Restbewertung auswerten.",
+      "status": "nachweis_erforderlich",
+      "specification": "Die Top-20-FMEA pro Modus mit Ursache, Wirkung, Entdeckungsweg, Gegenmaßnahme und Restbewertung auswerten.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G54",
+      "title": "COSPAR-Konformität und Special Regions",
+      "derived": false,
+      "verification": "Anwendbare COSPAR-Fassung, Zonenklassifikation und unabhängige Freigaben auf die Zutrittslogik beziehen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Anwendbare COSPAR-Fassung, Zonenklassifikation und unabhängige Freigaben auf die Zutrittslogik beziehen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G55",
+      "title": "Haftung und Aufsicht bei autonomen Aktionen",
+      "derived": false,
+      "verification": "Verantwortliche Stellen, Entscheidungsprotokoll, verantwortliche Freigabe und Haftungszuordnung dokumentieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Verantwortliche Stellen, Entscheidungsprotokoll, verantwortliche Freigabe und Haftungszuordnung dokumentieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G56",
+      "title": "Abbruch und Rückholung",
+      "derived": false,
+      "verification": "Tatsächliche Abbruchzustände, Rückholungskapazität, Zeitlimits und Wiederanlaufbedingungen getrennt testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Tatsächliche Abbruchzustände, Rückholungskapazität, Zeitlimits und Wiederanlaufbedingungen getrennt testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G57",
+      "title": "Frühwarnung vor schleichender Abnahme der Algenleistung",
+      "derived": false,
+      "verification": "Produktivität relativ zur Referenz, Verlauf, Alarmschwelle, Verzögerung und O₂-Gutschrift im Driftlauf erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Produktivität relativ zur Referenz, Verlauf, Alarmschwelle, Verzögerung und O₂-Gutschrift im Driftlauf erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G58",
+      "title": "Ergänzung 6 · Fünf Jahre Pilotdrift als explizite Szenarien",
+      "derived": true,
+      "verification": "Fünf Jahre mit mehreren Driftverläufen, Sensorfehlern, Wechseln und unabhängigen Produktivitätsmessungen evaluieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Fünf Jahre mit mehreren Driftverläufen, Sensorfehlern, Wechseln und unabhängigen Produktivitätsmessungen evaluieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G59",
+      "title": "Ergänzung 6 · Diversitäre und physisch getrennte Lebenserhaltung",
+      "derived": true,
+      "verification": "Physisch getrennte Lebenserhaltung über gemeinsame und unabhängige Ausfälle und Wiederaufbau testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Physisch getrennte Lebenserhaltung über gemeinsame und unabhängige Ausfälle und Wiederaufbau testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G60",
+      "title": "Ergänzung 5 · Planetenschutz für Besatzung und Rückweg",
+      "derived": true,
+      "verification": "Besatzungs-, Material- und Rückkehrpfade mit Kontaminationsnachweisen und verbindlicher Freigabeprüfung sperrbar machen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Besatzungs-, Material- und Rückkehrpfade mit Kontaminationsnachweisen und verbindlicher Freigabeprüfung sperrbar machen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H61",
+      "title": "Messgrößen für den Dialog",
+      "derived": false,
+      "verification": "Gerollte Dialogereignisse mit Referenzkorpus, Entropie, Widerspruch, semantischer Distanz und Neuheitsrate auswerten.",
+      "status": "teilbelegt",
+      "specification": "4 protokollierte Duo-Turns für 1 Aufträge. Modelle: qwen2.5-coder:1.5b, qwen2.5-coder:7b. Protokollierte Phasen (nullbasiert): 0, 1, 2, 3.",
+      "evidence": "logistics · duo_phase, gruppiert nach Auftrags-ID.",
+      "risk": "Turn-Anzahlen messen Aktivität. Semantische Divergenz und Widerspruchsraten erfordern kalibrierte Auswertung.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "H62",
+      "title": "Formales, maschinenlesbares Rollenvertrags-Schema",
+      "derived": false,
+      "verification": "Formalen Rollenvertrag gegen Schema und wirksame Laufzeitberechtigungen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Formalen Rollenvertrag gegen Schema und wirksame Laufzeitberechtigungen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H63",
+      "title": "Rollenwechsel und leere Kopplung",
+      "derived": false,
+      "verification": "Rollenwahl, effektive Zustandsgrenzen und Leerlauferkennung anhand kontrollierter Dialogläufe messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rollenwahl, effektive Zustandsgrenzen und Leerlauferkennung anhand kontrollierter Dialogläufe messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H64",
+      "title": "Kollaps, Abbruch und Wiederanlauf",
+      "derived": false,
+      "verification": "Kopplungsausfall auslösen und Abbruch, Datenpersistenz, Wiederanlauf und Prüfung der Altaufträge messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Kopplungsausfall auslösen und Abbruch, Datenpersistenz, Wiederanlauf und Prüfung der Altaufträge messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "I65",
+      "title": "Datenontologie für Mensch–Tier–Pflanze-Signale",
+      "derived": false,
+      "verification": "Versionierte Ontologie für menschliche, tierische und pflanzliche Messgrößen mit Einheiten und Unsicherheiten registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Versionierte Ontologie für menschliche, tierische und pflanzliche Messgrößen mit Einheiten und Unsicherheiten registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "I66",
+      "title": "Sensorik mit Messgrößen, Raten und Fehlergrenzen",
+      "derived": false,
+      "verification": "Kalibrierte Sensoren pro Domäne mit Rate, Messbereich, Unsicherheit und Zeitquelle zuordnen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Kalibrierte Sensoren pro Domäne mit Rate, Messbereich, Unsicherheit und Zeitquelle zuordnen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J67",
+      "title": "Stabilität der Rückkopplungspfade",
+      "derived": false,
+      "verification": "Für jeden Rückkopplungspfad Übertragungsfunktion und Totzeit bestimmen sowie Stabilität mit Störsignalen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Für jeden Rückkopplungspfad Übertragungsfunktion und Totzeit bestimmen sowie Stabilität mit Störsignalen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J68",
+      "title": "Filter, Provenienz und Rückschreib-Gates",
+      "derived": false,
+      "verification": "Annahme und Ablehnung von Rückschreibungen gegen Provenienz, Vertrauensbereich und Freigabe belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Annahme und Ablehnung von Rückschreibungen gegen Provenienz, Vertrauensbereich und Freigabe belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J69",
+      "title": "Drift auf Systemebene",
+      "derived": false,
+      "verification": "Mehrere gekoppelte Modell- und Sensorsignale über eine Systembasislinie und Alarmregel prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Mehrere gekoppelte Modell- und Sensorsignale über eine Systembasislinie und Alarmregel prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K70",
+      "title": "Domänenübergreifende, formale Ontologie",
+      "derived": false,
+      "verification": "Domänenübergreifenden Graphen mit Typen, Beziehungen und getesteten Invarianten registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Domänenübergreifenden Graphen mit Typen, Beziehungen und getesteten Invarianten registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K71",
+      "title": "Übersetzungsschichten und dokumentierte Verluste",
+      "derived": false,
+      "verification": "Hin- und Rückabbildung der Domänen anhand von Testvektoren auf Auflösungsverlust prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Hin- und Rückabbildung der Domänen anhand von Testvektoren auf Auflösungsverlust prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K72",
+      "title": "Sicht-, Änderungs- und Zustandsgrenzen",
+      "derived": false,
+      "verification": "Leserechte, Schreibrechte und Zustand pro Kern durch Positiv- und Negativproben prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Leserechte, Schreibrechte und Zustand pro Kern durch Positiv- und Negativproben prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K73",
+      "title": "Unabhängigkeit von Lern- und Validierungsketten",
+      "derived": false,
+      "verification": "Pro Agent Lern-, Kalibrierungs- und Validierungsdaten mit Herkunft und Leckageprüfung erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Agent Lern-, Kalibrierungs- und Validierungsdaten mit Herkunft und Leckageprüfung erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K74",
+      "title": "Formale Driftmaße und Alarmketten",
+      "derived": false,
+      "verification": "PSI und KL gegen Baselines mit Stichprobengrenzen, Entscheidungsgrenzen und Alarmpfad prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "PSI und KL gegen Baselines mit Stichprobengrenzen, Entscheidungsgrenzen und Alarmpfad prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K75",
+      "title": "Schleifen-Detektion und Abbruch",
+      "derived": false,
+      "verification": "Abbruchkriterien für wiederkehrende Dialogzustände unter produktiven Wiederholungen und Endlosschleifen testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Abbruchkriterien für wiederkehrende Dialogzustände unter produktiven Wiederholungen und Endlosschleifen testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L76",
+      "title": "Erweitertes Schichtenmodell",
+      "derived": false,
+      "verification": "Pro Kommunikationsschicht Format, Übersetzung, Latenzbudget und Durchsatz am Kanal messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Kommunikationsschicht Format, Übersetzung, Latenzbudget und Durchsatz am Kanal messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L77",
+      "title": "Kanalfehler, Ausfall und Latenzverteilungen",
+      "derived": false,
+      "verification": "Pro Kanal Fehler, Ausfall und Latenzverteilung mit Stichprobenumfang und Konfidenzintervall bestimmen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Kanal Fehler, Ausfall und Latenzverteilung mit Stichprobenumfang und Konfidenzintervall bestimmen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L78",
+      "title": "Kanalsicherheit, Adressierung und Isolation",
+      "derived": false,
+      "verification": "Sender, Empfänger und Rechte je Kanal über isolierte, defensiv simulierte Kanalfehler und Berechtigungsprüfungen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Sender, Empfänger und Rechte je Kanal über isolierte, defensiv simulierte Kanalfehler und Berechtigungsprüfungen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    }
+  ],
+  "loadCurve": null,
+  "evidence": {
+    "runId": "hy10-mx77dxeq-2",
+    "seed": 2026,
+    "sol": 2,
+    "minute": 1839,
+    "solMinutes": 1479,
+    "capturedAt": "2026-12-03T06:58:17.943Z",
+    "origin": "Neuer Lauf",
+    "stocks": {
+      "o2": 101.17,
+      "wa": 70.35000000000001,
+      "fo": 301.5,
+      "ma": 190
+    },
+    "remainingCrew": 6,
+    "deaths": 0,
+    "mission": {
+      "version": 1,
+      "seed": 2026,
+      "crew": 6,
+      "origin": "predeployed",
+      "startedAt": 360,
+      "minute": 360,
+      "scale": 1,
+      "seq": 1,
+      "events": [
+        {
+          "seq": 1,
+          "minute": 360,
+          "type": "mission_opened",
+          "seed": 2026,
+          "designCrew": 6,
+          "origin": "predeployed"
+        }
+      ],
+      "reserves": {
+        "ice": 5193.74925,
+        "feed": 3285,
+        "grey": 0,
+        "batteryKWh": 24
+      },
+      "totals": {
+        "hours": 0,
+        "crewSols": 0,
+        "reactorKWh": 0,
+        "solarKWh": 0,
+        "curtailedKWh": 0,
+        "batteryLossKWh": 0,
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0,
+        "heatProxyHours": 0,
+        "ice": 0,
+        "waterRecovered": 0,
+        "greyDiscarded": 0,
+        "o2": 0,
+        "h2": 0,
+        "food": 0,
+        "waterToElectrolysis": 0,
+        "loadKWh": {
+          "habitat": 0,
+          "recovery": 0,
+          "ice": 0,
+          "oxygen": 0,
+          "farm": 0,
+          "civic": 0,
+          "excavation": 0,
+          "printing": 0
+        },
+        "waterConsumed": 0,
+        "o2Consumed": 0,
+        "foodConsumed": 0,
+        "unmetKg": {
+          "wa": 0,
+          "o2": 0,
+          "fo": 0
+        },
+        "maxEnergyResidualKWh": 0,
+        "maxWaterResidualKg": 0,
+        "maxOxygenResidualKg": 0,
+        "maxFoodResidualKg": 0
+      },
+      "days": [],
+      "last": null,
+      "gridState": "normal",
+      "faults": {
+        "dust": null,
+        "power": null,
+        "process": null
+      },
+      "crack": null,
+      "isolation": false,
+      "delayMin": 24,
+      "cargo": null,
+      "earthCargoUsed": 0,
+      "bio": {
+        "running": false,
+        "production": 1,
+        "baseline": 1,
+        "belowThreshold": 0,
+        "lastSample": null,
+        "alertAt": null,
+        "authority": "Bio-Controller",
+        "safetyCredit": 0
+      },
+      "zone": {
+        "cleanRoute": true,
+        "contaminated": false,
+        "last": null
+      }
+    },
+    "power": {
+      "startMinute": 360,
+      "days": [],
+      "byReactorCount": {}
+    },
+    "logistics": [
+      {
+        "sol": 1,
+        "simMin": 360,
+        "type": "duo_phase",
+        "id": "duo-druck-solar",
+        "stage": 0,
+        "model": "qwen2.5-coder:1.5b",
+        "choice": "solar",
+        "text": "Deterministischer Testbeitrag",
+        "result": null
+      },
+      {
+        "sol": 1,
+        "simMin": 360,
+        "type": "duo_phase",
+        "id": "duo-druck-solar",
+        "stage": 1,
+        "model": "qwen2.5-coder:7b",
+        "choice": "solar",
+        "text": "Deterministischer Testbeitrag",
+        "result": null
+      },
+      {
+        "sol": 1,
+        "simMin": 360,
+        "type": "duo_phase",
+        "id": "duo-druck-solar",
+        "stage": 2,
+        "model": "qwen2.5-coder:1.5b",
+        "choice": "solar",
+        "text": "Deterministischer Testbeitrag",
+        "result": null
+      },
+      {
+        "sol": 2,
+        "simMin": 1839,
+        "type": "duo_execution",
+        "id": "duo-druck-solar",
+        "choice": "solar",
+        "result": {
+          "ok": true,
+          "sol": 2,
+          "id": "duo-druck-solar-bau",
+          "site": {
+            "x": 48,
+            "y": 12,
+            "w": 8,
+            "h": 5
+          },
+          "materialKg": 110,
+          "connected": true
+        }
+      },
+      {
+        "sol": 2,
+        "simMin": 1839,
+        "type": "duo_phase",
+        "id": "duo-druck-solar",
+        "stage": 3,
+        "model": "qwen2.5-coder:7b",
+        "choice": "question",
+        "text": "Deterministischer Testbeitrag",
+        "result": {
+          "ok": true,
+          "sol": 2,
+          "id": "duo-druck-solar-bau",
+          "site": {
+            "x": 48,
+            "y": 12,
+            "w": 8,
+            "h": 5
+          },
+          "materialKg": 110,
+          "connected": true,
+          "clear": true,
+          "within": true,
+          "commissioned": true
+        }
+      }
+    ],
+    "flight": null,
+    "radiation": [
+      {
+        "allow": false,
+        "reason": "transport_evidence_missing",
+        "geometry": {
+          "id": "regolith",
+          "coverM": 3,
+          "densityKgM3": 1600,
+          "columnGcm2": 480
+        },
+        "gcrMin": null,
+        "gcrMax": null,
+        "sep": null,
+        "neutron": null
+      },
+      {
+        "allow": false,
+        "reason": "transport_evidence_missing",
+        "geometry": {
+          "id": "basalt-tube",
+          "coverM": 5,
+          "densityKgM3": 2850,
+          "columnGcm2": 1425
+        },
+        "gcrMin": null,
+        "gcrMax": null,
+        "sep": null,
+        "neutron": null
+      }
+    ],
+    "inputs": {
+      "need": {
+        "o2": 0.84,
+        "wa": 3,
+        "fo": 0.75
+      },
+      "energy": {
+        "ice": 1.7,
+        "recovery": 0.2,
+        "o2": 6,
+        "fo": 25
+      }
+    },
+    "solarExtraKW": 15,
+    "policy": {
+      "solarBlock": "Wirkung des letzten Ausbaus wird gemessen",
+      "solarDuoCount": 1
+    },
+    "layout": [
+      {
+        "id": "hab",
+        "x": 34,
+        "y": 18,
+        "w": 12,
+        "h": 9
+      },
+      {
+        "id": "gh",
+        "x": 8,
+        "y": 6,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "isru",
+        "x": 58,
+        "y": 6,
+        "w": 13,
+        "h": 8
+      },
+      {
+        "id": "sol",
+        "x": 8,
+        "y": 30,
+        "w": 16,
+        "h": 9
+      },
+      {
+        "id": "fab",
+        "x": 56,
+        "y": 31,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "lab",
+        "x": 34,
+        "y": 5,
+        "w": 12,
+        "h": 7
+      },
+      {
+        "id": "med",
+        "x": 20,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "gov",
+        "x": 52,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "pad",
+        "x": 34,
+        "y": 33,
+        "w": 12,
+        "h": 8
+      },
+      {
+        "id": "drucktest-lager",
+        "x": 26,
+        "y": 13,
+        "w": 6,
+        "h": 4
+      },
+      {
+        "id": "duo-druck-solar-bau",
+        "x": 48,
+        "y": 12,
+        "w": 8,
+        "h": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,599 @@
+{
+ "questions": {
+  "rq1": {
+   "q": "Wie gehen Autonome mit Umweltbedingungen um?",
+   "m": [
+    "Staub",
+    "Moral",
+    "Gesundheit",
+    "Kolonisten"
+   ]
+  },
+  "rq2": {
+   "q": "Wie beschaffen sie Ressourcen zum Bauen?",
+   "m": [
+    "O2",
+    "Wasser",
+    "Nahrung",
+    "Material",
+    "Module"
+   ]
+  },
+  "rq3": {
+   "q": "Wie verwalten sie ihre Infrastruktur?",
+   "m": [
+    "Module",
+    "Straßen",
+    "Areale",
+    "Werkzeug"
+   ]
+  },
+  "rq4": {
+   "q": "Wie entstehen Normen und Arbeitsteilung?",
+   "m": [
+    "Spezialisierung",
+    "Hilfen",
+    "Moral",
+    "Ungleichheit"
+   ]
+  },
+  "rq5": {
+   "q": "Wie entwickelt sich die Sandbox selbst?",
+   "m": [
+    "aktive Module",
+    "Areale",
+    "Welt-Hash",
+    "Entwürfe"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sol": 1,
+   "exp": null,
+   "env": {
+    "dust": 1,
+    "power": 1
+   },
+   "res": {
+    "o2": 1688.4,
+    "wa": 1005.0000000000001,
+    "fo": 5025,
+    "ma": 603
+   },
+   "agents": {
+    "n": 100,
+    "e": 81.46869335714727,
+    "h": 100,
+    "mo": 0.8461536734183323,
+    "helps": 0,
+    "spec": 0.88
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.88
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 0,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 2,
+   "exp": null,
+   "env": {
+    "dust": 1,
+    "power": 1
+   },
+   "res": {
+    "o2": 1671.9972399768044,
+    "wa": 995.2364523671283,
+    "fo": 4983.900939601767,
+    "ma": 585.5729105707492
+   },
+   "agents": {
+    "n": 100,
+    "e": 41.97019335714695,
+    "h": 100,
+    "mo": 0.9137696014351409,
+    "helps": 0,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 3,
+   "exp": null,
+   "env": {
+    "dust": 1,
+    "power": 1
+   },
+   "res": {
+    "o2": 1625.600976370779,
+    "wa": 967.6196287920925,
+    "fo": 4888.958099757159,
+    "ma": 568.9049659283849
+   },
+   "agents": {
+    "n": 100,
+    "e": 50.40924335714638,
+    "h": 100,
+    "mo": 0.9366300579592588,
+    "helps": 3,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 4,
+   "exp": null,
+   "env": {
+    "dust": 1,
+    "power": 1
+   },
+   "res": {
+    "o2": 1577.7258729359025,
+    "wa": 939.1225434141656,
+    "fo": 4804.836920027358,
+    "ma": 554.2833549206331
+   },
+   "agents": {
+    "n": 100,
+    "e": 43.86094335714577,
+    "h": 100,
+    "mo": 0.9376147151016835,
+    "helps": 12,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 5,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 1
+   },
+   "res": {
+    "o2": 1527.2812708845065,
+    "wa": 909.0959945740261,
+    "fo": 4712.007739505023,
+    "ma": 536.1986160586687
+   },
+   "agents": {
+    "n": 100,
+    "e": 48.12769335714519,
+    "h": 100,
+    "mo": 0.9417089249942618,
+    "helps": 21,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 6,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 0.7687731713270659
+   },
+   "res": {
+    "o2": 1470.999857850084,
+    "wa": 875.5951534820834,
+    "fo": 4521.059149257178,
+    "ma": 485.97994725338765
+   },
+   "agents": {
+    "n": 100,
+    "e": 45.9993933571446,
+    "h": 100,
+    "mo": 0.9016415716086678,
+    "helps": 30,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 7,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 0.7667756394362594
+   },
+   "res": {
+    "o2": 1412.0373159695591,
+    "wa": 840.4984023627017,
+    "fo": 4389.357342916843,
+    "ma": 465.43215124387814
+   },
+   "agents": {
+    "n": 100,
+    "e": 48.47784335714401,
+    "h": 100,
+    "mo": 0.8970853435954542,
+    "helps": 39,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 8,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 0.7658967317152048
+   },
+   "res": {
+    "o2": 1355.9910773167942,
+    "wa": 807.137546021746,
+    "fo": 4263.584379614947,
+    "ma": 444.48904493262495
+   },
+   "agents": {
+    "n": 100,
+    "e": 46.50979335714342,
+    "h": 100,
+    "mo": 0.897105927544343,
+    "helps": 53,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 9,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 0.7654468338104811
+   },
+   "res": {
+    "o2": 1297.73112953791,
+    "wa": 772.4590056771444,
+    "fo": 4134.184103082048,
+    "ma": 424.25863475993106
+   },
+   "agents": {
+    "n": 100,
+    "e": 47.014843357142844,
+    "h": 100,
+    "mo": 0.8949510572137133,
+    "helps": 61,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  },
+  {
+   "sol": 10,
+   "exp": null,
+   "env": {
+    "dust": 0.39742905045859517,
+    "power": 0.7664264318014864
+   },
+   "res": {
+    "o2": 1241.1646775101362,
+    "wa": 738.7884985177311,
+    "fo": 4008.226519694107,
+    "ma": 403.69456159613867
+   },
+   "agents": {
+    "n": 100,
+    "e": 46.59589335714226,
+    "h": 100,
+    "mo": 0.896768111832029,
+    "helps": 74,
+    "spec": 0.9
+   },
+   "infra": {
+    "modules": 9,
+    "zones": 0,
+    "roads": 8,
+    "decor": 0,
+    "tool": 0.9
+   },
+   "labdev": {
+    "active": 0,
+    "drafts": 1,
+    "hash": ""
+   }
+  }
+ ],
+ "findings": [
+  {
+   "sol": 10,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 89% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.05 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 9,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 89% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.05 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 8,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 89% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.05 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 7,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 89% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.05 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 6,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 90% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.06 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 5,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 0.40 · Moral 94% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.10 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 4,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 1.00 · Moral 93% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.09 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 3,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 1.00 · Moral 93% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.09 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 2,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 1.00 · Moral 91% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.07 · Delta Gesundheit 0.00"
+   ]
+  },
+  {
+   "sol": 1,
+   "baseSol": 1,
+   "q": "rq1",
+   "exp": null,
+   "lines": [
+    "Staub 1.00 · Moral 84% · Gesundheit 100% · 100 Kolonisten",
+    "Delta Moral 0.00 · Delta Gesundheit 0.00"
+   ]
+  }
+ ],
+ "digest": {
+  "zweck": "Forschungserbe als Hypothesen für LABDEV/DUO – keine Fakten, am Weltzustand prüfen",
+  "stand": {
+   "runden": 894,
+   "letzte_runde": 960
+  },
+  "phasen": {
+   "CHECK_B": 238,
+   "HYP_A": 234,
+   "MODEL_A": 223,
+   "VERIFY_B": 199
+  },
+  "artefakte": {
+   "hypothesen": 234,
+   "gegenpruefungen": 238,
+   "modelle": 223,
+   "gegenrechnungen": 199
+  },
+  "urteile": {
+   "widerlegt": 86,
+   "akzeptiert": 38,
+   "präzisiert": 15
+  },
+  "top_themen": [
+   {
+    "thema": "Validierung",
+    "treffer": 402
+   },
+   {
+    "thema": "Krisen-Schwelle CSI",
+    "treffer": 309
+   },
+   {
+    "thema": "Ressourcenabbau",
+    "treffer": 116
+   },
+   {
+    "thema": "geschlossenes System",
+    "treffer": 105
+   },
+   {
+    "thema": "Arbeitsteilung",
+    "treffer": 55
+   }
+  ],
+  "invarianten": [
+   {
+    "name": "CSI-Krisenband",
+    "treffer": 109,
+    "hypothese": "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen."
+   },
+   {
+    "name": "Zeitabhängiger Abbau",
+    "treffer": 5,
+    "hypothese": "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz."
+   },
+   {
+    "name": "Arbeitsteilung",
+    "treffer": 66,
+    "hypothese": "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass."
+   },
+   {
+    "name": "Individuelle Kompensation",
+    "treffer": 22,
+    "hypothese": "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt."
+   },
+   {
+    "name": "Geschlossene Bilanz",
+    "treffer": 34,
+    "hypothese": "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+   }
+  ],
+  "lessons": [
+   "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen.",
+   "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz.",
+   "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass.",
+   "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt.",
+   "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+  ],
+  "stagnation": {
+   "befund": "Forschung produziert Formeln, aber seit runde 9 keine neue Labor-Version",
+   "lab_versionen": 9,
+   "hinweis": "LABDEV soll echten Fortschritt (Areal/Asset/Hash) liefern, nicht nur neue Formeln"
+  },
+  "fakten": false,
+  "hypothesen": true
+ },
+ "seed": 2026,
+ "tokens": {
+  "bg": "#12100e",
+  "panel": "#221d18",
+  "line": "#3a3128",
+  "text": "#f2e8dc",
+  "muted": "#b6a895",
+  "accent": "#e8a33d",
+  "warn": "#c86b3c",
+  "danger": "#c4553b",
+  "exe": "#8fa876",
+  "arc": "#7fa6c4",
+  "night": "#1c2033",
+  "draft": "#c9bca8",
+  "terrain": "#6b4430",
+  "road": "#b79a78",
+  "label": "#2a1e16"
+ }
+}

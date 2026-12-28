@@ -1,0 +1,7 @@
+# Ares1 Gegenprüfung 8
+## Prüfpunkte
+1. **Thermodynamische Realität**: Die Formel KI = CSI * ATR bei CSI>0 und ATR>Threshold ist funktional korrekt, ignoriert aber den kritischen Fall R>0 mit hoher ATR (z.B. R=5, ATR=2), was zu einer KI von 10 führt, obwohl thermodynamisch bei hohem Verbrauch ein früherer Kollaps drohen sollte. Die Regel muss erweitert werden: KI berechnen nur wenn CSI>0 UND ATR>Threshold, sonst None, um falsche Stabilitätswerte zu vermeiden.
+2. **Schnittstelle Arbeitsteilung/Krisen**: Der Entwurf ignoriert die dynamische Abhängigkeit zwischen Arbeitsteilung und Ressourcenabfall: Der Kollaps-Trigger reagiert nur auf den statischen Zustand R<=0, nicht aber auf die Rate des Verbrauchs oder die Interaktion mehrerer Agenten. Dies verhindert eine echte Simulation von Krisenursachen.
+3. **Projekt-Norm**: Die Definition der 'Krisenursache' als ATR-Wert ist zu vereinfacht; es muss die spezifische Ursache für den Ressourcenabfall durch die Agenten-Aktionen quantifiziert werden, nicht nur der Verbrauch selbst.
+## Urteil
+GEGENHYPOTHESE: Der Entwurf ignoriert die kritische Schnittstelle zwischen Arbeitsteilung und Krisenmanagement sowie die thermodynamische Realität bei hohem Verbrauch. Die Formel muss erweitert werden, um falsche Stabilitätswerte zu vermeiden.

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "source": "ares1_labor_hy4.html:60–63, 90, 1228",
+  "original": {
+    "grid": {
+      "width": 80,
+      "height": 45
+    },
+    "maxGrid": {
+      "width": 160,
+      "height": 100
+    },
+    "topDownPixelsPerTile": 10,
+    "canvas": {
+      "width": 800,
+      "height": 450
+    },
+    "terrainEllipsePx": {
+      "cx": 400,
+      "cy": 225,
+      "rx": 380,
+      "ry": 205
+    },
+    "modules": [
+      {
+        "id": "hab",
+        "name": "Habitat",
+        "x": 34,
+        "y": 18,
+        "w": 12,
+        "h": 9
+      },
+      {
+        "id": "gh",
+        "name": "Gewächshaus",
+        "x": 8,
+        "y": 6,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "isru",
+        "name": "ISRU-Anlage",
+        "x": 58,
+        "y": 6,
+        "w": 13,
+        "h": 8
+      },
+      {
+        "id": "sol",
+        "name": "Solarfeld",
+        "x": 8,
+        "y": 30,
+        "w": 16,
+        "h": 9
+      },
+      {
+        "id": "fab",
+        "name": "Fabrik",
+        "x": 56,
+        "y": 31,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "lab",
+        "name": "Labor",
+        "x": 34,
+        "y": 5,
+        "w": 12,
+        "h": 7
+      },
+      {
+        "id": "med",
+        "name": "Klinik",
+        "x": 20,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "gov",
+        "name": "Rat",
+        "x": 52,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "pad",
+        "name": "Landepad",
+        "x": 34,
+        "y": 33,
+        "w": 12,
+        "h": 8
+      }
+    ],
+    "roads": [
+      [
+        "hab",
+        "gh"
+      ],
+      [
+        "hab",
+        "isru"
+      ],
+      [
+        "hab",
+        "sol"
+      ],
+      [
+        "hab",
+        "fab"
+      ],
+      [
+        "hab",
+        "lab"
+      ],
+      [
+        "hab",
+        "med"
+      ],
+      [
+        "hab",
+        "gov"
+      ],
+      [
+        "hab",
+        "pad"
+      ]
+    ]
+  },
+  "suggestedSpriteTypes": {
+    "hab": "habitat",
+    "gh": "greenhouse",
+    "isru": "isru",
+    "sol": "solar",
+    "fab": "workshop",
+    "lab": "research-lab",
+    "med": null,
+    "gov": "command",
+    "pad": "landing-pad"
+  }
+}

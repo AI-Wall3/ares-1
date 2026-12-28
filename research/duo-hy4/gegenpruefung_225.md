@@ -1,0 +1,7 @@
+# Ares1 Gegenprüfung 225
+## Prüfpunkte
+- **Ressourcen & Arbeitsteilung**: Die Formel aggregiert den Reservestand nicht korrekt basierend auf der Anzahl aktiver Agenten und deren individuellen Kompensationsraten. Es fehlt eine explizite Validierung, ob kollektive Entscheidungen (active_compensation) den Ressourcenabfall tatsächlich stabilisieren, bevor ein CRITICAL-Alarm ausgelöst wird.
+- **Normen & Abstimmungen**: Die CRITICAL-Bedingung bleibt statisch und ignoriert die dynamische Toleranzberechnung. Ein Alarm wird fälschlicherweise ausgelöst, wenn der bereinigte Stand kritisch ist, ohne zu prüfen, ob funktionierende Kompensationsmaßnahmen vorliegen.
+- **Krisenmanagement**: Die Logik simuliert einen Crash basierend auf einer statischen Bedingung, anstatt die dynamische Interaktion zwischen Agenten und Ressourcenflüssen zu berücksichtigen. Dies widerspricht der Mars-Kolonie-Norm der Arbeitsteilung.
+## Urteil
+GEGENHYPOTHESE: Ihre Implementierung ignoriert weiterhin die Mars-Kolonie-Norm der Arbeitsteilung, da `global_effective_tolerance` nicht global initialisiert wird und die CRITICAL-Bedingung statisch bleibt. Die Logik prüft weiterhin nur den simulierten Crash ohne explizite Validierung, ob kollektive Entscheidungen (active_compensation) den Ressourcenabfall tatsächlich kompensieren.

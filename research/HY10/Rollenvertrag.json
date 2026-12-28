@@ -1,0 +1,406 @@
+{
+  "version": "HY10.1",
+  "timing": {
+    "ticketMaxS": 5400,
+    "clockUncertaintyMaxS": 1,
+    "safetyTelemetryMaxAgeS": 2,
+    "maxPeerLossS": 3,
+    "hardAlarmReactionMaxS": 1,
+    "earthOneWayMinS": 240,
+    "earthOneWayMaxS": 1440
+  },
+  "roles": {
+    "deimos": {
+      "read": [
+        "asset",
+        "budget",
+        "site_public",
+        "task",
+        "decision_projection"
+      ],
+      "write": [
+        "plan_ticket",
+        "diagnostic_ticket",
+        "own_signed_approval",
+        "own_journal"
+      ]
+    },
+    "phobos": {
+      "read": [
+        "safety",
+        "zone",
+        "balance",
+        "bio_aggregate",
+        "decision_projection"
+      ],
+      "write": [
+        "zone_or_safety_proposal",
+        "own_signed_approval",
+        "veto",
+        "verification_trace",
+        "own_journal"
+      ]
+    },
+    "earth": {
+      "read": [
+        "mission_report",
+        "decision_projection"
+      ],
+      "write": [
+        "scope_bound_signed_approval"
+      ]
+    },
+    "controller": {
+      "read": [
+        "actuator_state",
+        "calibrated_telemetry",
+        "decision_projection",
+        "controller_policy"
+      ],
+      "write": [
+        "safety_state",
+        "actuation",
+        "commit_ledger",
+        "commit_fence"
+      ]
+    },
+    "bioController": {
+      "read": [
+        "pilot_telemetry",
+        "pilot_policy"
+      ],
+      "write": [
+        "pilot_actuation",
+        "signed_bio_aggregate"
+      ]
+    },
+    "crew": {
+      "read": [
+        "safety",
+        "mission_report"
+      ],
+      "write": [
+        "local_emergency_stop",
+        "occupancy_hold"
+      ]
+    }
+  },
+  "protection": {
+    "priority": "local_first",
+    "denyMissionIn": [
+      "hold",
+      "emergency",
+      "recovery"
+    ],
+    "requirePhysicalReconciliationAfterInterruptedCommit": true,
+    "stopOutsideBudgets": true
+  },
+  "ticket": {
+    "requiredBindings": [
+      "action_id",
+      "parameter_hash",
+      "zone_id",
+      "map_revision",
+      "policy_version",
+      "state_revision",
+      "scope",
+      "issued_at",
+      "deadline",
+      "fence",
+      "nonce"
+    ],
+    "approvalsBoundToFullTicket": true,
+    "currentGuardCheckUnderFence": true,
+    "replayRejected": true
+  },
+  "activation": {
+    "qualifiedSignature": true,
+    "previousVersionValidated": true,
+    "requiredAction": "change_safety_limits"
+  },
+  "actions": [
+    {
+      "id": "survey",
+      "requester": "deimos",
+      "mode": "solo",
+      "approvals": [
+        "deimos"
+      ],
+      "guards": [
+        "contact_free_route"
+      ],
+      "effect": "record_survey"
+    },
+    {
+      "id": "create_task",
+      "requester": "deimos",
+      "mode": "solo",
+      "approvals": [
+        "deimos"
+      ],
+      "guards": [
+        "validated_need",
+        "task_unique",
+        "task_budget_available"
+      ],
+      "effect": "create_task"
+    },
+    {
+      "id": "routine_freight",
+      "requester": "deimos",
+      "mode": "solo",
+      "approvals": [
+        "deimos"
+      ],
+      "guards": [
+        "route_cargo_recipient_depot_ok"
+      ],
+      "effect": "move_freight"
+    },
+    {
+      "id": "diagnose",
+      "requester": "deimos",
+      "mode": "solo",
+      "approvals": [
+        "deimos"
+      ],
+      "guards": [
+        "restricted_diagnostics"
+      ],
+      "effect": "record_diagnostics"
+    },
+    {
+      "id": "routine_build",
+      "requester": "deimos",
+      "mode": "duo",
+      "approvals": [
+        "deimos",
+        "phobos"
+      ],
+      "guards": [
+        "approved_design",
+        "zone_budget_ok",
+        "capacity_budget_ok"
+      ],
+      "effect": "build"
+    },
+    {
+      "id": "resume_build",
+      "requester": "deimos",
+      "mode": "duo",
+      "approvals": [
+        "deimos",
+        "phobos"
+      ],
+      "guards": [
+        "review_complete",
+        "restart_sequence_ready"
+      ],
+      "effect": "resume_build"
+    },
+    {
+      "id": "restart_p2",
+      "requester": "deimos",
+      "mode": "duo",
+      "approvals": [
+        "deimos",
+        "phobos"
+      ],
+      "guards": [
+        "bus_stable_600s",
+        "reserve_at_least_1kw"
+      ],
+      "effect": "start_one_p2_load"
+    },
+    {
+      "id": "reopen_zone",
+      "requester": "deimos",
+      "mode": "duo",
+      "approvals": [
+        "deimos",
+        "phobos"
+      ],
+      "guards": [
+        "structure_verified",
+        "pressure_verified",
+        "zone_accepted"
+      ],
+      "effect": "restore_occupancy"
+    },
+    {
+      "id": "qualified_contact",
+      "requester": "deimos",
+      "mode": "duo",
+      "approvals": [
+        "deimos",
+        "phobos"
+      ],
+      "guards": [
+        "planetary_case_approved",
+        "bioburden_current",
+        "exact_asset_contact",
+        "prior_ivc_grant_if_applicable"
+      ],
+      "effect": "perform_qualified_contact"
+    },
+    {
+      "id": "ivc_entry",
+      "requester": "phobos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "planetary_case_approved",
+        "mission_scope_match",
+        "bioburden_current",
+        "exact_asset_contact"
+      ],
+      "effect": "authorize_bound_ivc_case"
+    },
+    {
+      "id": "new_zone_geometry",
+      "requester": "deimos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "map_change_qualified",
+        "hazards_qualified"
+      ],
+      "effect": "activate_map"
+    },
+    {
+      "id": "change_safety_limits",
+      "requester": "phobos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "controller_build_qualified",
+        "rollback_qualified"
+      ],
+      "effect": "activate_safety_release"
+    },
+    {
+      "id": "activate_weights",
+      "requester": "phobos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "independent_validation",
+        "rollback_qualified",
+        "policy_validation"
+      ],
+      "effect": "activate_weight_candidate"
+    },
+    {
+      "id": "expand_pv",
+      "requester": "deimos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "structural_deficit_measured",
+        "expansion_mandate"
+      ],
+      "effect": "authorize_pv_capacity_change"
+    },
+    {
+      "id": "expand_fleet",
+      "requester": "deimos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "documented_workload",
+        "energy_spares_zone_qualified",
+        "expansion_mandate"
+      ],
+      "effect": "authorize_fleet_capacity_change"
+    },
+    {
+      "id": "manifest_emergency",
+      "requester": "deimos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "verified_supply_gap",
+        "reachable_arrival",
+        "independent_shelter_plan"
+      ],
+      "effect": "manifest_emergency_freight"
+    },
+    {
+      "id": "manifest_research",
+      "requester": "deimos",
+      "mode": "earth",
+      "approvals": [
+        "deimos",
+        "phobos",
+        "earth"
+      ],
+      "guards": [
+        "qualified_research",
+        "accepted_module_interface",
+        "configuration_id_verified"
+      ],
+      "effect": "manifest_research_module"
+    },
+    {
+      "id": "shed_load",
+      "requester": "controller",
+      "mode": "protect",
+      "approvals": [],
+      "guards": [
+        "qualified_local_trigger",
+        "qualified_load_order"
+      ],
+      "effect": "hold_critical_loads"
+    },
+    {
+      "id": "evacuate",
+      "requester": "controller",
+      "mode": "protect",
+      "approvals": [],
+      "guards": [
+        "qualified_local_trigger",
+        "safe_evacuation_path"
+      ],
+      "effect": "start_local_evacuation"
+    },
+    {
+      "id": "isolate_zone",
+      "requester": "controller",
+      "mode": "protect",
+      "approvals": [],
+      "guards": [
+        "qualified_local_trigger",
+        "qualified_isolation_sequence"
+      ],
+      "effect": "reach_safe_zone_state"
+    }
+  ]
+}

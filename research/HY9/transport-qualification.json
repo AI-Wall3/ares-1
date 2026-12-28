@@ -1,0 +1,47 @@
+{
+  "product": "ARES-1 HY9",
+  "status": "site_specific_transport_pending",
+  "human_occupancy_authorized": false,
+  "sol_minutes": 1479,
+  "geometries": [
+    {
+      "id": "regolith",
+      "description": "Pressure shell beneath a regolith overburden",
+      "assumed_cover_m": 3,
+      "assumed_density_kg_m3": 1600,
+      "assumed_overhead_areal_density_g_cm2": 480,
+      "reference_row": "regolith_mass_analog",
+      "GCR_solar_minimum": {"effective_mSv_per_sol": null, "regolith_neutrons_mSv_per_sol": null},
+      "GCR_solar_maximum": {"effective_mSv_per_sol": null, "regolith_neutrons_mSv_per_sol": null},
+      "SEP_event": {"effective_mSv_per_event": null, "peak_mSv_per_hour": null, "neutrons_mSv_per_event": null}
+    },
+    {
+      "id": "basalt-tube",
+      "description": "Pressure shell inside a lava tube beneath a basalt roof",
+      "assumed_cover_m": 5,
+      "assumed_density_kg_m3": 2850,
+      "assumed_overhead_areal_density_g_cm2": 1425,
+      "reference_row": "basalt_tube_mass_analog",
+      "GCR_solar_minimum": {"effective_mSv_per_sol": null, "regolith_neutrons_mSv_per_sol": null},
+      "GCR_solar_maximum": {"effective_mSv_per_sol": null, "regolith_neutrons_mSv_per_sol": null},
+      "SEP_event": {"effective_mSv_per_event": null, "peak_mSv_per_hour": null, "neutrons_mSv_per_event": null}
+    }
+  ],
+  "transport_requirements": [
+    "Surveyed location, topography, entrances, shafts, joints and pressure shell in a versioned directional geometry",
+    "Seasonal atmosphere and measured material composition, densities and moisture",
+    "GCR spectra for solar minimum and maximum plus a separately defined SEP event",
+    "Particle-by-particle and production-region scoring of secondary neutrons in regolith, atmosphere and structure",
+    "Adult body phantom, effective-dose convention, organ scoring, statistical uncertainty and sensitivity runs",
+    "Verification against a RAD detector model and independent acceptance of mission dose constraints"
+  ],
+  "published_reference": {
+    "paper_doi": "10.1029/2021JE007157",
+    "data_doi": "10.5281/zenodo.5953666",
+    "data_file": "radiation-benchmark.csv",
+    "analogue_density_g_cm3": 1.79,
+    "surface_pressure_pa": 753,
+    "modulation_MV": {"solar_minimum": 400, "solar_maximum": 1000, "separate_neutron_reference": 580},
+    "scope": "Areal-density interpolation through one homogeneous analog with published transport outputs. Figures 10 and 11. No local geometry, site-specific effective dose or qualification."
+  }
+}

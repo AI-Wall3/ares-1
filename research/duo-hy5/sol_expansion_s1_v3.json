@@ -1,0 +1,21 @@
+{
+  "ticket": "S1/Dario Solberg",
+  "artifact": "duo_data/sol_expansion_s1_v3.json",
+  "actions": [],
+  "placements": [],
+  "validation": {
+    "Kollisionen": "n/a",
+    "Bounds": "fehler",
+    "Roads": "fehler",
+    "ok": false,
+    "collision_pairs": [],
+    "roads_targets_exist": false,
+    "errors": [
+      {
+        "error": "invalid_json",
+        "detail": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+      }
+    ],
+    "report": "invalid_json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+  }
+}

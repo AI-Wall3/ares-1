@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ARES-1 HY10 roles and authority",
+  "description": "HY10-Entwicklungs- und Prüfvertrag. Aktivierung im Zielsystem erfordert unabhängige Qualifikation und signierte Freigabe.",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^HY10\\.[1-9][0-9]*$"
+    },
+    "timing": {
+      "type": "object",
+      "properties": {
+        "ticketMaxS": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5400
+        },
+        "clockUncertaintyMaxS": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1
+        },
+        "safetyTelemetryMaxAgeS": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "maxPeerLossS": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "hardAlarmReactionMaxS": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1
+        },
+        "earthOneWayMinS": {
+          "const": 240
+        },
+        "earthOneWayMaxS": {
+          "const": 1440
+        }
+      },
+      "required": [
+        "ticketMaxS",
+        "clockUncertaintyMaxS",
+        "safetyTelemetryMaxAgeS",
+        "maxPeerLossS",
+        "hardAlarmReactionMaxS",
+        "earthOneWayMinS",
+        "earthOneWayMaxS"
+      ],
+      "additionalProperties": false
+    },
+    "roles": {
+      "type": "object",
+      "properties": {
+        "deimos": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "asset",
+                  "budget",
+                  "site_public",
+                  "task",
+                  "decision_projection"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "plan_ticket",
+                  "diagnostic_ticket",
+                  "own_signed_approval",
+                  "own_journal"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        },
+        "phobos": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "safety",
+                  "zone",
+                  "balance",
+                  "bio_aggregate",
+                  "decision_projection"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "zone_or_safety_proposal",
+                  "own_signed_approval",
+                  "veto",
+                  "verification_trace",
+                  "own_journal"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        },
+        "earth": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "mission_report",
+                  "decision_projection"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "scope_bound_signed_approval"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        },
+        "controller": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "actuator_state",
+                  "calibrated_telemetry",
+                  "decision_projection",
+                  "controller_policy"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "safety_state",
+                  "actuation",
+                  "commit_ledger",
+                  "commit_fence"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        },
+        "bioController": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "pilot_telemetry",
+                  "pilot_policy"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "pilot_actuation",
+                  "signed_bio_aggregate"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        },
+        "crew": {
+          "type": "object",
+          "properties": {
+            "read": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "safety",
+                  "mission_report"
+                ]
+              }
+            },
+            "write": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "local_emergency_stop",
+                  "occupancy_hold"
+                ]
+              }
+            }
+          },
+          "required": [
+            "read",
+            "write"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "deimos",
+        "phobos",
+        "earth",
+        "controller",
+        "bioController",
+        "crew"
+      ],
+      "additionalProperties": false
+    },
+    "protection": {
+      "type": "object",
+      "properties": {
+        "priority": {
+          "const": "local_first"
+        },
+        "denyMissionIn": {
+          "const": [
+            "hold",
+            "emergency",
+            "recovery"
+          ]
+        },
+        "requirePhysicalReconciliationAfterInterruptedCommit": {
+          "const": true
+        },
+        "stopOutsideBudgets": {
+          "const": true
+        }
+      },
+      "required": [
+        "priority",
+        "denyMissionIn",
+        "requirePhysicalReconciliationAfterInterruptedCommit",
+        "stopOutsideBudgets"
+      ],
+      "additionalProperties": false
+    },
+    "ticket": {
+      "type": "object",
+      "properties": {
+        "requiredBindings": {
+          "const": [
+            "action_id",
+            "parameter_hash",
+            "zone_id",
+            "map_revision",
+            "policy_version",
+            "state_revision",
+            "scope",
+            "issued_at",
+            "deadline",
+            "fence",
+            "nonce"
+          ]
+        },
+        "approvalsBoundToFullTicket": {
+          "const": true
+        },
+        "currentGuardCheckUnderFence": {
+          "const": true
+        },
+        "replayRejected": {
+          "const": true
+        }
+      },
+      "required": [
+        "requiredBindings",
+        "approvalsBoundToFullTicket",
+        "currentGuardCheckUnderFence",
+        "replayRejected"
+      ],
+      "additionalProperties": false
+    },
+    "activation": {
+      "type": "object",
+      "properties": {
+        "qualifiedSignature": {
+          "const": true
+        },
+        "previousVersionValidated": {
+          "const": true
+        },
+        "requiredAction": {
+          "const": "change_safety_limits"
+        }
+      },
+      "required": [
+        "qualifiedSignature",
+        "previousVersionValidated",
+        "requiredAction"
+      ],
+      "additionalProperties": false
+    },
+    "actions": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/action"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "timing",
+    "roles",
+    "protection",
+    "ticket",
+    "activation",
+    "actions"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "action": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "survey",
+            "create_task",
+            "routine_freight",
+            "diagnose",
+            "routine_build",
+            "resume_build",
+            "restart_p2",
+            "reopen_zone",
+            "qualified_contact",
+            "ivc_entry",
+            "new_zone_geometry",
+            "change_safety_limits",
+            "activate_weights",
+            "expand_pv",
+            "expand_fleet",
+            "manifest_emergency",
+            "manifest_research",
+            "shed_load",
+            "evacuate",
+            "isolate_zone"
+          ]
+        },
+        "requester": {
+          "type": "string",
+          "enum": [
+            "deimos",
+            "phobos",
+            "controller"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "solo",
+            "duo",
+            "earth",
+            "protect"
+          ]
+        },
+        "approvals": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "deimos",
+              "phobos",
+              "earth"
+            ]
+          }
+        },
+        "guards": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "effect": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        }
+      },
+      "required": [
+        "id",
+        "requester",
+        "mode",
+        "approvals",
+        "guards",
+        "effect"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

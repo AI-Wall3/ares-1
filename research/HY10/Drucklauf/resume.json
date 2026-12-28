@@ -1,0 +1,188 @@
+{
+  "provenance": {
+    "sourceRoot": "<projekt>",
+    "node": "v26.13.1",
+    "fixture": "Offline-DOM/VM aus HY10, tatsächliche UI-Handler und Simulationsschritte, Standard-Schrittweite bis 5 min",
+    "sha256": {
+      "ares1_hy10_catalogue.js": "aace80ee57a3ab96a5db9425476d665ac3c189eb3f2c21279611d235abd11cde",
+      "ares1_hy10_questions.js": "db97768807d194b6a6b56bc2e5c5f7d84ca54084009cd7b2c4ef10e3de949ff0",
+      "ares1_hy6_colony.js": "6cf095ec87a7ece48e4ae702aab3c819676a2ecbe7c4778fe89ef0655beb5af3",
+      "ares1_hy7_map.js": "a98d3540a54a75acb659ee8ce059181d2a66c6358c1644e43c4bfa60a1c036b9",
+      "ares1_hy9_mission.js": "7e96b80446ba9b1240957cbafad02769320344bd9b5d5573972713817f819ccb",
+      "ares1_labor_hy10.html": "c419709194403f12cfd61898bd9bf4f7dd7daee2e935f66afa17e2b010c39b32",
+      "ares1_labor_hy10.js": "98003d9ef4e8dabb5e962c8e90006b93bb42da272d410003e19419ea2a376a32",
+      "mars_asset_generator.js": "c9567cd9d876e50b1631395e935581fa279d5b738c29e37a70e908f3eb131aea",
+      "tests/test_ares1_hy10.cjs": "02f00fdba3900d56c47b0e45f2625c9565ef1421e2e04142fe6e0a5243c4de2f"
+    }
+  },
+  "elapsedMs": 3438,
+  "worldBytes": 77814,
+  "importResult": {
+    "ok": true,
+    "sol": 26,
+    "agents": 6,
+    "events": 23
+  },
+  "from": [
+    {
+      "sol": 26,
+      "simMin": 37336,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 128.8907496957211,
+        "wa": 105,
+        "fo": 334.96536511151743,
+        "ma": 2.0236084156173355,
+        "kn": 2.009120252818069
+      },
+      "toolCoverage": 1,
+      "morale": 0.6469376476317735,
+      "power": "normal",
+      "events": {
+        "power_day": 25,
+        "supply_day": 25,
+        "role_change": 5,
+        "resident_question": 1
+      },
+      "missionLog": 1,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": false,
+      "crack": null,
+      "rng": -2046772332
+    },
+    {
+      "sol": 26,
+      "simMin": 37336,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 128.8907496957211,
+        "wa": 105,
+        "fo": 334.96536511151743,
+        "ma": 2.0236084156173355,
+        "kn": 2.009120252818069
+      },
+      "toolCoverage": 1,
+      "morale": 0.6469376476317735,
+      "power": "normal",
+      "events": {
+        "power_day": 25,
+        "supply_day": 25,
+        "role_change": 5,
+        "resident_question": 1
+      },
+      "missionLog": 1,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": false,
+      "crack": null,
+      "rng": -2046772332
+    }
+  ],
+  "final": [
+    {
+      "sol": 31,
+      "simMin": 44731,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 134.43474969571722,
+        "wa": 105,
+        "fo": 342.8403651114872,
+        "ma": 0,
+        "kn": 2.009120252818069
+      },
+      "toolCoverage": 1,
+      "morale": 0.5948611324767171,
+      "power": "normal",
+      "events": {
+        "power_day": 30,
+        "supply_day": 30,
+        "role_change": 5,
+        "resident_question": 3
+      },
+      "missionLog": 1,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": false,
+      "crack": null,
+      "rng": 1983024464
+    },
+    {
+      "sol": 31,
+      "simMin": 44731,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 134.43474969571722,
+        "wa": 105,
+        "fo": 342.8403651114872,
+        "ma": 0,
+        "kn": 2.009120252818069
+      },
+      "toolCoverage": 1,
+      "morale": 0.5877166279999092,
+      "power": "normal",
+      "events": {
+        "power_day": 30,
+        "supply_day": 30,
+        "role_change": 5,
+        "resident_question": 1
+      },
+      "missionLog": 1,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": false,
+      "crack": null,
+      "rng": 1230882700
+    },
+    {
+      "sol": 31,
+      "simMin": 44731,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 134.43474969571722,
+        "wa": 105,
+        "fo": 342.8403651114872,
+        "ma": 0,
+        "kn": 2.009120252818069
+      },
+      "toolCoverage": 1,
+      "morale": 0.5948611324767171,
+      "power": "normal",
+      "events": {
+        "power_day": 30,
+        "supply_day": 30,
+        "role_change": 5,
+        "resident_question": 3
+      },
+      "missionLog": 1,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": false,
+      "crack": null,
+      "rng": 1983024464
+    }
+  ],
+  "immediateAgentsSame": true,
+  "continuedAgentsSame": false,
+  "controlAgentsSame": true,
+  "before": {
+    "runId": "hy10-mx77dwfz-2",
+    "curveSol": 25,
+    "minute": 360
+  },
+  "after": {
+    "runId": "hy10-mx77dwfz-2",
+    "curveSol": null,
+    "minute": 37336
+  }
+}

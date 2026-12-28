@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ARES-1 | HY10 Mission Control</title>
+<link rel="stylesheet" href="ares1_labor_hy6.css"><link rel="stylesheet" href="ares1_labor_hy9.css"><style>
+.cvbar #mapHints[aria-pressed="true"]{border-color:var(--a);color:var(--a)}
+#mapAudit{color:var(--m);white-space:normal}
+#restore [hidden]{display:none}
+#hy10Preview{max-height:24rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#hy10Questions{margin-top:12px}
+</style></head><body>
+<div id="setup"><div class="card launch">
+<div class="launch-photo"><div><p class="ident">ARES‑1 / HY10</p><h1>Mars Mission Control</h1></div><small>Vera Rubin Ridge · NASA/JPL-Caltech/MSSS</small></div>
+<div class="launch-content">
+<p class="intro">Führe eine Marskolonie durch Staubstürme, Systemausfälle und verzögerte Entscheidungen zwischen Mars und Erde.</p>
+<div class="launch-fields"><label>Simulierte Besatzung <input id="popN" type="number" min="6" max="1000" value="100"></label>
+<label>Seed <input id="seedN" type="number" value="2026"></label></div>
+<button id="referenceCrew" type="button">Referenzbesatzung · 6 Personen</button>
+<details><summary>Agenteneinstellungen</summary>
+<label class="toggle"><input id="piano" type="checkbox" checked> PIANO für Bewohner</label>
+<label class="toggle"><input id="duoOn" type="checkbox"> Lokale Modelle für den Duo-Dialog</label>
+<div class="launch-fields"><label>Deimos <input id="duoModelA" list="duoModelList" value="qwen2.5-coder:7b"></label>
+<label>Phobos <input id="duoModelB" list="duoModelList" value="qwen2.5-coder:1.5b"></label></div>
+<datalist id="duoModelList"></datalist></details>
+<div hidden><input id="host" value="http://127.0.0.1:11434"><input id="model" value="qwen2.5-coder:7b"><input id="conc" value="2"><input id="llmOn" type="checkbox"><input id="labdevOn" type="checkbox"></div>
+<div id="restore" class="restore" hidden><div id="restoreInfo" class="mono">–</div>
+<div class="bar"><button id="restoreLoad" class="go">HY10-Simulationszustand laden</button><button id="restoreDrop">HY10-Simulationszustand verwerfen</button><button id="restoreLegacy">Älteren Simulationszustand übernehmen</button></div></div>
+<div id="pre" class="mono" style="font-size:11.5px;color:var(--m);line-height:1.6"></div>
+<button class="go" id="start">Mission starten</button></div></div></div>
+<header><h1><i></i>ARES‑1 <span>HY10</span></h1>
+<div class="bar mono"><span id="clock">SOL 1</span><span id="pop"></span><span id="bauV" style="color:var(--m)"></span><span id="inbV" style="color:var(--m)"></span><span id="wmV" style="color:var(--m)"></span><span id="duoV" style="color:var(--m)"></span><span id="ldV" style="color:var(--a)"></span><span id="llmS" style="color:var(--m)"></span></div>
+<div class="bar"><button id="pz">Pause</button><button class="sp on" data-v="1">x1</button><button class="sp" data-v="4">x4</button><button class="sp" data-v="16">x16</button><button class="sp" data-v="64">x64</button><button id="exp">Zeitreihe CSV</button><button id="expj">JSON-Export</button><button id="impBtn">Welt laden</button><input id="impFile" type="file" accept=".json,application/json" style="display:none"><button id="snapBtn">Snapshot</button><button id="expl">Log CSV</button></div></header>
+<section class="mission" aria-label="Missionszentrale">
+  <div class="mission-top">
+    <div><p class="ident">Mars Operations</p><h2>Missionslage</h2></div>
+    <div class="bar"><button id="hy9Minute24">+24 min</button><button id="hy9Sol">+1 Sol</button><button id="hy9Sols25">+25 Sols</button><button id="hy9Export">Evidenz JSON</button><button class="go" id="hy10Check">HY10-Fragen auswerten</button></div>
+  </div>
+  <details id="hy10Questions" class="case" hidden>
+    <summary id="hy10Summary">Antworten der Sandbox</summary>
+    <div class="bar"><button id="hy10Markdown">Bericht laden (.md)</button><button id="hy10Json">Bericht mit Laufdaten laden (.json)</button></div>
+    <pre id="hy10Preview" class="mono" tabindex="0" aria-label="Antworten aus dem Simulationslauf"></pre>
+  </details>
+  <div class="mission-readings">
+    <div><span>Stromversorgung</span><strong id="hy9Grid">—</strong><small id="hy9GridDetail">—</small></div>
+    <div><span>Lebenserhaltung</span><strong id="hy9Life">—</strong><small id="hy9LifeDetail">—</small></div>
+    <div><span>Erde ↔ Mars</span><strong id="hy9Delay">24 min</strong><small id="hy9EarthStatus">Ein Weg · 48 min hin und zurück</small></div>
+    <div><span>Strahlungsnachweis</span><strong class="pending">Belegung gesperrt</strong><small>Regolith und Basalt · Transportlauf ausstehend</small></div>
+  </div>
+  <div class="mission-operations">
+    <div class="case"><h3>Strukturriss am Habitat</h3><p id="hy9CrackState">Kein offener Vorfall</p>
+      <div class="bar"><button id="hy9Crack">Riss melden</button><button id="hy9EarthReply" disabled>Erde · Freigabe erteilen</button></div>
+      <details><summary>Segment nach Reparatur öffnen</summary>
+        <label class="toggle"><input id="hy9Pressure" type="checkbox"> Drucktest bestanden</label>
+        <label class="toggle"><input id="hy9Inspection" type="checkbox"> Phobos-Inspektion bestanden</label>
+        <button id="hy9Reopen" disabled>30 kg buchen und öffnen</button>
+      </details>
+    </div>
+    <div class="case"><h3>Systemtests</h3><div class="bar">
+      <button id="hy9Storm">N−1 + Staub · 25 Sols</button>
+      <button id="hy9Trains" title="Tankvorräte auf höchstens vier Sols begrenzen und beide Prozesszüge zehn Sols abschalten">Prozessausfall · 4 Sols Vorrat</button>
+      <button id="hy9Zone">Zutrittstest</button>
+      <button id="hy9Bio">Kulturdrift starten</button>
+      <button id="hy9BioStop" disabled>Bio-Controller · isolieren</button>
+      </div><p id="hy9BioStatus">Bioreaktor ohne Anrechnung auf den O₂-Bedarf</p><p id="hy9Notice" role="status"></p></div>
+    <div class="case telemetry"><h3>Missionsprotokoll</h3><ol id="hy9Events" aria-label="Letzte Missionsereignisse"></ol></div>
+  </div>
+</section>
+<main>
+<div class="w col-main">
+  <div class="cvbar mono"><span id="camLbl" style="color:var(--m)">100%</span><button id="camOut">−</button><button id="camIn">+</button><button id="camFit">Einpassen</button><button id="camOne">1:1</button><button id="mapHints" aria-pressed="false" title="Zonen, Terrainänderungen und Konflikte anzeigen">Planung</button><span id="mapAudit" role="status"></span></div>
+  <div class="cvwrap" id="cvWrap"><canvas id="c" width="800" height="450" aria-label="Isometrische Koloniekarte"></canvas></div>
+  <div class="card"><h3>Zeitreihen (O₂ · Nahrung · Moral · Ungleichheit · Spezialisierung)</h3><canvas id="ch" width="800" height="130" style="background:#2a1e16;cursor:default"></canvas>
+  <div class="mono" id="leg" style="font-size:11px;color:var(--m);margin-top:4px"></div></div>
+  <section class="card comm"><h3>Kommunikation &amp; Ereignisse · chronologisch</h3>
+    <div class="commgrid"><div><h4>Kommunikation</h4><div id="comm"></div></div><div><h4>Ereignisse &amp; Befehle</h4><div id="evlog"></div></div></div>
+    <details><summary>Roh-Log (kompakt)</summary><div id="log"></div></details>
+  </section>
+</div>
+<div class="w col-right">
+  <div class="card grain"><h3>Fracht und Forschungsnachweis</h3>
+    <div class="row"><span>Frage</span><span id="rqQ" class="mono">–</span></div>
+    <div class="bar"><button id="hy8Approve">Fracht beantragen</button><button id="hy9EarthCargo" disabled>Erde · Fracht freigeben</button><button id="hy8Install">Forschungsmodul einbauen</button></div>
+    <div id="hy8Flight" class="mono">Kein offener Erdflug</div><div id="hy8Result" class="mono" aria-live="polite"></div>
+    <select id="rqSel" style="width:100%"><option value="rq1">RQ1 · Umweltbedingungen</option><option value="rq2">RQ2 · Ressourcen &amp; Bauen</option><option value="rq3">RQ3 · Infrastruktur</option><option value="rq4">RQ4 · Normen &amp; Arbeitsteilung</option><option value="rq5">RQ5 · Selbstentwicklung</option></select>
+    <div id="rqMetrics" class="mono" style="font-size:10.5px;color:var(--m);margin-top:5px;max-height:76px;overflow:auto"></div>
+    <div class="bar" style="margin-top:5px"><button id="rqDust">Staubsturm</button><button id="rqScarce">Mangel</button><button id="rqFail">Ausfall</button><button id="rqExport">Export</button></div>
+    <div id="rqFind" class="mono" style="font-size:10.5px;color:var(--a);margin-top:5px;max-height:76px;overflow:auto"></div>
+    <details><summary>Befunde (Rohdaten)</summary><div id="rqRaw" class="mono" style="font-size:10px;color:var(--m);max-height:90px;overflow:auto"></div></details>
+  </div>
+  <div class="card"><h3>Ressourcen &amp; Lager</h3><div id="res"></div>
+    <details id="buildingValues"><summary>Gebäude-Wertetabelle</summary>
+      <label for="buildingChoice">Gebäude</label><select id="buildingChoice"></select>
+      <div id="buildingProfile"></div><div id="buildingPeriods" class="mono"></div>
+      <div class="stock-scroll"><table><thead><tr>
+        <th scope="col">Ressource</th><th scope="col">Verbrauch</th><th scope="col">Abgabe</th>
+        <th scope="col">Verbr. Vortag</th><th scope="col">Abg. Vortag</th><th scope="col">Kapazität</th>
+      </tr></thead><tbody id="buildingBody"></tbody></table></div>
+    </details><div class="row"><span>Governance</span><span id="pol" class="mono"></span></div></div>
+  <div class="card"><h3>Direktive an den Rat</h3><input id="cmd" style="width:100%" placeholder="z.B. Forschung priorisieren, Steuer 20%, Rationen">
+    <div id="dir" style="color:var(--a);margin-top:5px;font-size:12px"></div></div>
+  <div hidden><h3>Labor-Dev</h3>
+    <div class="row"><span>Modul-Evolution</span><span id="ldOn" class="mono">–</span></div>
+    <div class="row"><span>Phase</span><span id="ldPhase" class="mono">–</span></div>
+    <div class="row"><span>Entwürfe / aktiv</span><span id="ldCount" class="mono">0 / 0</span></div>
+    <div class="row"><span>Letztes Deploy</span><span id="ldLast" class="mono">–</span></div>
+    <div class="row"><span>Welt-Hash</span><span id="ldHash" class="mono">–</span></div>
+    <div class="cyc" id="ldCycle"><i data-k="tag"></i><i data-k="duemmerung"></i><i data-k="nacht"></i><i data-k="deploy"></i></div>
+    <div class="bar" style="margin-top:6px"><button id="ldPreview">Preview</button><button id="ldDeploy">Jetzt deployen</button><button id="ldRollback">Rollback</button></div>
+    <details><summary>Entwürfe, Diff &amp; Log</summary><div id="ldDrafts" class="mono" style="font-size:10.5px;color:var(--m);max-height:64px;overflow:auto;margin-top:5px"></div>
+      <div id="ldDiff" class="mono" style="font-size:10.5px;color:var(--a);margin-top:4px"></div>
+      <div id="ldLog" class="mono" style="font-size:10.5px;color:var(--m);max-height:84px;overflow:auto;margin-top:4px"></div></details>
+  </div>
+  <div class="card"><h3>Baumeister · Postkasten (Rat)</h3>
+    <div class="row"><span>Status</span><span id="bauS" class="mono">–</span></div>
+    <div id="bauPost" style="color:var(--m);font-size:11.5px;max-height:76px;overflow:auto;margin:4px 0"></div>
+    <details><summary>Baumeister-Log</summary><div id="bauLog" style="color:var(--m);font-size:11px;margin-top:4px"></div></details></div>
+  <div class="card"><h3>Inbetriebnahme · Bauwerke</h3>
+    <div class="row"><span>Status</span><span id="inbS" class="mono">–</span></div>
+    <div id="inbList" style="color:var(--m);font-size:11.5px;max-height:80px;overflow:auto"></div></div>
+  <div class="card"><h3>Duo-Dialog · Deimos und Phobos</h3>
+    <div class="row"><span>Status</span><span id="duoS" class="mono">–</span></div>
+    <div class="row"><span>Worldbuilder</span><span id="godE" class="mono">⚡100 · Ruf 40 · Stabilität 100%</span></div>
+    <ol id="duoWeek" aria-label="Rollen im Wochenplan"></ol>
+    <div id="duoJobs" aria-label="Duo-Aufträge"></div>
+    <div id="duoW" style="color:var(--a);font-size:11px"></div><div id="duoList" style="color:var(--m);font-size:11.5px;max-height:160px;overflow:auto"></div>
+    <details><summary>Quellen-geprüfter Lagebericht</summary><div id="duoRep" style="max-height:180px;overflow:auto"></div></details></div>
+  <div class="card"><h3>Werkzeugmeister · Aufträge</h3>
+    <div class="row"><span>Status</span><span id="wmS" class="mono">–</span></div>
+    <div id="wmList" style="color:var(--m);font-size:11.5px;max-height:80px;overflow:auto"></div></div>
+  <div class="card"><h3>Agent (Klick auf Karte)</h3><div id="insp" style="color:var(--m);font-size:12px">–</div></div>
+</div>
+</main>
+<script src="mars_asset_generator.js"></script><script src="ares1_hy6_colony.js?v=1"></script><script src="ares1_hy7_map.js?v=1"></script><script src="ares1_hy9_mission.js"></script><script src="ares1_hy10_catalogue.js"></script><script src="ares1_hy10_questions.js"></script><script src="ares1_labor_hy10.js"></script></body></html>

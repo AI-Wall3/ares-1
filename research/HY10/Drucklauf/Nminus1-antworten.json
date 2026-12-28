@@ -1,0 +1,4747 @@
+{
+  "product": "ARES-1 HY10",
+  "schemaVersion": 1,
+  "counts": {
+    "laufbelegt": 2,
+    "teilbelegt": 13,
+    "nachweis_erforderlich": 63
+  },
+  "answers": [
+    {
+      "id": "A1",
+      "title": "Primärer und sekundärer Landepunkt mit Höhenprofil und Gefälle",
+      "derived": false,
+      "verification": "Zwei Standortdatensätze mit Koordinaten, Höhenraster, Neigungsstatistik und Auflösung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zwei Standortdatensätze mit Koordinaten, Höhenraster, Neigungsstatistik und Auflösung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A2",
+      "title": "Zusammensetzung, Perchlorat und Korngrößen des Regoliths",
+      "derived": false,
+      "verification": "Standortgebundene Probenserie mit Mineralogie, Perchlorat-Massenanteil und Korngrößenverteilung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Standortgebundene Probenserie mit Mineralogie, Perchlorat-Massenanteil und Korngrößenverteilung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A3",
+      "title": "Wassereis: Tiefe, Volumen und Zugänglichkeit",
+      "derived": false,
+      "verification": "Radarprofile und unabhängige Tiefenkalibrierung mit Eismächtigkeit, Volumenunsicherheit und Abbaubarkeit zusammenführen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Radarprofile und unabhängige Tiefenkalibrierung mit Eismächtigkeit, Volumenunsicherheit und Abbaubarkeit zusammenführen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A4",
+      "title": "Ressourcenkarte von Metallen, Silikaten und Sulfaten",
+      "derived": false,
+      "verification": "Rasterkarten für Metalle, Silikate und Sulfate mit Probennachweisen, Gehalten und Abbaugrenzen registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rasterkarten für Metalle, Silikate und Sulfate mit Probennachweisen, Gehalten und Abbaugrenzen registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A5",
+      "title": "Staub, Strahlung und UV im Jahresverlauf",
+      "derived": false,
+      "verification": "Marsjahresreihe für Stauboptik, UV-Fluss und GCR mit Datenlücken und Kalibrierung importieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Marsjahresreihe für Stauboptik, UV-Fluss und GCR mit Datenlücken und Kalibrierung importieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A6",
+      "title": "PHITS-/Geant4-Transport pro Habitat, Solarminimum und -maximum, Sekundärneutronen",
+      "derived": false,
+      "verification": "Pro Geometrie geprüfte PHITS- oder Geant4-Läufe für GCR-Minimum, GCR-Maximum, SEP und Neutronen mit Dosisgrößen, Unsicherheit und Geometriehash importieren.",
+      "status": "teilbelegt",
+      "specification": "regolith: 3 m · 1.600 kg/m³ · 480 g/cm² · Belegung gesperrt / basalt-tube: 5 m · 2.850 kg/m³ · 1.425 g/cm² · Belegung gesperrt.",
+      "evidence": "radiation · modellierte Geometrie, Berechnung aus angenommener Dicke und Dichte.",
+      "risk": "Standortspezifischer Nachweis für effektive Dosis und Sekundärneutronen erforderlich.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "A7",
+      "title": "Ergänzung 1 · SEP-Schutz und Ereignisnachweis",
+      "derived": true,
+      "verification": "SEP-Ereignisspektren, Schutzraumdosis und gemessene Zeiten bis zur Schutzbelegung zusammenführen.",
+      "status": "nachweis_erforderlich",
+      "specification": "SEP-Ereignisspektren, Schutzraumdosis und gemessene Zeiten bis zur Schutzbelegung zusammenführen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A8",
+      "title": "Ergänzung 1 · Persönliches Dosisbudget und Glas",
+      "derived": true,
+      "verification": "Dosis je Aufenthaltszone und Person integrieren und Öffnungen bzw. Verglasung in der Transportgeometrie miterfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Dosis je Aufenthaltszone und Person integrieren und Öffnungen bzw. Verglasung in der Transportgeometrie miterfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "A9",
+      "title": "Ergänzung 1 · Abnahme von Geometrie, Transport und Besatzungsexposition",
+      "derived": true,
+      "verification": "Geometrie, Strahlungstransport und unabhängige Freigabe auf dieselbe Habitatversion binden.",
+      "status": "teilbelegt",
+      "specification": "2 von 2 Geometrien für Belegung gesperrt.",
+      "evidence": "radiation[].allow · Freigabestatus der Habitatkonfigurationen.",
+      "risk": "Standortspezifischer Transport und externe Freigabe müssen dieselbe Geometrie referenzieren.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "B10",
+      "title": "Stückzahlen und Klassen",
+      "derived": false,
+      "verification": "Robotereinheiten nach Klasse, Anzahl, Serienkennung, Auftrag und Verfügbarkeit inventarisieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Robotereinheiten nach Klasse, Anzahl, Serienkennung, Auftrag und Verfügbarkeit inventarisieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B11",
+      "title": "Leistung, Akkus, Ladezyklen und Redundanz",
+      "derived": false,
+      "verification": "Pro Einheit Leistungsaufnahme, Akkukapazität, Ladeereignisse und Ausfallreserve erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Einheit Leistungsaufnahme, Akkukapazität, Ladeereignisse und Ausfallreserve erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B12",
+      "title": "Autonomie pro Klasse",
+      "derived": false,
+      "verification": "Pro Klasse zulässige autonome Aktionen, Zeitgrenzen und sichere Zustände gegen Störläufe testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Klasse zulässige autonome Aktionen, Zeitgrenzen und sichere Zustände gegen Störläufe testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B13",
+      "title": "Mesh, Latenz, Bandbreite und Ausfälle",
+      "derived": false,
+      "verification": "Mesh-Topologie und Zeitstempel je Hop erfassen. Durchsatz, Paketverlust und Partition im Lauf messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Mesh-Topologie und Zeitstempel je Hop erfassen. Durchsatz, Paketverlust und Partition im Lauf messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B14",
+      "title": "Selbstreparatur und Grenzen der Reproduktion",
+      "derived": false,
+      "verification": "Austauschbare Baugruppen, Bestandsverbrauch und Wiederinbetriebnahme für Reparaturen erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Austauschbare Baugruppen, Bestandsverbrauch und Wiederinbetriebnahme für Reparaturen erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B15",
+      "title": "Bioburden-Anforderung je Rover",
+      "derived": false,
+      "verification": "Roverkontaktflächen und gemessene Sporenlast mit Flächeneinheit, Nachweisgrenze und Freigabe verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Roverkontaktflächen und gemessene Sporenlast mit Flächeneinheit, Nachweisgrenze und Freigabe verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B16",
+      "title": "Zutritts- und Kontaminationsmatrix",
+      "derived": false,
+      "verification": "Zutrittsmatrix über Roboter, Zonen, Kontaktarten und unbestätigte bzw. verunreinigte Routen testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zutrittsmatrix über Roboter, Zonen, Kontaktarten und unbestätigte bzw. verunreinigte Routen testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "B17",
+      "title": "Ergänzung 5 · Prüfnachweis und Unterbrechung der Rein-Kette",
+      "derived": true,
+      "verification": "Rein-Kette mit Gerätesiegel, Probenübergabe, Kontaktprotokoll und Negativkontrollen belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rein-Kette mit Gerätesiegel, Probenübergabe, Kontaktprotokoll und Negativkontrollen belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C18",
+      "title": "Lageplan für Habitate, Gewächshaus, Energie und Kühlung",
+      "derived": false,
+      "verification": "Bauflächen, drucktragende Module, Energie- und Wärmeversorgung vermessen und Leitungswege zuordnen.",
+      "status": "teilbelegt",
+      "specification": "9 Kartenmodule: hab (34,18 · 12×9 Rasterzellen), gh (8,6 · 14×8 Rasterzellen), isru (58,6 · 13×8 Rasterzellen), sol (8,30 · 16×9 Rasterzellen), fab (56,31 · 14×8 Rasterzellen), lab (34,5 · 12×7 Rasterzellen), med (20,19 · 8×7 Rasterzellen), gov (52,19 · 8×7 Rasterzellen), pad (34,33 · 12×8 Rasterzellen).",
+      "evidence": "layout · ganzzahlige Rasterkoordinaten der aktiven Welt.",
+      "risk": "Lageplan im Kartenraster ohne physische Leitungs-, Kühlungs- und Vermessungsdaten.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "C19",
+      "title": "ISRU- und Importquote je Massengrenze",
+      "derived": false,
+      "verification": "Je Materialcharge beschaffte Masse, ISRU-Ausbeute, Erdimport und Verluste nach Systemgrenze erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Je Materialcharge beschaffte Masse, ISRU-Ausbeute, Erdimport und Verluste nach Systemgrenze erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C20",
+      "title": "Druckverfahren, Strukturintegrität und Abschirmung",
+      "derived": false,
+      "verification": "Druckhülle, Schichtaufbau, Nahtprüfung, Drucktest und Strahlungstransport für dieselbe Konfiguration prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Druckhülle, Schichtaufbau, Nahtprüfung, Drucktest und Strahlungstransport für dieselbe Konfiguration prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "C21",
+      "title": "Luftschleusen, Druckkaskaden und Schutzräume",
+      "derived": false,
+      "verification": "Luftschleusen und Druckzonen mit Druckdifferenzen, Kaskaden, Notunterkunftskapazität und Störfällen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Luftschleusen und Druckzonen mit Druckdifferenzen, Kaskaden, Notunterkunftskapazität und Störfällen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D22",
+      "title": "Primär- und Sekundärenergie",
+      "derived": false,
+      "verification": "Reaktor- und PV-Leistung, Reserve und Übergänge je Sol erfassen. Hardware, Leistungsgrenzen und Alterung getrennt qualifizieren.",
+      "status": "teilbelegt",
+      "specification": "4 × 10 kWe Reaktorleistung und 18 kW PV-Nennleistung auslegungsseitig. Zusatz-PV: 0 kW. Bilanz seit Missionsstart: 18.487,5 kWh Reaktor, 282,47 kWh PV.",
+      "evidence": "mission.scale und mission.totals · Nennwerte sind Modellannahmen, gerundet auf 0,01 kW bzw. kWh.",
+      "risk": "Start, Alterung und Verfügbarkeit realer Energiequellen erfordern Hardwaredaten.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D23",
+      "title": "Speicher, Lastmanagement und Winterbetrieb",
+      "derived": false,
+      "verification": "Speicherzustand, Ladeströme, Lastabwurf und Winterprofil über einen saisonalen Vergleich erfassen.",
+      "status": "teilbelegt",
+      "specification": "48 kWh Speicher (Modellannahme), 30,26 kWh aktuelle Speicherladung. 740,16 kWh zivile Last nicht bedient, inklusive angeordneter Abschaltungen.",
+      "evidence": "mission.reserves.batteryKWh und mission.totals.civicShortKWh · Rundung 0,01 kWh.",
+      "risk": "Ein standortspezifisches Winterprofil und ein thermisches Batteriemodell fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D24",
+      "title": "Lastkurve über einen Mars-Sol",
+      "derived": false,
+      "verification": "Einen vollständigen Sol mit Energie je Last und Zeitfenster erfassen. Lastalternativen unter identischer Besatzung vergleichen.",
+      "status": "laufbelegt",
+      "specification": "Sol 25 · 1479 min · 25 Zeitfenster. Habitat 345,1 kWh, Elektrolyse 36,89 kWh, Bagger 43,91 kWh und Drucker 17,84 kWh. Die Stundenmittel stehen in der Lastkurve.",
+      "evidence": "power.days, Sol 25 · integrierte Modellenergie je Zeitfenster. Rundung 0,01 kWh oder kW.",
+      "risk": "Fenstermittel bilden Spitzen innerhalb eines Zeitschritts nicht ab. Der letzte Abschnitt hat 39 min.",
+      "answer": "Im Sandbox-Lauf belegt"
+    },
+    {
+      "id": "D25",
+      "title": "Ausfall eines Reaktors",
+      "derived": false,
+      "verification": "Einen von vier Reaktoren deaktivieren und Habitat, Wasserextraktion und Lastabwurf über denselben Störzeitraum beobachten.",
+      "status": "laufbelegt",
+      "specification": "Das Lastmanagement versorgt das Habitat vor der Wasserextraktion. 36.975 min mit drei aktiven Blöcken. 0 kWh elektrische Habitat-Unterdeckung, 228,08 kg Wasser aus dem Eisvorrat und 740,16 kWh zivile Nichtversorgung. Fehlmengen H₂O/O₂/Nahrung: 0 kg / 0 kg / 0 kg.",
+      "evidence": "power.byReactorCount[3] · aggregierte Ist-Werte, Rundung 0,01 im jeweiligen Maß. Missionslog #2",
+      "risk": "Ergebnis gilt für die beobachteten Intervalle und Vorräte. Gleichzeitiger Ausfall von Prozesszügen verändert die Rangfolge der Engpässe.",
+      "answer": "Im Sandbox-Lauf belegt"
+    },
+    {
+      "id": "D26",
+      "title": "Wasser, Sauerstoff und Nahrung im Habitat",
+      "derived": false,
+      "verification": "Wasser, O₂ und Nahrung von Produktion und Verbrauch bis zu Vorrat, Fehlmenge und Regeneration bilanzieren.",
+      "status": "teilbelegt",
+      "specification": "Verbrauch H₂O/O₂/Nahrung: 406,14 kg / 126 kg / 101,54 kg. Maximale numerische Restfehler je Schritt: 1.24e-14 kg / 1.73e-14 kg / 5.14e-14 kg.",
+      "evidence": "mission.totals, stocks und mission.reserves · Restfehler bilden numerische Konsistenz des Teilmodells ab.",
+      "risk": "Vorratspools und Nahrungsproduktion bilden einen begrenzten Modellkreislauf. Nährstoff- und Abfallpfade fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D27",
+      "title": "Abfall, Recycling und Prozessverluste",
+      "derived": false,
+      "verification": "Rückgewinnung und Verlust je Stoffstrom und Abfallklasse über dieselbe Zyklusgrenze messen.",
+      "status": "teilbelegt",
+      "specification": "385,8 kg zurückgeführtes Grauwasser und 20,31 kg Abfluss aus erfasstem Grauwasserüberlauf und 5 % des Habitatverbrauchs. Der übrige Habitatverbrauch fließt dem Grauwasservorrat zu.",
+      "evidence": "mission.totals.waterRecovered und greyDiscarded · 95 % sind Modellannahme. Massenrundung 0,01 kg.",
+      "risk": "Spezifische Abfallklassen, Kontamination und weitere Recyclingpfade fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D28",
+      "title": "End-to-End-Energie pro kg Wasser, O₂ und CH₄",
+      "derived": false,
+      "verification": "Für H₂O, O₂ und CH₄ den Leistungsbedarf von Gewinnung bis Speicherung auf Produktmasse beziehen.",
+      "status": "teilbelegt",
+      "specification": "1,7 kWh/kg Wasser aus Eisvorrat · 6 kWh/kg O₂ aus Elektrolyse.",
+      "evidence": "mission.totals.loadKWh geteilt durch zugehörige Produktmasse · Rundung 0,01 kWh/kg.",
+      "risk": "Die Grenzen umfassen den modellierten Prozessschritt. Gewinnung, Aufbereitung, Speicherung und CH₄-Energiepfad brauchen eigene Messgrößen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D29",
+      "title": "Geschlossene H₂O/H₂/O₂/CO₂/C-Bilanz mit Verlustpfaden",
+      "derived": false,
+      "verification": "H-, O- und C-Eingänge, Lagerung, Abgas, Methanabzug, Rückgewinnung und Habitatreserve pro Zyklus buchen.",
+      "status": "teilbelegt",
+      "specification": "173,08 kg H₂O zur Elektrolyse, 153,72 kg O₂ und 19,36 kg rechnerisches H₂-Nebenprodukt.",
+      "evidence": "mission.totals.waterToElectrolysis, o2 und h2 · Massenrundung 0,01 kg.",
+      "risk": "Der weitere Wasserstoffpfad, Kohlenstoffinventar und CH₄-Abzug sind außerhalb dieser Teilbilanz.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "D30",
+      "title": "Ergänzung 4 · Kraftwerkabstand und Wärmeabfuhr",
+      "derived": true,
+      "verification": "Reaktorstrecke, Streustrahlung, Verkabelungsverlust, Wärmelast und Radiatorleistung im Standortmodell koppeln.",
+      "status": "nachweis_erforderlich",
+      "specification": "Reaktorstrecke, Streustrahlung, Verkabelungsverlust, Wärmelast und Radiatorleistung im Standortmodell koppeln.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "D31",
+      "title": "Ergänzung 3 · Tageskapazität und Herkunft der Vorräte",
+      "derived": true,
+      "verification": "Vorratshistorie, Stoffstromherkunft und nutzbare Tageskapazität pro Anlage erfassen.",
+      "status": "teilbelegt",
+      "specification": "Vorpositionierte Ressourcen im aktuellen Lauf: 4.965,67 kg Eis und 3.150 kg Nährvorrat verfügbar. 25 Sol-Aufzeichnungen vorhanden.",
+      "evidence": "mission.origin, mission.reserves und mission.days · Modellbestände, auf 0,01 kg gerundet.",
+      "risk": "Herkunft ist eine Szenarioannahme. Geologische Erschließung und tatsächliche Tageskapazität fehlen.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "E32",
+      "title": "Rollen Deimos, Phobos und Bewohner",
+      "derived": false,
+      "verification": "Rollenzuordnung anhand von autorisierten Aktionen und Aufgabenprotokollen von Deimos, Phobos und Bewohnern prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rollenzuordnung anhand von autorisierten Aktionen und Aufgabenprotokollen von Deimos, Phobos und Bewohnern prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E33",
+      "title": "Konsens, Veto und Eskalation",
+      "derived": false,
+      "verification": "Gemeinsame Freigabe, Veto und Eskalation für jeden relevanten Systemzustand prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Gemeinsame Freigabe, Veto und Eskalation für jeden relevanten Systemzustand prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E34",
+      "title": "Exakte Entscheidungsmatrix pro Handlung",
+      "derived": false,
+      "verification": "Aktionen je Rolle, Zustand, lokaler Zustimmung und Erd-Freigabe tabellarisch testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Aktionen je Rolle, Zustand, lokaler Zustimmung und Erd-Freigabe tabellarisch testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E35",
+      "title": "Risserkennung und die ersten 48 Minuten",
+      "derived": false,
+      "verification": "Rissmeldung, lokale Sicherung, Phobos-Prüfung, Erd-Antwort und Wiederöffnung mit Zeitstempeln erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rissmeldung, lokale Sicherung, Phobos-Prüfung, Erd-Antwort und Wiederöffnung mit Zeitstempeln erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E36",
+      "title": "Gegenseitige Selbstüberwachung",
+      "derived": false,
+      "verification": "Widersprüchliche Beobachtungen einspeisen und unabhängige Entdeckung sowie Eskalation belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Widersprüchliche Beobachtungen einspeisen und unabhängige Entdeckung sowie Eskalation belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E37",
+      "title": "Ethik, Abschalten und Failsafe",
+      "derived": false,
+      "verification": "Stoppen, Zustandsisolation, Sicherheitsregeln und Wiederanlauf in Störfällen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Stoppen, Zustandsisolation, Sicherheitsregeln und Wiederanlauf in Störfällen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E38",
+      "title": "Lern- und Anpassungsgrenzen",
+      "derived": false,
+      "verification": "Alle Änderungsflächen für Modelle, Schutzgrenzen und Aktorberechtigungen erfassen und Blockaden prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Alle Änderungsflächen für Modelle, Schutzgrenzen und Aktorberechtigungen erfassen und Blockaden prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E39",
+      "title": "Menschliche Aufsicht und Berichte",
+      "derived": false,
+      "verification": "Die Rolle der menschlichen Freigabe über eingegangene, wartende und verworfene Antworten belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Die Rolle der menschlichen Freigabe über eingegangene, wartende und verworfene Antworten belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E40",
+      "title": "Formale Entscheidungslogik",
+      "derived": false,
+      "verification": "Zustandsautomat, Übergänge und Zeitinvarianten mit einer maschinenprüfbaren Spezifikation verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Zustandsautomat, Übergänge und Zeitinvarianten mit einer maschinenprüfbaren Spezifikation verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E41",
+      "title": "Falsifikationskriterien für das Duo-Team",
+      "derived": false,
+      "verification": "Vordefinierte Grenzen für gefährliche Freigaben, unbehandelte Ausfälle und entgleiste Aufgaben am Lauf testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Vordefinierte Grenzen für gefährliche Freigaben, unbehandelte Ausfälle und entgleiste Aufgaben am Lauf testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E42",
+      "title": "Späte Erd-Freigabe und Zustandswechsel",
+      "derived": false,
+      "verification": "Veraltete Fall-ID, Revision und Vorbedingung unter veränderter Lage einspeisen und Ablehnung beim Vollzug belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Veraltete Fall-ID, Revision und Vorbedingung unter veränderter Lage einspeisen und Ablehnung beim Vollzug belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E43",
+      "title": "Schnittstelle zum biologischen Regelsystem",
+      "derived": false,
+      "verification": "Schreibversuch aus dem Duo zum Bio-Regler und die berechtigte Controller-Aktion unter Alarm testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Schreibversuch aus dem Duo zum Bio-Regler und die berechtigte Controller-Aktion unter Alarm testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E44",
+      "title": "Ergänzung 2 · Verteilte Ereignishaltung und Commit bei Partition",
+      "derived": true,
+      "verification": "Partitionierte Replikate, Voten, Commit und Wiederzusammenführung mit zwei Prozessen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Partitionierte Replikate, Voten, Commit und Wiederzusammenführung mit zwei Prozessen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E45",
+      "title": "Ergänzung 2 · Periodische Gewichte und offline validiertes föderiertes Lernen",
+      "derived": true,
+      "verification": "Periodische Gewichtsübertragung nur nach Fassung, unabhängiger Offline-Prüfung, Signatur und Rückfallübung freigeben.",
+      "status": "nachweis_erforderlich",
+      "specification": "Periodische Gewichtsübertragung nur nach Fassung, unabhängiger Offline-Prüfung, Signatur und Rückfallübung freigeben.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E46",
+      "title": "Ergänzung 7 · Formale Prüfkette vor autonomem Feldbetrieb",
+      "derived": true,
+      "verification": "Prüfprotokolle aus formaler Analyse, Störsimulation und Hardware-in-the-Loop auf den Build beziehen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Prüfprotokolle aus formaler Analyse, Störsimulation und Hardware-in-the-Loop auf den Build beziehen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "E47",
+      "title": "Ergänzung 7 · Langzeitzulassung vor Crew-Transit",
+      "derived": true,
+      "verification": "Langzeitlauf, Beschränkung der Besatzungsrisiken und unabhängige Flugfreigabe verknüpfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Langzeitlauf, Beschränkung der Besatzungsrisiken und unabhängige Flugfreigabe verknüpfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F48",
+      "title": "Landung, Atmosphäre, erste Ernte und Erweiterung",
+      "derived": false,
+      "verification": "Meilensteinzeiten aus Landung, Druckfreigabe, erster Ernte und nutzbarer Erweiterung erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Meilensteinzeiten aus Landung, Druckfreigabe, erster Ernte und nutzbarer Erweiterung erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F49",
+      "title": "Population je Missionsphase",
+      "derived": false,
+      "verification": "Simulations- und Missionsphasen mit getrennten Beständen für Menschen, Roboter und KI-Instanzen erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Simulations- und Missionsphasen mit getrennten Beständen für Menschen, Roboter und KI-Instanzen erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "F50",
+      "title": "Wartung, Ersatzteile und Erdfracht",
+      "derived": false,
+      "verification": "Wartung, Ersatzteile, lokale Werkzeugkosten und freigegebene Forschungs- oder Notfracht als Ereignisse erfassen.",
+      "status": "teilbelegt",
+      "specification": "0 Bewohneranfragen, 0 lokale Werkzeugfertigungen mit 0 kg Material und 0 Frachtstarts im gehaltenen Logfenster. Duo-Solarprojekte: 0 von 3. Bausperre: Baukosten plus 30 kg Wartungsreserve fehlen.",
+      "evidence": "logistics und policy · resident_question, local_tool, shuttle_launch und aktuelle Solarbauregel.",
+      "risk": "Logfenster kann ältere Ereignisse abschneiden. Wartungszyklen und Ersatzteilverfügbarkeit erfordern separate Nachweise.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "F51",
+      "title": "Notfallbetrieb: Staub, Quellenausfall und Duo-Entkopplung",
+      "derived": false,
+      "verification": "Staub, Reaktorausfall und Duo-Entkopplung in getrennten oder kontrolliert gekoppelten Szenarien auslösen.",
+      "status": "teilbelegt",
+      "specification": "Störszenarien im Lauf: power (25 Sols), dust (25 Sols). Aktueller Netzmodus: restricted.",
+      "evidence": "Missionslog #2, Missionslog #3 · injizierte Szenarien und mission.gridState.",
+      "risk": "Duo-Entkopplung und Hardware-Ausfälle sind getrennte Nachweise.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "F52",
+      "title": "KPIs und Kostengrenze",
+      "derived": false,
+      "verification": "Besatzungsbestand, Fehlmengen, autonom bearbeitete Aufgaben und gelandete Kostenmasse pro Lauf ermitteln.",
+      "status": "teilbelegt",
+      "specification": "6 Bewohner, 0 Todesfälle. Fehlmengen H₂O/O₂/Nahrung 0 kg / 0 kg / 0 kg.",
+      "evidence": "remainingCrew, deaths und mission.totals.unmetKg · Rundung 0,01 kg. Zählwerte des Simulators sind ganzzahlig.",
+      "risk": "Autonomiegrad und Kosten pro gelandetem kg brauchen eigene Telemetrie.",
+      "answer": "Im Sandbox-Lauf teilweise belegt"
+    },
+    {
+      "id": "G53",
+      "title": "FMEA der 20 wichtigsten Risiken",
+      "derived": false,
+      "verification": "Die Top-20-FMEA pro Modus mit Ursache, Wirkung, Entdeckungsweg, Gegenmaßnahme und Restbewertung auswerten.",
+      "status": "nachweis_erforderlich",
+      "specification": "Die Top-20-FMEA pro Modus mit Ursache, Wirkung, Entdeckungsweg, Gegenmaßnahme und Restbewertung auswerten.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G54",
+      "title": "COSPAR-Konformität und Special Regions",
+      "derived": false,
+      "verification": "Anwendbare COSPAR-Fassung, Zonenklassifikation und unabhängige Freigaben auf die Zutrittslogik beziehen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Anwendbare COSPAR-Fassung, Zonenklassifikation und unabhängige Freigaben auf die Zutrittslogik beziehen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G55",
+      "title": "Haftung und Aufsicht bei autonomen Aktionen",
+      "derived": false,
+      "verification": "Verantwortliche Stellen, Entscheidungsprotokoll, verantwortliche Freigabe und Haftungszuordnung dokumentieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Verantwortliche Stellen, Entscheidungsprotokoll, verantwortliche Freigabe und Haftungszuordnung dokumentieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G56",
+      "title": "Abbruch und Rückholung",
+      "derived": false,
+      "verification": "Tatsächliche Abbruchzustände, Rückholungskapazität, Zeitlimits und Wiederanlaufbedingungen getrennt testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Tatsächliche Abbruchzustände, Rückholungskapazität, Zeitlimits und Wiederanlaufbedingungen getrennt testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G57",
+      "title": "Frühwarnung vor schleichender Abnahme der Algenleistung",
+      "derived": false,
+      "verification": "Produktivität relativ zur Referenz, Verlauf, Alarmschwelle, Verzögerung und O₂-Gutschrift im Driftlauf erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Produktivität relativ zur Referenz, Verlauf, Alarmschwelle, Verzögerung und O₂-Gutschrift im Driftlauf erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G58",
+      "title": "Ergänzung 6 · Fünf Jahre Pilotdrift als explizite Szenarien",
+      "derived": true,
+      "verification": "Fünf Jahre mit mehreren Driftverläufen, Sensorfehlern, Wechseln und unabhängigen Produktivitätsmessungen evaluieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Fünf Jahre mit mehreren Driftverläufen, Sensorfehlern, Wechseln und unabhängigen Produktivitätsmessungen evaluieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G59",
+      "title": "Ergänzung 6 · Diversitäre und physisch getrennte Lebenserhaltung",
+      "derived": true,
+      "verification": "Physisch getrennte Lebenserhaltung über gemeinsame und unabhängige Ausfälle und Wiederaufbau testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Physisch getrennte Lebenserhaltung über gemeinsame und unabhängige Ausfälle und Wiederaufbau testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "G60",
+      "title": "Ergänzung 5 · Planetenschutz für Besatzung und Rückweg",
+      "derived": true,
+      "verification": "Besatzungs-, Material- und Rückkehrpfade mit Kontaminationsnachweisen und verbindlicher Freigabeprüfung sperrbar machen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Besatzungs-, Material- und Rückkehrpfade mit Kontaminationsnachweisen und verbindlicher Freigabeprüfung sperrbar machen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H61",
+      "title": "Messgrößen für den Dialog",
+      "derived": false,
+      "verification": "Gerollte Dialogereignisse mit Referenzkorpus, Entropie, Widerspruch, semantischer Distanz und Neuheitsrate auswerten.",
+      "status": "nachweis_erforderlich",
+      "specification": "Gerollte Dialogereignisse mit Referenzkorpus, Entropie, Widerspruch, semantischer Distanz und Neuheitsrate auswerten.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H62",
+      "title": "Formales, maschinenlesbares Rollenvertrags-Schema",
+      "derived": false,
+      "verification": "Formalen Rollenvertrag gegen Schema und wirksame Laufzeitberechtigungen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Formalen Rollenvertrag gegen Schema und wirksame Laufzeitberechtigungen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H63",
+      "title": "Rollenwechsel und leere Kopplung",
+      "derived": false,
+      "verification": "Rollenwahl, effektive Zustandsgrenzen und Leerlauferkennung anhand kontrollierter Dialogläufe messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Rollenwahl, effektive Zustandsgrenzen und Leerlauferkennung anhand kontrollierter Dialogläufe messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "H64",
+      "title": "Kollaps, Abbruch und Wiederanlauf",
+      "derived": false,
+      "verification": "Kopplungsausfall auslösen und Abbruch, Datenpersistenz, Wiederanlauf und Prüfung der Altaufträge messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Kopplungsausfall auslösen und Abbruch, Datenpersistenz, Wiederanlauf und Prüfung der Altaufträge messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "I65",
+      "title": "Datenontologie für Mensch–Tier–Pflanze-Signale",
+      "derived": false,
+      "verification": "Versionierte Ontologie für menschliche, tierische und pflanzliche Messgrößen mit Einheiten und Unsicherheiten registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Versionierte Ontologie für menschliche, tierische und pflanzliche Messgrößen mit Einheiten und Unsicherheiten registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "I66",
+      "title": "Sensorik mit Messgrößen, Raten und Fehlergrenzen",
+      "derived": false,
+      "verification": "Kalibrierte Sensoren pro Domäne mit Rate, Messbereich, Unsicherheit und Zeitquelle zuordnen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Kalibrierte Sensoren pro Domäne mit Rate, Messbereich, Unsicherheit und Zeitquelle zuordnen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J67",
+      "title": "Stabilität der Rückkopplungspfade",
+      "derived": false,
+      "verification": "Für jeden Rückkopplungspfad Übertragungsfunktion und Totzeit bestimmen sowie Stabilität mit Störsignalen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Für jeden Rückkopplungspfad Übertragungsfunktion und Totzeit bestimmen sowie Stabilität mit Störsignalen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J68",
+      "title": "Filter, Provenienz und Rückschreib-Gates",
+      "derived": false,
+      "verification": "Annahme und Ablehnung von Rückschreibungen gegen Provenienz, Vertrauensbereich und Freigabe belegen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Annahme und Ablehnung von Rückschreibungen gegen Provenienz, Vertrauensbereich und Freigabe belegen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "J69",
+      "title": "Drift auf Systemebene",
+      "derived": false,
+      "verification": "Mehrere gekoppelte Modell- und Sensorsignale über eine Systembasislinie und Alarmregel prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Mehrere gekoppelte Modell- und Sensorsignale über eine Systembasislinie und Alarmregel prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K70",
+      "title": "Domänenübergreifende, formale Ontologie",
+      "derived": false,
+      "verification": "Domänenübergreifenden Graphen mit Typen, Beziehungen und getesteten Invarianten registrieren.",
+      "status": "nachweis_erforderlich",
+      "specification": "Domänenübergreifenden Graphen mit Typen, Beziehungen und getesteten Invarianten registrieren.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K71",
+      "title": "Übersetzungsschichten und dokumentierte Verluste",
+      "derived": false,
+      "verification": "Hin- und Rückabbildung der Domänen anhand von Testvektoren auf Auflösungsverlust prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Hin- und Rückabbildung der Domänen anhand von Testvektoren auf Auflösungsverlust prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K72",
+      "title": "Sicht-, Änderungs- und Zustandsgrenzen",
+      "derived": false,
+      "verification": "Leserechte, Schreibrechte und Zustand pro Kern durch Positiv- und Negativproben prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Leserechte, Schreibrechte und Zustand pro Kern durch Positiv- und Negativproben prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K73",
+      "title": "Unabhängigkeit von Lern- und Validierungsketten",
+      "derived": false,
+      "verification": "Pro Agent Lern-, Kalibrierungs- und Validierungsdaten mit Herkunft und Leckageprüfung erfassen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Agent Lern-, Kalibrierungs- und Validierungsdaten mit Herkunft und Leckageprüfung erfassen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K74",
+      "title": "Formale Driftmaße und Alarmketten",
+      "derived": false,
+      "verification": "PSI und KL gegen Baselines mit Stichprobengrenzen, Entscheidungsgrenzen und Alarmpfad prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "PSI und KL gegen Baselines mit Stichprobengrenzen, Entscheidungsgrenzen und Alarmpfad prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "K75",
+      "title": "Schleifen-Detektion und Abbruch",
+      "derived": false,
+      "verification": "Abbruchkriterien für wiederkehrende Dialogzustände unter produktiven Wiederholungen und Endlosschleifen testen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Abbruchkriterien für wiederkehrende Dialogzustände unter produktiven Wiederholungen und Endlosschleifen testen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L76",
+      "title": "Erweitertes Schichtenmodell",
+      "derived": false,
+      "verification": "Pro Kommunikationsschicht Format, Übersetzung, Latenzbudget und Durchsatz am Kanal messen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Kommunikationsschicht Format, Übersetzung, Latenzbudget und Durchsatz am Kanal messen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L77",
+      "title": "Kanalfehler, Ausfall und Latenzverteilungen",
+      "derived": false,
+      "verification": "Pro Kanal Fehler, Ausfall und Latenzverteilung mit Stichprobenumfang und Konfidenzintervall bestimmen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Pro Kanal Fehler, Ausfall und Latenzverteilung mit Stichprobenumfang und Konfidenzintervall bestimmen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    },
+    {
+      "id": "L78",
+      "title": "Kanalsicherheit, Adressierung und Isolation",
+      "derived": false,
+      "verification": "Sender, Empfänger und Rechte je Kanal über isolierte, defensiv simulierte Kanalfehler und Berechtigungsprüfungen prüfen.",
+      "status": "nachweis_erforderlich",
+      "specification": "Sender, Empfänger und Rechte je Kanal über isolierte, defensiv simulierte Kanalfehler und Berechtigungsprüfungen prüfen.",
+      "evidence": "HY10-Prüfkatalog · technische Prüfvorgabe. Für diesen Stand liegt kein passender Laufnachweis vor.",
+      "risk": "Die spezifizierte Prüfvorgabe braucht eigene Telemetrie oder eine externe Referenz.",
+      "answer": "Prüfpfad spezifiziert, Laufnachweis erforderlich"
+    }
+  ],
+  "loadCurve": {
+    "sol": 25,
+    "minutes": 1479,
+    "slots": [
+      {
+        "from": 0,
+        "to": 60,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 60,
+        "to": 120,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 120,
+        "to": 180,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 180,
+        "to": 240,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 240,
+        "to": 300,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 300,
+        "to": 360,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 360,
+        "to": 420,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.12823675621517205,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 420,
+        "to": 480,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.48018135858584476,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 480,
+        "to": 540,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.8059386165067457,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 540,
+        "to": 600,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.079615371758099,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 7.666039825711055,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0.33396017428894487
+      },
+      {
+        "from": 600,
+        "to": 660,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.283526377981762,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 11.662038359726186,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0.33796164027381437
+      },
+      {
+        "from": 660,
+        "to": 720,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.4044947163820936,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 11.783006698126517,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0.21699330187348265
+      },
+      {
+        "from": 720,
+        "to": 780,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.4347033004689376,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 11.813215282213362,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0.18678471778663752
+      },
+      {
+        "from": 780,
+        "to": 840,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.3722000234540663,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0.9828793413076076,
+          "printing": 8.533142546016792
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 2.4839781126756
+      },
+      {
+        "from": 840,
+        "to": 900,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 1.221023905206682,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 3.599535886951107
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 8.400464113048892
+      },
+      {
+        "from": 900,
+        "to": 960,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.9909440870344453,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 3.3694560687788706
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 8.630543931221128
+      },
+      {
+        "from": 960,
+        "to": 1020,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.6968285406899273,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 2.3368981982915313
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 6.663101801708468
+      },
+      {
+        "from": 1020,
+        "to": 1080,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.35768328621339407,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1080,
+        "to": 1140,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0.04353193300550478,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1140,
+        "to": 1200,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1200,
+        "to": 1260,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1260,
+        "to": 1320,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1320,
+        "to": 1380,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1380,
+        "to": 1440,
+        "minutes": 60,
+        "reactorKWh": 30,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 13.999999999999995,
+          "recovery": 0.11793103448275864,
+          "ice": 0.5302182413793105,
+          "oxygen": 1.4966653144016224,
+          "farm": 5.476673427991886,
+          "civic": 6,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      },
+      {
+        "from": 1440,
+        "to": 1479,
+        "minutes": 39,
+        "reactorKWh": 19.5,
+        "solarKWh": 0,
+        "loadKWh": {
+          "habitat": 9.099999999999998,
+          "recovery": 0.07862068965517242,
+          "ice": 0.3279349603448277,
+          "oxygen": 0.9728324543610546,
+          "farm": 3.5598377281947258,
+          "civic": 3.9,
+          "excavation": 0,
+          "printing": 0
+        },
+        "criticalShortKWh": 0,
+        "civicShortKWh": 0
+      }
+    ]
+  },
+  "evidence": {
+    "runId": "hy10-mx779e1k-2",
+    "seed": 2026,
+    "sol": 26,
+    "minute": 37335,
+    "solMinutes": 1479,
+    "capturedAt": "2026-12-03T06:54:52.155Z",
+    "origin": "Neuer Lauf",
+    "stocks": {
+      "o2": 128.88999999998074,
+      "wa": 105,
+      "fo": 334.96430020279536,
+      "ma": 2.545638961373325
+    },
+    "remainingCrew": 6,
+    "deaths": 0,
+    "mission": {
+      "version": 1,
+      "seed": 2026,
+      "crew": 6,
+      "origin": "predeployed",
+      "startedAt": 360,
+      "minute": 37335,
+      "scale": 1,
+      "seq": 6,
+      "events": [
+        {
+          "seq": 1,
+          "minute": 360,
+          "type": "mission_opened",
+          "seed": 2026,
+          "designCrew": 6,
+          "origin": "predeployed"
+        },
+        {
+          "seq": 2,
+          "minute": 360,
+          "type": "fault_injected",
+          "kind": "power",
+          "value": 3,
+          "until": 37335
+        },
+        {
+          "seq": 3,
+          "minute": 360,
+          "type": "fault_injected",
+          "kind": "dust",
+          "value": 0.08,
+          "until": 37335
+        },
+        {
+          "seq": 4,
+          "minute": 361,
+          "type": "grid_state",
+          "from": "normal",
+          "to": "restricted",
+          "grid": 3,
+          "trains": 2
+        },
+        {
+          "seq": 5,
+          "minute": 37335,
+          "type": "fault_cleared",
+          "kind": "dust"
+        },
+        {
+          "seq": 6,
+          "minute": 37335,
+          "type": "fault_cleared",
+          "kind": "power"
+        }
+      ],
+      "reserves": {
+        "ice": 4965.673687192962,
+        "feed": 3149.9999999990837,
+        "grey": 0.039310344827586205,
+        "batteryKWh": 30.25897872613522
+      },
+      "totals": {
+        "hours": 616.250000000001,
+        "crewSols": 149.99999999998911,
+        "reactorKWh": 18487.5,
+        "solarKWh": 282.4682461028279,
+        "curtailedKWh": 0,
+        "batteryLossKWh": 196.6646613677156,
+        "criticalShortKWh": 0,
+        "civicShortKWh": 740.1631205351648,
+        "heatProxyHours": 0,
+        "ice": 228.0755628042471,
+        "waterRecovered": 385.79634888435663,
+        "greyDiscarded": 20.307139959435194,
+        "o2": 153.7200000000011,
+        "h2": 19.359112500001885,
+        "food": 134.99999999998676,
+        "waterToElectrolysis": 173.07911249998034,
+        "loadKWh": {
+          "habitat": 8627.500000000622,
+          "recovery": 77.15926977687208,
+          "ice": 387.72845676722164,
+          "oxygen": 922.3199999998794,
+          "farm": 3374.9999999996794,
+          "civic": 3697.5,
+          "excavation": 1071.7516963229257,
+          "printing": 408.0851831419084
+        },
+        "waterConsumed": 406.1427991886964,
+        "o2Consumed": 125.99999999999783,
+        "foodConsumed": 101.5356997971741,
+        "unmetKg": {
+          "wa": 0,
+          "o2": 0,
+          "fo": 0
+        },
+        "maxEnergyResidualKWh": 6.612765890423589e-15,
+        "maxWaterResidualKg": 1.2420620087993939e-14,
+        "maxOxygenResidualKg": 1.7296927778964744e-14,
+        "maxFoodResidualKg": 5.142414272185647e-14
+      },
+      "days": [
+        {
+          "sol": 1,
+          "hours": 18.65000000000001,
+          "population": 6,
+          "stocks": {
+            "o2": 102.00890953346799,
+            "wa": 73.34610547667225,
+            "fo": 302.180933062885,
+            "ma": 34.81813387423961,
+            "kn": 0.03378594324634374
+          },
+          "stagedIce": 5184.7995129644505,
+          "stagedFeed": 3280.9144016226905,
+          "elapsedKWh": {
+            "reactor": 559.5,
+            "solar": 11.298704353786245,
+            "habitat": 261.0999999999992,
+            "recovery": 2.58060851926978,
+            "icePump": 15.214552960344895,
+            "electrolysis": 27.912808113590298,
+            "farm": 102.13995943204885,
+            "civic": 111.89999999999999,
+            "excavation": 41.36633701824201,
+            "printing": 11.615259493480224,
+            "shed": 36.018403488277734,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 559.5,
+            "solar": 11.298704353786245,
+            "habitat": 261.0999999999992,
+            "recovery": 2.58060851926978,
+            "icePump": 15.214552960344895,
+            "electrolysis": 27.912808113590298,
+            "farm": 102.13995943204885,
+            "civic": 111.89999999999999,
+            "excavation": 41.36633701824201,
+            "printing": 11.615259493480224,
+            "shed": 36.018403488277734,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 18.65000000000001
+        },
+        {
+          "sol": 2,
+          "hours": 24.65000000000013,
+          "population": 6,
+          "stocks": {
+            "o2": 103.11770953346722,
+            "wa": 77.3061054766707,
+            "fo": 303.0809330628911,
+            "ma": 33.018133874239936,
+            "kn": 0.3211521991352444
+          },
+          "stagedIce": 5173.00915869359,
+          "stagedFeed": 3275.514401622654,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298423965987556,
+            "habitat": 345.10000000000105,
+            "recovery": 3.4185620458418358,
+            "icePump": 20.043602260344713,
+            "electrolysis": 36.89279999999913,
+            "farm": 134.99999999999687,
+            "civic": 147.90000000000003,
+            "excavation": 41.824882964328026,
+            "printing": 13.43236835431345,
+            "shed": 33.74274868135861,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 1299,
+            "solar": 22.5971283197738,
+            "habitat": 606.2000000000003,
+            "recovery": 5.999170565111616,
+            "icePump": 35.25815522068961,
+            "electrolysis": 64.80560811358943,
+            "farm": 237.13995943204574,
+            "civic": 259.8,
+            "excavation": 83.19121998257003,
+            "printing": 25.047627847793674,
+            "shed": 69.76115216963635,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 43.30000000000014
+        },
+        {
+          "sol": 3,
+          "hours": 24.65000000000036,
+          "population": 6,
+          "stocks": {
+            "o2": 104.22650953346646,
+            "wa": 81.26610547666913,
+            "fo": 303.9809330628973,
+            "ma": 31.21813387424027,
+            "kn": 0.7470167382107207
+          },
+          "stagedIce": 5161.218027212789,
+          "stagedFeed": 3270.1144016226176,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786192,
+            "habitat": 345.0999999999889,
+            "recovery": 3.4184066038538976,
+            "icePump": 20.04492351724212,
+            "electrolysis": 36.89279999999901,
+            "farm": 134.9999999999961,
+            "civic": 147.90000000000003,
+            "excavation": 41.83095503006851,
+            "printing": 13.424801187688377,
+            "shed": 33.74424378224312,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 2038.5,
+            "solar": 33.895832673559994,
+            "habitat": 951.2999999999892,
+            "recovery": 9.417577168965513,
+            "icePump": 55.30307873793173,
+            "electrolysis": 101.69840811358844,
+            "farm": 372.13995943204185,
+            "civic": 407.70000000000005,
+            "excavation": 125.02217501263854,
+            "printing": 38.47242903548205,
+            "shed": 103.50539595187946,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 67.9500000000005
+        },
+        {
+          "sol": 4,
+          "hours": 24.6499999999986,
+          "population": 6,
+          "stocks": {
+            "o2": 105.33530953346568,
+            "wa": 85.22610547666756,
+            "fo": 304.8809330629034,
+            "ma": 29.418133874240603,
+            "kn": 1.1878094840346052
+          },
+          "stagedIce": 5149.426895731988,
+          "stagedFeed": 3264.7144016225807,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502647,
+            "habitat": 345.10000000001526,
+            "recovery": 3.418406603853745,
+            "icePump": 20.04492351724093,
+            "electrolysis": 36.89280000000019,
+            "farm": 134.99999999999608,
+            "civic": 147.89999999999998,
+            "excavation": 41.83693887420313,
+            "printing": 13.193865036082002,
+            "shed": 32.969196089714856,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 2778,
+            "solar": 45.19474094706264,
+            "habitat": 1296.4000000000044,
+            "recovery": 12.835983772819258,
+            "icePump": 75.34800225517266,
+            "electrolysis": 138.59120811358864,
+            "farm": 507.1399594320379,
+            "civic": 555.6,
+            "excavation": 166.85911388684167,
+            "printing": 51.66629407156405,
+            "shed": 136.47459204159432,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 92.5999999999991
+        },
+        {
+          "sol": 5,
+          "hours": 24.6499999999986,
+          "population": 6,
+          "stocks": {
+            "o2": 106.4441095334649,
+            "wa": 89.18610547666599,
+            "fo": 305.7809330629095,
+            "ma": 27.618133874240936,
+            "kn": 1.6721267848760508
+          },
+          "stagedIce": 5137.655293098043,
+          "stagedFeed": 3259.3144016225438,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502654,
+            "habitat": 345.1000000000224,
+            "recovery": 3.4223123732249405,
+            "icePump": 20.01172447758485,
+            "electrolysis": 36.892800000003206,
+            "farm": 135.00000000001228,
+            "civic": 147.89999999999998,
+            "excavation": 42.770085186597896,
+            "printing": 12.490393704095027,
+            "shed": 33.739521109307134,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 3517.5,
+            "solar": 56.493649220565295,
+            "habitat": 1641.5000000000268,
+            "recovery": 16.2582961460442,
+            "icePump": 95.35972673275751,
+            "electrolysis": 175.48400811359184,
+            "farm": 642.1399594320502,
+            "civic": 703.5,
+            "excavation": 209.62919907343957,
+            "printing": 64.15668777565908,
+            "shed": 170.21411315090145,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 117.2499999999977
+        },
+        {
+          "sol": 6,
+          "hours": 24.650000000000972,
+          "population": 6,
+          "stocks": {
+            "o2": 107.55290953346413,
+            "wa": 93.14610547666442,
+            "fo": 306.6809330629157,
+            "ma": 25.818133874241266,
+            "kn": 1.9623472610240602
+          },
+          "stagedIce": 5125.883690464099,
+          "stagedFeed": 3253.9144016225073,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786242,
+            "habitat": 345.1000000000224,
+            "recovery": 3.4223123732249405,
+            "icePump": 20.01172447758485,
+            "electrolysis": 36.892800000003206,
+            "farm": 135.00000000001296,
+            "civic": 147.89999999999998,
+            "excavation": 42.77623969125139,
+            "printing": 12.482723505635533,
+            "shed": 33.741036803113076,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 4257,
+            "solar": 67.79235357435154,
+            "habitat": 1986.6000000000492,
+            "recovery": 19.68060851926914,
+            "icePump": 115.37145121034236,
+            "electrolysis": 212.37680811359505,
+            "farm": 777.1399594320632,
+            "civic": 851.4,
+            "excavation": 252.40543876469096,
+            "printing": 76.63941128129461,
+            "shed": 203.95514995401453,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 141.89999999999867
+        },
+        {
+          "sol": 7,
+          "hours": 24.65000000000279,
+          "population": 6,
+          "stocks": {
+            "o2": 108.66170953346337,
+            "wa": 97.10610547666286,
+            "fo": 307.5809330629218,
+            "ma": 24.018133874241595,
+            "kn": 2.49963777876365
+          },
+          "stagedIce": 5114.093336193238,
+          "stagedFeed": 3248.514401622471,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298423965987496,
+            "habitat": 345.0999999999674,
+            "recovery": 3.4185620458415755,
+            "icePump": 20.04360226034349,
+            "electrolysis": 36.892800000003206,
+            "farm": 135.00000000001285,
+            "civic": 147.9000000000001,
+            "excavation": 41.82488296432794,
+            "printing": 13.43236835431344,
+            "shed": 33.74274868135856,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 4996.5,
+            "solar": 79.09077754033903,
+            "habitat": 2331.7000000000166,
+            "recovery": 23.099170565110715,
+            "icePump": 135.41505347068585,
+            "electrolysis": 249.26960811359825,
+            "farm": 912.139959432076,
+            "civic": 999.3000000000001,
+            "excavation": 294.2303217290189,
+            "printing": 90.07177963560805,
+            "shed": 237.6978986353731,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 166.55000000000146
+        },
+        {
+          "sol": 8,
+          "hours": 24.65000000000282,
+          "population": 6,
+          "stocks": {
+            "o2": 109.7705095334626,
+            "wa": 101.06610547666129,
+            "fo": 308.480933062928,
+            "ma": 22.218133874241925,
+            "kn": 2.868091029436606
+          },
+          "stagedIce": 5102.302204712438,
+          "stagedFeed": 3243.1144016224343,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786277,
+            "habitat": 345.0999999999549,
+            "recovery": 3.4184066038537466,
+            "icePump": 20.044923517240022,
+            "electrolysis": 36.89280000000318,
+            "farm": 135.00000000000705,
+            "civic": 147.89999999999975,
+            "excavation": 41.830955030068594,
+            "printing": 13.424801187688374,
+            "shed": 33.74424378224316,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 5736,
+            "solar": 90.38948189412531,
+            "habitat": 2676.7999999999715,
+            "recovery": 26.51757716896446,
+            "icePump": 155.45997698792587,
+            "electrolysis": 286.16240811360143,
+            "farm": 1047.139959432083,
+            "civic": 1147.1999999999998,
+            "excavation": 336.0612767590875,
+            "printing": 103.49658082329643,
+            "shed": 271.44214241761625,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 191.20000000000428
+        },
+        {
+          "sol": 9,
+          "hours": 24.65000000000279,
+          "population": 6,
+          "stocks": {
+            "o2": 110.87930953346182,
+            "wa": 105,
+            "fo": 309.3809330629341,
+            "ma": 20.41813387424226,
+            "kn": 3.2601247459522087
+          },
+          "stagedIce": 5090.537178708298,
+          "stagedFeed": 3237.7144016223974,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502619,
+            "habitat": 345.09999999995534,
+            "recovery": 3.418406603853743,
+            "icePump": 20.000544206918505,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.9999999999793,
+            "civic": 147.9000000000001,
+            "excavation": 41.836938874202986,
+            "printing": 13.193865036082002,
+            "shed": 32.9691960897153,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 6475.5,
+            "solar": 101.68839016762793,
+            "habitat": 3021.899999999927,
+            "recovery": 29.935983772818204,
+            "icePump": 175.46052119484438,
+            "electrolysis": 323.05520811360464,
+            "farm": 1182.1399594320624,
+            "civic": 1295.1,
+            "excavation": 377.8982156332905,
+            "printing": 116.69044585937843,
+            "shed": 304.41133850733155,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 215.85000000000707
+        },
+        {
+          "sol": 10,
+          "hours": 24.65000000000279,
+          "population": 6,
+          "stocks": {
+            "o2": 111.98810953346104,
+            "wa": 105,
+            "fo": 310.95593306292807,
+            "ma": 18.61813387424259,
+            "kn": 3.685926211053935
+          },
+          "stagedIce": 5082.867513193967,
+          "stagedFeed": 3232.3144016223605,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502619,
+            "habitat": 345.09999999995534,
+            "recovery": 2.9106997971600634,
+            "icePump": 13.038431374140856,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.9999999999793,
+            "civic": 147.9000000000001,
+            "excavation": 43.90717950708478,
+            "printing": 15.941084403873276,
+            "shed": 29.151736089042004,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 7215,
+            "solar": 112.98729844113055,
+            "habitat": 3366.999999999882,
+            "recovery": 32.84668356997827,
+            "icePump": 188.49895256898523,
+            "electrolysis": 359.94800811360784,
+            "farm": 1317.1399594320417,
+            "civic": 1443,
+            "excavation": 421.80539514037525,
+            "printing": 132.6315302632517,
+            "shed": 333.56307459637355,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 240.50000000000986
+        },
+        {
+          "sol": 11,
+          "hours": 24.64999999999972,
+          "population": 6,
+          "stocks": {
+            "o2": 113.09690953346028,
+            "wa": 105,
+            "fo": 312.53093306292203,
+            "ma": 16.81813387424292,
+            "kn": 4.053976678638138
+          },
+          "stagedIce": 5075.185115761786,
+          "stagedFeed": 3226.914401622324,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786277,
+            "habitat": 345.0999999999549,
+            "recovery": 2.9081534135900853,
+            "icePump": 13.060075634485685,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.9999999999793,
+            "civic": 147.89999999999986,
+            "excavation": 43.9133340117379,
+            "printing": 17.831362501578752,
+            "shed": 27.255303486683317,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 7954.5,
+            "solar": 124.28600279491683,
+            "habitat": 3712.099999999837,
+            "recovery": 35.75483698356835,
+            "icePump": 201.55902820347092,
+            "electrolysis": 396.84080811361105,
+            "farm": 1452.139959432021,
+            "civic": 1590.8999999999999,
+            "excavation": 465.71872915211316,
+            "printing": 150.46289276483046,
+            "shed": 360.81837808305687,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 265.1500000000096
+        },
+        {
+          "sol": 12,
+          "hours": 24.649999999994463,
+          "population": 6,
+          "stocks": {
+            "o2": 114.20570953345951,
+            "wa": 105,
+            "fo": 314.10593306291594,
+            "ma": 15.73627595702863,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5067.4917530436005,
+          "stagedFeed": 3221.5144016222876,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298423965987595,
+            "habitat": 345.09999999995534,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620692575,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 42.93670852213728,
+            "printing": 18.80627611293417,
+            "shed": 27.257015364928463,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 8694,
+            "solar": 135.58442676090442,
+            "habitat": 4057.1999999997925,
+            "recovery": 38.660797339957625,
+            "icePump": 214.6377448241635,
+            "electrolysis": 433.73360811361425,
+            "farm": 1587.1399594320005,
+            "civic": 1738.8,
+            "excavation": 508.65543767425044,
+            "printing": 169.26916887776463,
+            "shed": 388.07539344798533,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 289.80000000000405
+        },
+        {
+          "sol": 13,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 115.31450953345875,
+            "wa": 105,
+            "fo": 315.6809330629099,
+            "ma": 14.864984840132113,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5059.798390325415,
+          "stagedFeed": 3216.114401622251,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786292,
+            "habitat": 345.10000000007494,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620692603,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.9999999999793,
+            "civic": 147.89999999999986,
+            "excavation": 42.94278058787785,
+            "printing": 18.79870894630909,
+            "shed": 27.258510465813174,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 9433.5,
+            "solar": 146.8831311146907,
+            "habitat": 4402.299999999867,
+            "recovery": 41.5667576963469,
+            "icePump": 227.7164614448561,
+            "electrolysis": 470.62640811361746,
+            "farm": 1722.1399594319798,
+            "civic": 1886.6999999999998,
+            "excavation": 551.5982182621283,
+            "printing": 188.06787782407372,
+            "shed": 415.3339039137985,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 314.44999999999845
+        },
+        {
+          "sol": 14,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 116.42330953345797,
+            "wa": 105,
+            "fo": 317.25593306290386,
+            "ma": 13.954899379956775,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5052.10502760723,
+          "stagedFeed": 3210.714401622214,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502718,
+            "habitat": 345.1000000000895,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620692575,
+            "electrolysis": 36.892800000003206,
+            "farm": 134.9999999999793,
+            "civic": 147.9000000000001,
+            "excavation": 42.948764432012354,
+            "printing": 18.54250403202525,
+            "shed": 26.508731535962283,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 10173,
+            "solar": 158.18203938819343,
+            "habitat": 4747.399999999957,
+            "recovery": 44.47271805273617,
+            "icePump": 240.79517806554867,
+            "electrolysis": 507.51920811362066,
+            "farm": 1857.1399594319591,
+            "civic": 2034.6,
+            "excavation": 594.5469826941406,
+            "printing": 206.61038185609897,
+            "shed": 441.8426354497608,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 339.09999999999286
+        },
+        {
+          "sol": 15,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 117.53210953345719,
+            "wa": 105,
+            "fo": 318.8309330628978,
+            "ma": 12.9994096868985,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5044.426690693304,
+          "stagedFeed": 3205.3144016221772,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502718,
+            "habitat": 345.1000000000895,
+            "recovery": 2.9089655172411994,
+            "icePump": 13.053172753451207,
+            "electrolysis": 36.892799999988426,
+            "farm": 134.9999999999793,
+            "civic": 147.9000000000001,
+            "excavation": 43.90717950708461,
+            "printing": 17.839032700038246,
+            "shed": 27.253787792877176,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 10912.5,
+            "solar": 169.48094766169615,
+            "habitat": 5092.500000000046,
+            "recovery": 47.38168356997737,
+            "icePump": 253.84835081899988,
+            "electrolysis": 544.4120081136091,
+            "farm": 1992.1399594319385,
+            "civic": 2182.5,
+            "excavation": 638.4541622012252,
+            "printing": 224.4494145561372,
+            "shed": 469.09642324263797,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 363.74999999998727
+        },
+        {
+          "sol": 16,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 118.64090953345642,
+            "wa": 105,
+            "fo": 320.4059330628918,
+            "ma": 12.134245103706547,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5036.744293261123,
+          "stagedFeed": 3199.9144016221408,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786292,
+            "habitat": 345.1000000000895,
+            "recovery": 2.9081534135900853,
+            "icePump": 13.060075634478693,
+            "electrolysis": 36.89279999998632,
+            "farm": 134.9999999999793,
+            "civic": 147.9000000000001,
+            "excavation": 43.91333401173836,
+            "printing": 17.83136250157878,
+            "shed": 27.255303486683317,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 11652,
+            "solar": 180.77965201548244,
+            "habitat": 5437.600000000136,
+            "recovery": 50.289836983567454,
+            "icePump": 266.90842645347857,
+            "electrolysis": 581.3048081135954,
+            "farm": 2127.1399594319178,
+            "civic": 2330.4,
+            "excavation": 682.3674962129636,
+            "printing": 242.280777057716,
+            "shed": 496.3517267293213,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 388.3999999999817
+        },
+        {
+          "sol": 17,
+          "hours": 24.649999999994463,
+          "population": 6,
+          "stocks": {
+            "o2": 119.74970953345566,
+            "wa": 105,
+            "fo": 321.9809330628857,
+            "ma": 11.023434737242713,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5029.050930542938,
+          "stagedFeed": 3194.5144016221043,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298423965987581,
+            "habitat": 345.1000000000886,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997908,
+            "civic": 147.89999999999964,
+            "excavation": 42.936708522137224,
+            "printing": 18.80627611293417,
+            "shed": 27.25701536492818,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 12391.5,
+            "solar": 192.07807598147002,
+            "habitat": 5782.7000000002245,
+            "recovery": 53.19579733995673,
+            "icePump": 279.9871430741628,
+            "electrolysis": 618.1976081135819,
+            "farm": 2262.139959431897,
+            "civic": 2478.2999999999997,
+            "excavation": 725.3042047351008,
+            "printing": 261.08705317065017,
+            "shed": 523.6087420942495,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 413.04999999997614
+        },
+        {
+          "sol": 18,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 120.85850953345489,
+            "wa": 105,
+            "fo": 323.55593306287966,
+            "ma": 10.101917378697733,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5021.357567824753,
+          "stagedFeed": 3189.114401622068,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786292,
+            "habitat": 345.1000000000895,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998632,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 42.94278058787779,
+            "printing": 18.798708946309148,
+            "shed": 27.25851046581272,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 13131,
+            "solar": 203.3767803352563,
+            "habitat": 6127.800000000314,
+            "recovery": 56.101757696346,
+            "icePump": 293.06585969484706,
+            "electrolysis": 655.0904081135682,
+            "farm": 2397.1399594318764,
+            "civic": 2626.2,
+            "excavation": 768.2469853229786,
+            "printing": 279.8857621169593,
+            "shed": 550.8672525600622,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 437.69999999997054
+        },
+        {
+          "sol": 19,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 121.96730953345411,
+            "wa": 105,
+            "fo": 325.1309330628736,
+            "ma": 9.13702142223222,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5013.664205106567,
+          "stagedFeed": 3183.714401622031,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502718,
+            "habitat": 345.1000000000895,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 42.948764432012354,
+            "printing": 18.542504032025363,
+            "shed": 26.508731535962397,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 13870.5,
+            "solar": 214.67568860875903,
+            "habitat": 6472.900000000403,
+            "recovery": 59.00771805273527,
+            "icePump": 306.1445763155313,
+            "electrolysis": 691.9832081135546,
+            "farm": 2532.139959431856,
+            "civic": 2774.1,
+            "excavation": 811.195749754991,
+            "printing": 298.4282661489847,
+            "shed": 577.3759840960246,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 462.34999999996495
+        },
+        {
+          "sol": 20,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 123.07610953345333,
+            "wa": 105,
+            "fo": 326.7059330628676,
+            "ma": 8.155885605249862,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 5005.985868192642,
+          "stagedFeed": 3178.314401621994,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273502718,
+            "habitat": 345.1000000000895,
+            "recovery": 2.9089655172411994,
+            "icePump": 13.053172753442823,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 43.90717950708461,
+            "printing": 17.839032700038047,
+            "shed": 27.253787792877006,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 14610,
+            "solar": 225.97459688226175,
+            "habitat": 6818.000000000493,
+            "recovery": 61.91668356997647,
+            "icePump": 319.19774906897413,
+            "electrolysis": 728.876008113541,
+            "farm": 2667.1399594318355,
+            "civic": 2922,
+            "excavation": 855.1029292620756,
+            "printing": 316.2672988490227,
+            "shed": 604.6297718889016,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 486.99999999995936
+        },
+        {
+          "sol": 21,
+          "hours": 24.649999999994407,
+          "population": 6,
+          "stocks": {
+            "o2": 124.18490953345257,
+            "wa": 105,
+            "fo": 328.28093306286155,
+            "ma": 7.083602830925075,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 4998.30347076046,
+          "stagedFeed": 3172.9144016219575,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786292,
+            "habitat": 345.1000000000895,
+            "recovery": 2.9081534135900853,
+            "icePump": 13.060075634477357,
+            "electrolysis": 36.89279999998632,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 43.91333401173836,
+            "printing": 17.83136250157878,
+            "shed": 27.25530348668258,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 15349.5,
+            "solar": 237.27330123604804,
+            "habitat": 7163.100000000582,
+            "recovery": 64.82483698356656,
+            "icePump": 332.2578247034515,
+            "electrolysis": 765.7688081135274,
+            "farm": 2802.139959431815,
+            "civic": 3069.9,
+            "excavation": 899.0162632738139,
+            "printing": 334.0986613506015,
+            "shed": 631.8850753755842,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 511.64999999995376
+        },
+        {
+          "sol": 22,
+          "hours": 24.650000000010948,
+          "population": 6,
+          "stocks": {
+            "o2": 125.2937095334518,
+            "wa": 105,
+            "fo": 329.85593306285546,
+            "ma": 6.060130066634026,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 4990.610108042275,
+          "stagedFeed": 3167.514401621921,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298423965987581,
+            "habitat": 345.1000000000886,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997908,
+            "civic": 147.89999999999964,
+            "excavation": 42.936708522137224,
+            "printing": 18.806276112934313,
+            "shed": 27.257015364928407,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 16089,
+            "solar": 248.57172520203562,
+            "habitat": 7508.200000000671,
+            "recovery": 67.73079733995583,
+            "icePump": 345.33654132413574,
+            "electrolysis": 802.6616081135138,
+            "farm": 2937.139959431794,
+            "civic": 3217.7999999999997,
+            "excavation": 941.9529717959512,
+            "printing": 352.9049374635358,
+            "shed": 659.1420907405126,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 536.2999999999647
+        },
+        {
+          "sol": 23,
+          "hours": 24.65000000001112,
+          "population": 6,
+          "stocks": {
+            "o2": 126.40250953345104,
+            "wa": 105,
+            "fo": 331.4309330628494,
+            "ma": 5.050503830713394,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 4982.91674532409,
+          "stagedFeed": 3162.1144016218846,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298704353786263,
+            "habitat": 345.1000000000895,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998632,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 42.94278058787779,
+            "printing": 18.798708946309148,
+            "shed": 27.258510465812833,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 16828.5,
+            "solar": 259.8704295558219,
+            "habitat": 7853.3000000007605,
+            "recovery": 70.6367576963451,
+            "icePump": 358.41525794482,
+            "electrolysis": 839.5544081135001,
+            "farm": 3072.1399594317736,
+            "civic": 3365.7,
+            "excavation": 984.895752383829,
+            "printing": 371.70364640984496,
+            "shed": 686.4006012063254,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 560.9499999999758
+        },
+        {
+          "sol": 24,
+          "hours": 24.650000000011232,
+          "population": 6,
+          "stocks": {
+            "o2": 127.51130953345026,
+            "wa": 105,
+            "fo": 333.0059330628434,
+            "ma": 3.9286128805789264,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 4975.223382605905,
+          "stagedFeed": 3156.7144016218476,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273503002,
+            "habitat": 345.10000000008495,
+            "recovery": 2.905960356389272,
+            "icePump": 13.078716620684247,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 42.94876443201224,
+            "printing": 18.542504032025363,
+            "shed": 26.508731535962397,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 17568,
+            "solar": 271.1693378293249,
+            "habitat": 8198.400000000845,
+            "recovery": 73.54271805273437,
+            "icePump": 371.49397456550423,
+            "electrolysis": 876.4472081134866,
+            "farm": 3207.139959431753,
+            "civic": 3513.6,
+            "excavation": 1027.8445168158412,
+            "printing": 390.2461504418703,
+            "shed": 712.9093327422878,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 585.5999999999871
+        },
+        {
+          "sol": 25,
+          "hours": 24.650000000011232,
+          "population": 6,
+          "stocks": {
+            "o2": 128.6201095334495,
+            "wa": 105,
+            "fo": 334.58093306283735,
+            "ma": 2.9837728356126907,
+            "kn": 4.263198967891551
+          },
+          "stagedIce": 4967.545045691979,
+          "stagedFeed": 3151.3144016218107,
+          "elapsedKWh": {
+            "reactor": 739.5,
+            "solar": 11.298908273503002,
+            "habitat": 345.0999999998203,
+            "recovery": 2.9089655172411994,
+            "icePump": 13.053172753442823,
+            "electrolysis": 36.89279999998644,
+            "farm": 134.99999999997954,
+            "civic": 147.9000000000001,
+            "excavation": 43.90717950708449,
+            "printing": 17.839032700038047,
+            "shed": 27.253787792877006,
+            "critical": 0
+          },
+          "counters": {
+            "reactor": 18307.5,
+            "solar": 282.4682461028279,
+            "habitat": 8543.500000000666,
+            "recovery": 76.45168356997557,
+            "icePump": 384.54714731894705,
+            "electrolysis": 913.340008113473,
+            "farm": 3342.1399594317327,
+            "civic": 3661.5,
+            "excavation": 1071.7516963229257,
+            "printing": 408.0851831419084,
+            "shed": 740.1631205351648,
+            "critical": 0
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "shortageTotalsKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          },
+          "totalHours": 610.2499999999983
+        }
+      ],
+      "last": {
+        "loadKWh": {
+          "habitat": 0.9333333333333333,
+          "recovery": 0.009827586206896551,
+          "ice": 0.01864098620689656,
+          "oxygen": 0.09977768762677484,
+          "farm": 0.3651115618661257,
+          "civic": 0.4,
+          "excavation": 0,
+          "printing": 0
+        },
+        "grid": 3,
+        "trains": 2,
+        "hours": 0.06666666666666667,
+        "unmet": {
+          "wa": 0,
+          "o2": 0,
+          "fo": 0
+        },
+        "critical": true,
+        "civicShortKWh": 0,
+        "solarKW": 0,
+        "reactorKW": 30,
+        "criticalShortKWh": 0,
+        "maintenancePower": 1
+      },
+      "gridState": "restricted",
+      "faults": {
+        "dust": null,
+        "power": null,
+        "process": null
+      },
+      "crack": null,
+      "isolation": false,
+      "delayMin": 24,
+      "cargo": null,
+      "earthCargoUsed": 0,
+      "bio": {
+        "running": false,
+        "production": 1,
+        "baseline": 1,
+        "belowThreshold": 0,
+        "lastSample": null,
+        "alertAt": null,
+        "authority": "Bio-Controller",
+        "safetyCredit": 0
+      },
+      "zone": {
+        "cleanRoute": true,
+        "contaminated": false,
+        "last": null
+      }
+    },
+    "power": {
+      "startMinute": 360,
+      "days": [
+        {
+          "sol": 24,
+          "minutes": 1479,
+          "slots": [
+            {
+              "from": 0,
+              "to": 60,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11689139087221097,
+                "ice": 0.5390552120689657,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 60,
+              "to": 120,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 120,
+              "to": 180,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 180,
+              "to": 240,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 240,
+              "to": 300,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 300,
+              "to": 360,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 360,
+              "to": 420,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.12841037044643253,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 420,
+              "to": 480,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.4801638189820212,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 480,
+              "to": 540,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.8059093440246157,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 540,
+              "to": 600,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.0795762580126713,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 6.904276327432312,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.29572367256768867
+            },
+            {
+              "from": 600,
+              "to": 660,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.2834799505396304,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.661991932284053,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.3380080677159462
+            },
+            {
+              "from": 660,
+              "to": 720,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.4044439754277314,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.782955957172156,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.2170440428278452
+            },
+            {
+              "from": 720,
+              "to": 780,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.434651524929989,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.813163506674412,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.18683649332558686
+            },
+            {
+              "from": 780,
+              "to": 840,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.3721505591139926,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0.7863767084494815,
+                "printing": 9.286501816979403
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 1.9271214745711143
+            },
+            {
+              "from": 840,
+              "to": 900,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.2209799484971262,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 3.599491930241551
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 8.400508069758448
+            },
+            {
+              "from": 900,
+              "to": 960,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.9909084784788442,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 3.3694204602232705
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 8.630579539776729
+            },
+            {
+              "from": 960,
+              "to": 1020,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.6968035813462489,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 2.2870898245810207
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 6.512910175418979
+            },
+            {
+              "from": 1020,
+              "to": 1080,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.35767058897763093,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1080,
+              "to": 1140,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.04375987472574012,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1140,
+              "to": 1200,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1200,
+              "to": 1260,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1260,
+              "to": 1320,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1320,
+              "to": 1380,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1380,
+              "to": 1440,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275863,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016222,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1440,
+              "to": 1479,
+              "minutes": 39,
+              "reactorKWh": 19.5,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 9.099999999999998,
+                "recovery": 0.0766551724137931,
+                "ice": 0.34464185689655186,
+                "oxygen": 0.9728324543610545,
+                "farm": 3.5598377281947258,
+                "civic": 3.9,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            }
+          ]
+        },
+        {
+          "sol": 25,
+          "minutes": 1479,
+          "slots": [
+            {
+              "from": 0,
+              "to": 60,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 60,
+              "to": 120,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 120,
+              "to": 180,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 180,
+              "to": 240,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 240,
+              "to": 300,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 300,
+              "to": 360,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 360,
+              "to": 420,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.12823675621517205,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 420,
+              "to": 480,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.48018135858584476,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 480,
+              "to": 540,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.8059386165067457,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 540,
+              "to": 600,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.079615371758099,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 7.666039825711055,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.33396017428894487
+            },
+            {
+              "from": 600,
+              "to": 660,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.283526377981762,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.662038359726186,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.33796164027381437
+            },
+            {
+              "from": 660,
+              "to": 720,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.4044947163820936,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.783006698126517,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.21699330187348265
+            },
+            {
+              "from": 720,
+              "to": 780,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.4347033004689376,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 11.813215282213362,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0.18678471778663752
+            },
+            {
+              "from": 780,
+              "to": 840,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.3722000234540663,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0.9828793413076076,
+                "printing": 8.533142546016792
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 2.4839781126756
+            },
+            {
+              "from": 840,
+              "to": 900,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 1.221023905206682,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 3.599535886951107
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 8.400464113048892
+            },
+            {
+              "from": 900,
+              "to": 960,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.9909440870344453,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 3.3694560687788706
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 8.630543931221128
+            },
+            {
+              "from": 960,
+              "to": 1020,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.6968285406899273,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 2.3368981982915313
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 6.663101801708468
+            },
+            {
+              "from": 1020,
+              "to": 1080,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.35768328621339407,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1080,
+              "to": 1140,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0.04353193300550478,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1140,
+              "to": 1200,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1200,
+              "to": 1260,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1260,
+              "to": 1320,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1320,
+              "to": 1380,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1380,
+              "to": 1440,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999995,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793105,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 1440,
+              "to": 1479,
+              "minutes": 39,
+              "reactorKWh": 19.5,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 9.099999999999998,
+                "recovery": 0.07862068965517242,
+                "ice": 0.3279349603448277,
+                "oxygen": 0.9728324543610546,
+                "farm": 3.5598377281947258,
+                "civic": 3.9,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            }
+          ]
+        },
+        {
+          "sol": 26,
+          "minutes": 360,
+          "slots": [
+            {
+              "from": 0,
+              "to": 60,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11596551724137932,
+                "ice": 0.5469251379310346,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 60,
+              "to": 120,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793106,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 120,
+              "to": 180,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793106,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 180,
+              "to": 240,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793106,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 240,
+              "to": 300,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11793103448275864,
+                "ice": 0.5302182413793106,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            },
+            {
+              "from": 300,
+              "to": 360,
+              "minutes": 60,
+              "reactorKWh": 30,
+              "solarKWh": 0,
+              "loadKWh": {
+                "habitat": 13.999999999999996,
+                "recovery": 0.11989655172413796,
+                "ice": 0.5135113448275864,
+                "oxygen": 1.4966653144016224,
+                "farm": 5.476673427991886,
+                "civic": 6,
+                "excavation": 0,
+                "printing": 0
+              },
+              "criticalShortKWh": 0,
+              "civicShortKWh": 0
+            }
+          ]
+        }
+      ],
+      "byReactorCount": {
+        "3": {
+          "minutes": 36975,
+          "criticalShortKWh": 0,
+          "civicShortKWh": 740.1631205351648,
+          "loadKWh": {
+            "habitat": 8627.500000000622,
+            "recovery": 77.15926977687208,
+            "ice": 387.72845676722164,
+            "oxygen": 922.3199999998794,
+            "farm": 3374.9999999996794,
+            "civic": 3697.5,
+            "excavation": 1071.7516963229257,
+            "printing": 408.0851831419084
+          },
+          "unmetKg": {
+            "wa": 0,
+            "o2": 0,
+            "fo": 0
+          }
+        }
+      }
+    },
+    "logistics": [
+      {
+        "sol": 1,
+        "simMin": 1021,
+        "type": "role_change",
+        "id": 3,
+        "from": "med",
+        "to": "lab"
+      },
+      {
+        "sol": 1,
+        "simMin": 1479,
+        "type": "power_day",
+        "demand": 609.847929025252,
+        "unserved": 36.01840348827777,
+        "valid": false,
+        "deficit": 0.059061286878267574
+      },
+      {
+        "sol": 2,
+        "simMin": 1479,
+        "type": "supply_day",
+        "stock": {
+          "o2": 102.00890953346799,
+          "wa": 73.34610547667225,
+          "fo": 302.180933062885
+        },
+        "netLoss": {
+          "o2": 0,
+          "wa": 0,
+          "fo": 0
+        },
+        "deficits": []
+      },
+      {
+        "sol": 2,
+        "simMin": 2321,
+        "type": "role_change",
+        "id": 5,
+        "from": "gov",
+        "to": "lab"
+      },
+      {
+        "sol": 2,
+        "simMin": 2958,
+        "type": "power_day",
+        "demand": 777.3549643061881,
+        "unserved": 33.74274868135856,
+        "valid": false,
+        "deficit": 0.04340713088707802
+      },
+      {
+        "sol": 3,
+        "simMin": 2958,
+        "type": "supply_day",
+        "stock": {
+          "o2": 103.11770953346722,
+          "wa": 77.3061054766707,
+          "fo": 303.0809330628911
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": -3.9599999999984448,
+          "fo": -0.9000000000061164
+        },
+        "deficits": []
+      },
+      {
+        "sol": 3,
+        "simMin": 4437,
+        "type": "power_day",
+        "demand": 777.3561301210968,
+        "unserved": 33.74424378224315,
+        "valid": false,
+        "deficit": 0.04340898910385702
+      },
+      {
+        "sol": 4,
+        "simMin": 4437,
+        "type": "supply_day",
+        "stock": {
+          "o2": 104.22650953346646,
+          "wa": 81.26610547666913,
+          "fo": 303.9809330628973
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": -3.9599999999984306,
+          "fo": -0.9000000000061732
+        },
+        "deficits": []
+      },
+      {
+        "sol": 4,
+        "simMin": 5916,
+        "type": "power_day",
+        "demand": 776.3561301210968,
+        "unserved": 32.96919608971492,
+        "valid": false,
+        "deficit": 0.04246658821972894
+      },
+      {
+        "sol": 5,
+        "simMin": 5916,
+        "type": "supply_day",
+        "stock": {
+          "o2": 105.33530953346568,
+          "wa": 85.22610547666756,
+          "fo": 304.8809330629034
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": -3.9599999999984306,
+          "fo": -0.9000000000061164
+        },
+        "deficits": []
+      },
+      {
+        "sol": 5,
+        "simMin": 7395,
+        "type": "power_day",
+        "demand": 777.3268368508128,
+        "unserved": 33.73952110930707,
+        "valid": false,
+        "deficit": 0.04340454942479038
+      },
+      {
+        "sol": 6,
+        "simMin": 7395,
+        "type": "supply_day",
+        "stock": {
+          "o2": 106.4441095334649,
+          "wa": 89.18610547666599,
+          "fo": 305.7809330629095
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": -3.9599999999984306,
+          "fo": -0.9000000000061164
+        },
+        "deficits": []
+      },
+      {
+        "sol": 6,
+        "simMin": 8874,
+        "type": "power_day",
+        "demand": 777.3268368508128,
+        "unserved": 33.74103680311311,
+        "valid": false,
+        "deficit": 0.043406499304473135
+      },
+      {
+        "sol": 7,
+        "simMin": 8874,
+        "type": "supply_day",
+        "stock": {
+          "o2": 107.55290953346413,
+          "wa": 93.14610547666442,
+          "fo": 306.6809330629157
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": -3.9599999999984306,
+          "fo": -0.9000000000061732
+        },
+        "deficits": []
+      },
+      {
+        "sol": 7,
+        "simMin": 10353,
+        "type": "power_day",
+        "demand": 777.3549643061881,
+        "unserved": 33.74274868135856,
+        "valid": false,
+        "deficit": 0.04340713088707802
+      },
+      {
+        "sol": 8,
+        "simMin": 10353,
+        "type": "supply_day",
+        "stock": {
+          "o2": 108.66170953346337,
+          "wa": 97.10610547666286,
+          "fo": 307.5809330629218
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": -3.9599999999984448,
+          "fo": -0.9000000000061164
+        },
+        "deficits": []
+      },
+      {
+        "sol": 8,
+        "simMin": 11832,
+        "type": "power_day",
+        "demand": 777.3561301210968,
+        "unserved": 33.74424378224315,
+        "valid": false,
+        "deficit": 0.04340898910385702
+      },
+      {
+        "sol": 9,
+        "simMin": 11832,
+        "type": "supply_day",
+        "stock": {
+          "o2": 109.7705095334626,
+          "wa": 101.06610547666129,
+          "fo": 308.480933062928
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": -3.9599999999984306,
+          "fo": -0.9000000000061732
+        },
+        "deficits": []
+      },
+      {
+        "sol": 9,
+        "simMin": 13311,
+        "type": "power_day",
+        "demand": 776.3117508107753,
+        "unserved": 32.96919608971492,
+        "valid": false,
+        "deficit": 0.04246901590151391
+      },
+      {
+        "sol": 10,
+        "simMin": 13311,
+        "type": "supply_day",
+        "stock": {
+          "o2": 110.87930953346182,
+          "wa": 105,
+          "fo": 309.3809330629341
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": -3.933894523338708,
+          "fo": -0.9000000000061164
+        },
+        "deficits": []
+      },
+      {
+        "sol": 10,
+        "simMin": 14790,
+        "type": "power_day",
+        "demand": 769.841931171295,
+        "unserved": 29.151736089041908,
+        "valid": false,
+        "deficit": 0.03786717104989109
+      },
+      {
+        "sol": 11,
+        "simMin": 14790,
+        "type": "supply_day",
+        "stock": {
+          "o2": 111.98810953346104,
+          "wa": 105,
+          "fo": 310.95593306292807
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 11,
+        "simMin": 16269,
+        "type": "power_day",
+        "demand": 769.8610290480699,
+        "unserved": 27.255303486683033,
+        "valid": false,
+        "deficit": 0.035402887609967876
+      },
+      {
+        "sol": 12,
+        "simMin": 16269,
+        "type": "supply_day",
+        "stock": {
+          "o2": 113.09690953346028,
+          "wa": 105,
+          "fo": 312.53093306292203
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 12,
+        "simMin": 16791,
+        "type": "role_change",
+        "id": 4,
+        "from": "isru",
+        "to": "fab"
+      },
+      {
+        "sol": 12,
+        "simMin": 16811,
+        "type": "role_change",
+        "id": 3,
+        "from": "lab",
+        "to": "fab"
+      },
+      {
+        "sol": 12,
+        "simMin": 16966,
+        "type": "role_change",
+        "id": 2,
+        "from": "isru",
+        "to": "fab"
+      },
+      {
+        "sol": 12,
+        "simMin": 17261,
+        "type": "role_change",
+        "id": 5,
+        "from": "lab",
+        "to": "fab"
+      },
+      {
+        "sol": 12,
+        "simMin": 17748,
+        "type": "power_day",
+        "demand": 769.8774769770758,
+        "unserved": 27.257015364928485,
+        "valid": false,
+        "deficit": 0.03540435482273512
+      },
+      {
+        "sol": 13,
+        "simMin": 17748,
+        "type": "supply_day",
+        "stock": {
+          "o2": 114.20570953345951,
+          "wa": 105,
+          "fo": 314.10593306291594
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939064
+        },
+        "deficits": []
+      },
+      {
+        "sol": 13,
+        "simMin": 19227,
+        "type": "power_day",
+        "demand": 769.877476977076,
+        "unserved": 27.25851046581307,
+        "valid": false,
+        "deficit": 0.03540629682120799
+      },
+      {
+        "sol": 14,
+        "simMin": 19227,
+        "type": "supply_day",
+        "stock": {
+          "o2": 115.31450953345875,
+          "wa": 105,
+          "fo": 315.6809330629099
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 14,
+        "simMin": 20706,
+        "type": "power_day",
+        "demand": 768.8774769770758,
+        "unserved": 26.508731535962337,
+        "valid": false,
+        "deficit": 0.034477185676168136
+      },
+      {
+        "sol": 15,
+        "simMin": 20706,
+        "type": "supply_day",
+        "stock": {
+          "o2": 116.42330953345797,
+          "wa": 105,
+          "fo": 317.25593306290386
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 15,
+        "simMin": 22185,
+        "type": "power_day",
+        "demand": 769.8549382706864,
+        "unserved": 27.25378779287697,
+        "valid": false,
+        "deficit": 0.03540119889871298
+      },
+      {
+        "sol": 16,
+        "simMin": 22185,
+        "type": "supply_day",
+        "stock": {
+          "o2": 117.53210953345719,
+          "wa": 105,
+          "fo": 318.8309330628978
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 16,
+        "simMin": 23664,
+        "type": "power_day",
+        "demand": 769.8610290480699,
+        "unserved": 27.255303486683033,
+        "valid": false,
+        "deficit": 0.035402887609967876
+      },
+      {
+        "sol": 17,
+        "simMin": 23664,
+        "type": "supply_day",
+        "stock": {
+          "o2": 118.64090953345642,
+          "wa": 105,
+          "fo": 320.4059330628918
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 17,
+        "simMin": 25143,
+        "type": "power_day",
+        "demand": 769.8774769770758,
+        "unserved": 27.257015364928485,
+        "valid": false,
+        "deficit": 0.03540435482273512
+      },
+      {
+        "sol": 18,
+        "simMin": 25143,
+        "type": "supply_day",
+        "stock": {
+          "o2": 119.74970953345566,
+          "wa": 105,
+          "fo": 321.9809330628857
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939064
+        },
+        "deficits": []
+      },
+      {
+        "sol": 18,
+        "simMin": 26622,
+        "type": "power_day",
+        "demand": 769.877476977076,
+        "unserved": 27.25851046581307,
+        "valid": false,
+        "deficit": 0.03540629682120799
+      },
+      {
+        "sol": 19,
+        "simMin": 26622,
+        "type": "supply_day",
+        "stock": {
+          "o2": 120.85850953345489,
+          "wa": 105,
+          "fo": 323.55593306287966
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 19,
+        "simMin": 28101,
+        "type": "power_day",
+        "demand": 768.8774769770758,
+        "unserved": 26.508731535962337,
+        "valid": false,
+        "deficit": 0.034477185676168136
+      },
+      {
+        "sol": 20,
+        "simMin": 28101,
+        "type": "supply_day",
+        "stock": {
+          "o2": 121.96730953345411,
+          "wa": 105,
+          "fo": 325.1309330628736
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 20,
+        "simMin": 29580,
+        "type": "power_day",
+        "demand": 769.8549382706864,
+        "unserved": 27.25378779287697,
+        "valid": false,
+        "deficit": 0.03540119889871298
+      },
+      {
+        "sol": 21,
+        "simMin": 29580,
+        "type": "supply_day",
+        "stock": {
+          "o2": 123.07610953345333,
+          "wa": 105,
+          "fo": 326.7059330628676
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 21,
+        "simMin": 31059,
+        "type": "power_day",
+        "demand": 769.8610290480699,
+        "unserved": 27.255303486683033,
+        "valid": false,
+        "deficit": 0.035402887609967876
+      },
+      {
+        "sol": 22,
+        "simMin": 31059,
+        "type": "supply_day",
+        "stock": {
+          "o2": 124.18490953345257,
+          "wa": 105,
+          "fo": 328.28093306286155
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 22,
+        "simMin": 32538,
+        "type": "power_day",
+        "demand": 769.8774769770758,
+        "unserved": 27.257015364928485,
+        "valid": false,
+        "deficit": 0.03540435482273512
+      },
+      {
+        "sol": 23,
+        "simMin": 32538,
+        "type": "supply_day",
+        "stock": {
+          "o2": 125.2937095334518,
+          "wa": 105,
+          "fo": 329.85593306285546
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939064
+        },
+        "deficits": []
+      },
+      {
+        "sol": 23,
+        "simMin": 34017,
+        "type": "power_day",
+        "demand": 769.877476977076,
+        "unserved": 27.25851046581307,
+        "valid": false,
+        "deficit": 0.03540629682120799
+      },
+      {
+        "sol": 24,
+        "simMin": 34017,
+        "type": "supply_day",
+        "stock": {
+          "o2": 126.40250953345104,
+          "wa": 105,
+          "fo": 331.4309330628494
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 24,
+        "simMin": 35496,
+        "type": "power_day",
+        "demand": 768.8774769770758,
+        "unserved": 26.508731535962337,
+        "valid": false,
+        "deficit": 0.034477185676168136
+      },
+      {
+        "sol": 25,
+        "simMin": 35496,
+        "type": "supply_day",
+        "stock": {
+          "o2": 127.51130953345026,
+          "wa": 105,
+          "fo": 333.0059330628434
+        },
+        "netLoss": {
+          "o2": -1.1087999999992206,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      },
+      {
+        "sol": 25,
+        "simMin": 36975,
+        "type": "power_day",
+        "demand": 769.8549382706864,
+        "unserved": 27.25378779287697,
+        "valid": false,
+        "deficit": 0.03540119889871298
+      },
+      {
+        "sol": 26,
+        "simMin": 36975,
+        "type": "supply_day",
+        "stock": {
+          "o2": 128.6201095334495,
+          "wa": 105,
+          "fo": 334.58093306283735
+        },
+        "netLoss": {
+          "o2": -1.1087999999992348,
+          "wa": 0,
+          "fo": -1.5749999999939632
+        },
+        "deficits": []
+      }
+    ],
+    "flight": null,
+    "radiation": [
+      {
+        "allow": false,
+        "reason": "transport_evidence_missing",
+        "geometry": {
+          "id": "regolith",
+          "coverM": 3,
+          "densityKgM3": 1600,
+          "columnGcm2": 480
+        },
+        "gcrMin": null,
+        "gcrMax": null,
+        "sep": null,
+        "neutron": null
+      },
+      {
+        "allow": false,
+        "reason": "transport_evidence_missing",
+        "geometry": {
+          "id": "basalt-tube",
+          "coverM": 5,
+          "densityKgM3": 2850,
+          "columnGcm2": 1425
+        },
+        "gcrMin": null,
+        "gcrMax": null,
+        "sep": null,
+        "neutron": null
+      }
+    ],
+    "inputs": {
+      "need": {
+        "o2": 0.84,
+        "wa": 3,
+        "fo": 0.75
+      },
+      "energy": {
+        "ice": 1.7,
+        "recovery": 0.2,
+        "o2": 6,
+        "fo": 25
+      }
+    },
+    "solarExtraKW": 0,
+    "policy": {
+      "solarBlock": "Baukosten plus 30 kg Wartungsreserve fehlen",
+      "solarDuoCount": 0
+    },
+    "layout": [
+      {
+        "id": "hab",
+        "x": 34,
+        "y": 18,
+        "w": 12,
+        "h": 9
+      },
+      {
+        "id": "gh",
+        "x": 8,
+        "y": 6,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "isru",
+        "x": 58,
+        "y": 6,
+        "w": 13,
+        "h": 8
+      },
+      {
+        "id": "sol",
+        "x": 8,
+        "y": 30,
+        "w": 16,
+        "h": 9
+      },
+      {
+        "id": "fab",
+        "x": 56,
+        "y": 31,
+        "w": 14,
+        "h": 8
+      },
+      {
+        "id": "lab",
+        "x": 34,
+        "y": 5,
+        "w": 12,
+        "h": 7
+      },
+      {
+        "id": "med",
+        "x": 20,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "gov",
+        "x": 52,
+        "y": 19,
+        "w": 8,
+        "h": 7
+      },
+      {
+        "id": "pad",
+        "x": 34,
+        "y": 33,
+        "w": 12,
+        "h": 8
+      }
+    ]
+  }
+}

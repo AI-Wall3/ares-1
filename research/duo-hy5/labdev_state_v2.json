@@ -1,0 +1,685 @@
+{
+ "v": 2,
+ "sol": 3,
+ "seed": 2027,
+ "tokenVersion": "warm-colonial-1",
+ "worldHash": "588f0a86",
+ "map": {
+  "w": 88,
+  "h": 47
+ },
+ "active": [
+  {
+   "id": "postbox1",
+   "version": 1,
+   "activatedSol": 2,
+   "hash": "347f953d",
+   "draw": [],
+   "snapshot": {
+    "map": {
+     "w": 80,
+     "h": 45
+    },
+    "theme": {
+     "palette": "warm-colonial",
+     "terrain": "#6b4430",
+     "road": "#b79a78",
+     "label": "#2a1e16",
+     "font": "bold 10px sans-serif"
+    },
+    "modules": [
+     {
+      "id": "hab",
+      "n": "Habitat",
+      "x": 34,
+      "y": 18,
+      "w": 12,
+      "h": 9,
+      "c": "#b98a62",
+      "label": 1,
+      "soul": {
+       "traffic": 3258.056194893721,
+       "dwell": 3009.2671721237625,
+       "talk": 1211.616094265747,
+       "sleep": 2904.9917832388437,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "gh",
+      "n": "Gewächshaus",
+      "x": 8,
+      "y": 6,
+      "w": 14,
+      "h": 8,
+      "c": "#8fa86b",
+      "label": 1,
+      "soul": {
+       "traffic": 540.7036692682475,
+       "dwell": 226.7552074300856,
+       "talk": 21.380378666772884,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "isru",
+      "n": "ISRU-Anlage",
+      "x": 58,
+      "y": 6,
+      "w": 13,
+      "h": 8,
+      "c": "#9baec4",
+      "label": 1,
+      "soul": {
+       "traffic": 755.154270554234,
+       "dwell": 307.6788803976068,
+       "talk": 42.497730166036234,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "sol",
+      "n": "Solarfeld",
+      "x": 8,
+      "y": 30,
+      "w": 16,
+      "h": 9,
+      "c": "#d9a441",
+      "label": 1,
+      "soul": {
+       "traffic": 218.3889546587193,
+       "dwell": 113.57157942444917,
+       "talk": 1.6606043146526968,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "fab",
+      "n": "Fabrik",
+      "x": 56,
+      "y": 31,
+      "w": 14,
+      "h": 8,
+      "c": "#c4774c",
+      "label": 1,
+      "soul": {
+       "traffic": 648.6982963838028,
+       "dwell": 479.5886453455729,
+       "talk": 54.47245954619211,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "lab",
+      "n": "Labor",
+      "x": 34,
+      "y": 5,
+      "w": 12,
+      "h": 7,
+      "c": "#a98ba6",
+      "label": 1,
+      "soul": {
+       "traffic": 673.1235778011779,
+       "dwell": 321.9049847307008,
+       "talk": 67.8660742416139,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "med",
+      "n": "Klinik",
+      "x": 20,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#c88c80",
+      "label": 1,
+      "soul": {
+       "traffic": 288.2050949443064,
+       "dwell": 289.0143989691612,
+       "talk": 69.30201423371788,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "gov",
+      "n": "Rat",
+      "x": 52,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#e8a33d",
+      "label": 1,
+      "soul": {
+       "traffic": 295.29945323608064,
+       "dwell": 171.45646143788156,
+       "talk": 3.224840135323393,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "pad",
+      "n": "Landepad",
+      "x": 34,
+      "y": 33,
+      "w": 12,
+      "h": 8,
+      "c": "#cfc0ae",
+      "label": 1,
+      "soul": {
+       "traffic": 152.88850764272425,
+       "dwell": 108.17732019293422,
+       "talk": 10.617597762356064,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     }
+    ],
+    "roads": [
+     [
+      "hab",
+      "gh"
+     ],
+     [
+      "hab",
+      "isru"
+     ],
+     [
+      "hab",
+      "sol"
+     ],
+     [
+      "hab",
+      "fab"
+     ],
+     [
+      "hab",
+      "lab"
+     ],
+     [
+      "hab",
+      "med"
+     ],
+     [
+      "hab",
+      "gov"
+     ],
+     [
+      "hab",
+      "pad"
+     ]
+    ],
+    "networks": [],
+    "decor": [],
+    "zones": [],
+    "terrainPatches": [],
+    "assets": {
+     "buildings": {
+      "proc_house": {
+       "id": "proc_house",
+       "kind": "buildings",
+       "proc": "house",
+       "svg": null,
+       "w": 48,
+       "h": 48,
+       "colors": null,
+       "note": "prozedurales Haus",
+       "sol": 1
+      }
+     },
+     "props": {
+      "proc_tree": {
+       "id": "proc_tree",
+       "kind": "props",
+       "proc": "tree",
+       "svg": null,
+       "w": 32,
+       "h": 40,
+       "colors": null,
+       "note": "Baum",
+       "sol": 1
+      },
+      "proc_fence": {
+       "id": "proc_fence",
+       "kind": "props",
+       "proc": "fence",
+       "svg": null,
+       "w": 40,
+       "h": 16,
+       "colors": null,
+       "note": "Zaun",
+       "sol": 1
+      },
+      "proc_crop": {
+       "id": "proc_crop",
+       "kind": "props",
+       "proc": "crop",
+       "svg": null,
+       "w": 36,
+       "h": 36,
+       "colors": null,
+       "note": "Beet",
+       "sol": 1
+      },
+      "proc_rock": {
+       "id": "proc_rock",
+       "kind": "props",
+       "proc": "rock",
+       "svg": null,
+       "w": 20,
+       "h": 16,
+       "colors": null,
+       "note": "Fels",
+       "sol": 1
+      },
+      "proc_beacon": {
+       "id": "proc_beacon",
+       "kind": "props",
+       "proc": "beacon",
+       "svg": null,
+       "w": 16,
+       "h": 28,
+       "colors": null,
+       "note": "Bake",
+       "sol": 1
+      }
+     },
+     "tiles": {},
+     "styleGuide": {
+      "bg": "#12100e",
+      "panel": "#221d18",
+      "line": "#3a3128",
+      "text": "#f2e8dc",
+      "muted": "#b6a895",
+      "accent": "#e8a33d",
+      "warn": "#c86b3c",
+      "danger": "#c4553b",
+      "exe": "#8fa876",
+      "arc": "#7fa6c4",
+      "night": "#1c2033",
+      "draft": "#c9bca8",
+      "terrain": "#6b4430",
+      "road": "#b79a78",
+      "label": "#2a1e16"
+     }
+    },
+    "version": 1
+   }
+  },
+  {
+   "id": "postbox2",
+   "version": 1,
+   "activatedSol": 3,
+   "hash": "c2767282",
+   "draw": [],
+   "snapshot": {
+    "map": {
+     "w": 84,
+     "h": 45
+    },
+    "theme": {
+     "palette": "warm-colonial",
+     "terrain": "#6b4430",
+     "road": "#b6a895",
+     "label": "#2a1e16",
+     "font": "bold 10px sans-serif"
+    },
+    "modules": [
+     {
+      "id": "hab",
+      "n": "Habitat",
+      "x": 34,
+      "y": 18,
+      "w": 12,
+      "h": 9,
+      "c": "#b98a62",
+      "label": 1,
+      "soul": {
+       "traffic": 3560.170407632359,
+       "dwell": 3311.6363043790666,
+       "talk": 1452.4158845049442,
+       "sleep": 3146.1988641554594,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "gh",
+      "n": "Gewächshaus",
+      "x": 8,
+      "y": 6,
+      "w": 14,
+      "h": 8,
+      "c": "#9cb07a",
+      "label": 1,
+      "soul": {
+       "traffic": 544.8510811258036,
+       "dwell": 252.08724510626288,
+       "talk": 60.143326371325195,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "isru",
+      "n": "ISRU-Anlage",
+      "x": 58,
+      "y": 6,
+      "w": 13,
+      "h": 8,
+      "c": "#9baec4",
+      "label": 1,
+      "soul": {
+       "traffic": 740.1853837350213,
+       "dwell": 316.8140786017109,
+       "talk": 73.53426998345245,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "sol",
+      "n": "Solarfeld",
+      "x": 8,
+      "y": 30,
+      "w": 16,
+      "h": 9,
+      "c": "#e8a33d",
+      "label": 1,
+      "soul": {
+       "traffic": 218.83998970732503,
+       "dwell": 98.91377689722609,
+       "talk": 16.892339739630625,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "fab",
+      "n": "Fabrik",
+      "x": 56,
+      "y": 31,
+      "w": 14,
+      "h": 8,
+      "c": "#c4774c",
+      "label": 1,
+      "soul": {
+       "traffic": 593.7279983362348,
+       "dwell": 339.66923072051964,
+       "talk": 73.90959559678163,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "lab",
+      "n": "Labor",
+      "x": 34,
+      "y": 5,
+      "w": 12,
+      "h": 7,
+      "c": "#a98ba6",
+      "label": 1,
+      "soul": {
+       "traffic": 803.0404195037686,
+       "dwell": 330.9686535779397,
+       "talk": 83.9796248795235,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "med",
+      "n": "Klinik",
+      "x": 20,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#c88c80",
+      "label": 1,
+      "soul": {
+       "traffic": 210.79870547383123,
+       "dwell": 105.1926225386948,
+       "talk": 11.35348940557131,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "gov",
+      "n": "Rat",
+      "x": 52,
+      "y": 19,
+      "w": 8,
+      "h": 7,
+      "c": "#e8a33d",
+      "label": 1,
+      "soul": {
+       "traffic": 282.5295503046817,
+       "dwell": 167.08647252936748,
+       "talk": 36.652572088124174,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     },
+     {
+      "id": "pad",
+      "n": "Landepad",
+      "x": 34,
+      "y": 33,
+      "w": 12,
+      "h": 8,
+      "c": "#cfc0ae",
+      "label": 1,
+      "soul": {
+       "traffic": 112.14795451903372,
+       "dwell": 56.32612489487229,
+       "talk": 2.723711966112536,
+       "sleep": 0,
+       "last": 2,
+       "label": "belebter Funktionsort"
+      }
+     }
+    ],
+    "roads": [
+     [
+      "hab",
+      "gh"
+     ],
+     [
+      "hab",
+      "isru"
+     ],
+     [
+      "hab",
+      "sol"
+     ],
+     [
+      "hab",
+      "fab"
+     ],
+     [
+      "hab",
+      "lab"
+     ],
+     [
+      "hab",
+      "med"
+     ],
+     [
+      "hab",
+      "gov"
+     ],
+     [
+      "hab",
+      "pad"
+     ]
+    ],
+    "networks": [],
+    "decor": [
+     {
+      "type": "crater",
+      "x": 32,
+      "y": 40,
+      "r": 2,
+      "c": "#8fb8c4"
+     }
+    ],
+    "zones": [
+     {
+      "id": "PB1",
+      "n": "Grünbezirk",
+      "x": 72,
+      "y": 35,
+      "w": 10,
+      "h": 8,
+      "c": "#e8a33d",
+      "kind": "district"
+     }
+    ],
+    "terrainPatches": [],
+    "assets": {
+     "buildings": {
+      "proc_house": {
+       "id": "proc_house",
+       "kind": "buildings",
+       "proc": "house",
+       "svg": null,
+       "w": 48,
+       "h": 48,
+       "colors": null,
+       "note": "prozedurales Haus",
+       "sol": 1
+      }
+     },
+     "props": {
+      "proc_tree": {
+       "id": "proc_tree",
+       "kind": "props",
+       "proc": "tree",
+       "svg": null,
+       "w": 32,
+       "h": 40,
+       "colors": null,
+       "note": "Baum",
+       "sol": 1
+      },
+      "proc_fence": {
+       "id": "proc_fence",
+       "kind": "props",
+       "proc": "fence",
+       "svg": null,
+       "w": 40,
+       "h": 16,
+       "colors": null,
+       "note": "Zaun",
+       "sol": 1
+      },
+      "proc_crop": {
+       "id": "proc_crop",
+       "kind": "props",
+       "proc": "crop",
+       "svg": null,
+       "w": 36,
+       "h": 36,
+       "colors": null,
+       "note": "Beet",
+       "sol": 1
+      },
+      "proc_rock": {
+       "id": "proc_rock",
+       "kind": "props",
+       "proc": "rock",
+       "svg": null,
+       "w": 20,
+       "h": 16,
+       "colors": null,
+       "note": "Fels",
+       "sol": 1
+      },
+      "proc_beacon": {
+       "id": "proc_beacon",
+       "kind": "props",
+       "proc": "beacon",
+       "svg": null,
+       "w": 16,
+       "h": 28,
+       "colors": null,
+       "note": "Bake",
+       "sol": 1
+      }
+     },
+     "tiles": {},
+     "styleGuide": {
+      "bg": "#12100e",
+      "panel": "#221d18",
+      "line": "#3a3128",
+      "text": "#f2e8dc",
+      "muted": "#b6a895",
+      "accent": "#e8a33d",
+      "warn": "#c86b3c",
+      "danger": "#c4553b",
+      "exe": "#8fa876",
+      "arc": "#7fa6c4",
+      "night": "#1c2033",
+      "draft": "#c9bca8",
+      "terrain": "#6b4430",
+      "road": "#b79a78",
+      "label": "#2a1e16"
+     }
+    },
+    "version": 2
+   }
+  }
+ ],
+ "history": [
+  {
+   "sol": 3,
+   "type": "deploy",
+   "id": "postbox2",
+   "version": 1,
+   "diff": 3,
+   "hash": "588f0a86",
+   "visual": 2
+  },
+  {
+   "sol": 2,
+   "type": "deploy",
+   "id": "postbox1",
+   "version": 1,
+   "diff": 1,
+   "hash": "5019e9cd",
+   "visual": 1
+  }
+ ],
+ "lessons": [
+  "CSI unter 20 oder über 150 gilt als kritisch; Schwellen sind hypothetisch und am Weltzustand zu prüfen.",
+  "Ressourcenabbau ist zeit- und populabhängig; statische Quoten greifen zu kurz.",
+  "Arbeitsteilung und Schichtbetrieb tragen die Versorgung; ohne Rollenwechsel entsteht Engpass.",
+  "Individuelle Kompensation dämpft Ungleichheit; Wirkung ist Hypothese, kein gemessener Fakt.",
+  "Die Kolonie ist ein geschlossenes System: O2, Wasser, Nahrung und Material gemeinsam bilanzieren."
+ ]
+}

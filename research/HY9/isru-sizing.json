@@ -1,0 +1,81 @@
+{
+  "status": "sizing assumptions, not flight hardware or simulation telemetry",
+  "loss_fractions": {
+    "hydrogen": 0.02,
+    "condensate": 0.05,
+    "methane": 0.01
+  },
+  "electrolyzer_kwh_per_kg_h2": 52.0,
+  "cases": {
+    "prepared_ice": {
+      "basis_kg_atmospheric_co2": 1.0,
+      "input_fresh_water_kg": 0.8930471550114286,
+      "internal_flows_kg": {
+        "water_to_electrolysis": 1.6708085220045437,
+        "sabatier_water": 0.8186961757822264,
+        "water_recaptured": 0.777761366993115,
+        "hydrogen_generated": 0.18697474217935942,
+        "hydrogen_consumed_in_reactor": 0.18323524733577223
+      },
+      "outputs_kg": {
+        "wastewater": 0.04093480878911138,
+        "unrecovered_hydrogen": 0.003739494843587182,
+        "oxygen_product": 1.4838337798251842,
+        "methane_product": 0.36089368083801043,
+        "methane_offgas": 0.0036453907155354587
+      },
+      "element_residual_kg": {
+        "H": -1.3877787807814457e-17,
+        "C": -5.551115123125783e-17,
+        "O": 2.220446049250313e-16
+      },
+      "carbon_from_and_returned_to_habitat_kg": 0.0,
+      "carbon_to_fuel_kg": 0.2701922334068032,
+      "carbon_to_offgas_kg": 0.0027292144788565974,
+      "electricity_kwh": {
+        "water_extraction_and_purification": 1.5181801635194285,
+        "electrolysis": 9.72268659332669,
+        "co2_capture_compression_and_reactor_auxiliaries": 1.2
+      },
+      "direct_water_kwh_per_kg": 1.7,
+      "total_kwh_per_batch": 12.44086675684612,
+      "total_kwh_quotient_per_kg_o2": 8.38427250140634,
+      "total_kwh_quotient_per_kg_ch4": 34.472387346760684
+    },
+    "extraction_sensitivity": {
+      "basis_kg_atmospheric_co2": 1.0,
+      "input_fresh_water_kg": 0.8930471550114286,
+      "internal_flows_kg": {
+        "water_to_electrolysis": 1.6708085220045437,
+        "sabatier_water": 0.8186961757822264,
+        "water_recaptured": 0.777761366993115,
+        "hydrogen_generated": 0.18697474217935942,
+        "hydrogen_consumed_in_reactor": 0.18323524733577223
+      },
+      "outputs_kg": {
+        "wastewater": 0.04093480878911138,
+        "unrecovered_hydrogen": 0.003739494843587182,
+        "oxygen_product": 1.4838337798251842,
+        "methane_product": 0.36089368083801043,
+        "methane_offgas": 0.0036453907155354587
+      },
+      "element_residual_kg": {
+        "H": -1.3877787807814457e-17,
+        "C": -5.551115123125783e-17,
+        "O": 2.220446049250313e-16
+      },
+      "carbon_from_and_returned_to_habitat_kg": 0.0,
+      "carbon_to_fuel_kg": 0.2701922334068032,
+      "carbon_to_offgas_kg": 0.0027292144788565974,
+      "electricity_kwh": {
+        "water_extraction_and_purification": 3.5721886200457145,
+        "electrolysis": 9.72268659332669,
+        "co2_capture_compression_and_reactor_auxiliaries": 1.2
+      },
+      "direct_water_kwh_per_kg": 4.0,
+      "total_kwh_per_batch": 14.494875213372405,
+      "total_kwh_quotient_per_kg_o2": 9.768530283142697,
+      "total_kwh_quotient_per_kg_ch4": 40.163837670182225
+    }
+  }
+}

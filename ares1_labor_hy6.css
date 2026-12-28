@@ -1,0 +1,42 @@
+
+:root{--bg:#12100e;--p:#221d18;--l:#3a3128;--t:#f2e8dc;--m:#b6a895;--a:#e8a33d;--r:#c86b3c;--danger:#c4553b;--exe:#8fa876;--arc:#7fa6c4;--night:#1c2033;--draft:#c9bca8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:13px Inter,system-ui,sans-serif}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--l)}
+h1{font-size:15px;margin:0;letter-spacing:.04em}h1 i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--a);margin-right:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+button,input{background:var(--p);color:var(--t);border:1px solid var(--l);border-radius:8px;padding:5px 10px;font:inherit}
+button{cursor:pointer}button.on,button.go{background:var(--a);color:#1a120a;font-weight:700;border-color:var(--a)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:10px;padding:10px;align-items:start}
+.col-main{display:grid;gap:8px;min-width:0}
+.col-right{max-height:calc(100vh - 108px);overflow:auto;position:sticky;top:8px;padding-right:2px;scrollbar-width:thin}
+@media(max-width:900px){main{grid-template-columns:1fr}.col-right{position:static;max-height:none}}
+.commgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:1100px){.commgrid{grid-template-columns:1fr}}
+.comm h4{margin:0 0 4px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--m)}
+.comm p{margin:2px 0;font-size:11px;color:var(--m);line-height:1.35}
+.comm b{color:var(--a)}
+#comm,#evlog{height:158px;overflow:auto;scrollbar-width:thin;padding-right:3px}
+details{margin-top:7px;border-top:1px solid var(--l);padding-top:5px}summary{cursor:pointer;color:var(--m);font-size:10px;text-transform:uppercase;letter-spacing:.08em;list-style:none}summary::before{content:"▸ "}details[open] summary::before{content:"▾ "}
+.card{background:var(--p);border:1px solid var(--l);border-radius:12px;padding:10px}
+canvas{display:block;border-radius:10px;background:#3a2a20;cursor:crosshair}#c{border-radius:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#c.panning{cursor:grabbing}
+.cvwrap{overflow:hidden;height:clamp(320px,57vh,740px);border:1px solid var(--l);border-radius:10px;background:#211714}
+.cvbar{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.row{display:flex;justify-content:space-between;gap:8px;margin:3px 0;color:var(--m)}
+.pb{height:6px;background:var(--l);border-radius:9px;overflow:hidden;margin-bottom:6px}.pb div{height:100%}
+#log{height:170px;overflow:auto;font-size:11.5px}#log p{margin:2px 0;color:var(--m)}#log b{color:var(--a)}
+h3{margin:0 0 6px;font-size:11px;letter-spacing:.1em;color:var(--m);text-transform:uppercase}
+#setup{position:fixed;inset:0;background:#12100eee;display:flex;align-items:safe center;justify-content:center;overflow:auto;z-index:9;padding:12px}
+#setup .card{max-width:520px;width:100%;display:grid;gap:10px}label{display:grid;gap:3px;color:var(--m)}
+.w{display:grid;gap:8px}.s{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+/* Sandbox²: warme Kolonial-Sim, gemeinsame Token mit dem Canvas-Renderer */
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:6px}.cyc i{height:5px;border-radius:3px;background:var(--l);transition:background .3s}.cyc i.on{background:var(--a)}.cyc i.on.night{background:var(--arc)}.cyc i.on.deploy{background:var(--exe)}
+.card.grain{background:repeating-linear-gradient(135deg,#221d18 0 7px,#251f1a 7px 8px)}
+#ldToast{position:fixed;right:14px;bottom:14px;z-index:12;max-width:330px;padding:9px 12px;border:1px solid var(--a);border-radius:10px;background:#221d18f2;color:var(--t);font:12px 'JetBrains Mono',ui-monospace,monospace;box-shadow:0 6px 24px #0008;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;pointer-events:none}
+#ldToast.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.cyc i,#ldToast{transition:none}}
+/* Welt-Persistenz: Restore-Hinweis im Startbildschirm */
+.restore{border:1px solid var(--a);border-radius:10px;padding:8px 10px;background:#2a2118;font-size:12px;line-height:1.5}
+.restore[hidden]{display:none}
+.restore .bar{margin-top:6px}

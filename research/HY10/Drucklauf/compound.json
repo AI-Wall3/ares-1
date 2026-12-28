@@ -1,0 +1,187 @@
+{
+  "provenance": {
+    "sourceRoot": "<projekt>",
+    "node": "v26.13.1",
+    "fixture": "Offline-DOM/VM aus HY10, tatsächliche UI-Handler und Simulationsschritte, Standard-Schrittweite bis 5 min",
+    "sha256": {
+      "ares1_hy10_catalogue.js": "aace80ee57a3ab96a5db9425476d665ac3c189eb3f2c21279611d235abd11cde",
+      "ares1_hy10_questions.js": "db97768807d194b6a6b56bc2e5c5f7d84ca54084009cd7b2c4ef10e3de949ff0",
+      "ares1_hy6_colony.js": "6cf095ec87a7ece48e4ae702aab3c819676a2ecbe7c4778fe89ef0655beb5af3",
+      "ares1_hy7_map.js": "a98d3540a54a75acb659ee8ce059181d2a66c6358c1644e43c4bfa60a1c036b9",
+      "ares1_hy9_mission.js": "7e96b80446ba9b1240957cbafad02769320344bd9b5d5573972713817f819ccb",
+      "ares1_labor_hy10.html": "c419709194403f12cfd61898bd9bf4f7dd7daee2e935f66afa17e2b010c39b32",
+      "ares1_labor_hy10.js": "98003d9ef4e8dabb5e962c8e90006b93bb42da272d410003e19419ea2a376a32",
+      "mars_asset_generator.js": "c9567cd9d876e50b1631395e935581fa279d5b738c29e37a70e908f3eb131aea",
+      "tests/test_ares1_hy10.cjs": "02f00fdba3900d56c47b0e45f2625c9565ef1421e2e04142fe6e0a5243c4de2f"
+    }
+  },
+  "elapsedMs": 3960,
+  "checkpoints": [
+    {
+      "sol": 3,
+      "simMin": 2959,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 11.303367139959589,
+        "wa": 38.72160243407556,
+        "fo": 10.092900608518887,
+        "ma": 33.016916835700385,
+        "kn": 0
+      },
+      "toolCoverage": 2,
+      "morale": 0.5769459709844759,
+      "power": "restricted",
+      "events": {
+        "role_change": 4,
+        "power_day": 2,
+        "supply_day": 2,
+        "emergency_ration": 1
+      },
+      "missionLog": 9,
+      "flight": null,
+      "cargo": null,
+      "solarBuilt": 0,
+      "isolation": true,
+      "crack": {
+        "id": 6,
+        "revision": 2,
+        "openedAt": 360,
+        "verifyAt": 366,
+        "delayMin": 24,
+        "phase": "await_earth",
+        "earthAt": 390
+      },
+      "rng": 973357875
+    },
+    {
+      "sol": 5,
+      "simMin": 5917,
+      "crew": 6,
+      "deceased": 0,
+      "stocks": {
+        "o2": 1.223367139959706,
+        "wa": 9.921602434075284,
+        "fo": 2.892900608518833,
+        "ma": 29.416916835701045,
+        "kn": 0
+      },
+      "toolCoverage": 2,
+      "morale": 0.5609401136196771,
+      "power": "restricted",
+      "events": {
+        "role_change": 4,
+        "power_day": 4,
+        "supply_day": 4,
+        "emergency_ration": 1
+      },
+      "missionLog": 10,
+      "flight": null,
+      "cargo": {
+        "reason": "emergency",
+        "key": "supplies-1",
+        "revision": 10,
+        "earthAt": 5940,
+        "issuedAt": null,
+        "returnAt": null
+      },
+      "solarBuilt": 0,
+      "isolation": true,
+      "crack": {
+        "id": 6,
+        "revision": 2,
+        "openedAt": 360,
+        "verifyAt": 366,
+        "delayMin": 24,
+        "phase": "await_earth",
+        "earthAt": 390
+      },
+      "rng": -1580959208
+    },
+    {
+      "sol": 6,
+      "simMin": 7637,
+      "crew": 0,
+      "deceased": 6,
+      "stocks": {
+        "o2": 0,
+        "wa": 0,
+        "fo": 0,
+        "ma": 27.323610547668974,
+        "kn": 0
+      },
+      "toolCoverage": 0,
+      "morale": null,
+      "power": "critical",
+      "events": {
+        "role_change": 8,
+        "power_day": 5,
+        "supply_day": 5,
+        "emergency_ration": 1
+      },
+      "missionLog": 11,
+      "flight": null,
+      "cargo": {
+        "reason": "emergency",
+        "key": "supplies-1",
+        "revision": 10,
+        "earthAt": 5940,
+        "issuedAt": null,
+        "returnAt": null
+      },
+      "solarBuilt": 0,
+      "isolation": true,
+      "crack": {
+        "id": 6,
+        "revision": 2,
+        "openedAt": 360,
+        "verifyAt": 366,
+        "delayMin": 24,
+        "phase": "await_earth",
+        "earthAt": 390
+      },
+      "rng": -426686865
+    }
+  ],
+  "missionTotals": {
+    "hours": 121.2833333333308,
+    "crewSols": 29.521298174441927,
+    "reactorKWh": 2425.6666666666697,
+    "solarKWh": 56.49344530084891,
+    "curtailedKWh": 757.5267786341813,
+    "batteryLossKWh": 2.6666666666666674,
+    "criticalShortKWh": 0,
+    "civicShortKWh": 1172.7000000000003,
+    "heatProxyHours": 0,
+    "ice": 0,
+    "waterRecovered": 0,
+    "greyDiscarded": 34.34999999999636,
+    "o2": 0,
+    "h2": 0,
+    "food": 0,
+    "waterToElectrolysis": 0,
+    "loadKWh": {
+      "habitat": 1697.9666666666974,
+      "recovery": 0,
+      "ice": 0,
+      "oxygen": 0,
+      "farm": 0,
+      "civic": 0,
+      "excavation": 0,
+      "printing": 0
+    },
+    "waterConsumed": 70.34999999999746,
+    "o2Consumed": 20.159999999999997,
+    "foodConsumed": 17.999999999999424,
+    "unmetKg": {
+      "wa": 6.824847870184318,
+      "o2": 4.637890466531167,
+      "fo": 1.2937119675460673
+    },
+    "maxEnergyResidualKWh": 5.294376048681215e-15,
+    "maxWaterResidualKg": 1.0096090630185017e-14,
+    "maxOxygenResidualKg": 7.71518265940685e-16,
+    "maxFoodResidualKg": 1.304512053934559e-15
+  },
+  "unappliedEarthCargo": 0
+}

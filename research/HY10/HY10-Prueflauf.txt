@@ -1,0 +1,34 @@
+ARES-1 HY10 · Prüfnachweis · 2. Dezember 2026
+
+Arbeitsverzeichnis
+<projekt>\research\HY10
+
+> & 'C:\Python315\python.exe' --version
+> & 'C:\Python315\python.exe' -B .\hy10_pruefen.py
+Python 3.15.2
+Katalog 78 Antworten (65 Originale, 13 Ergänzungen), 20 Näherungen, 20 FMEA-Einträge
+MOLA AP-1 Höhe -3921 m, max. Rastergefälle 0.787939 Grad
+MOLA AP-8 Höhe -3937 m, max. Rastergefälle 0.781733 Grad
+Geant4-Archiv 3 GCR-Referenzen mit 3 Modulationen und 580-MV-Neutronendosis reproduziert
+Energie 613.85559 kWh/Sol, N−1 25.65 kW netto, 2.55 kW Reserve nach Abwurf
+ISRU 256 Annahmenecken, H/O/C und Gesamtmasse geschlossen, vier Energiekennwerte reproduziert
+Duo-Team 20 Aktionen, 30720 Zustandskombinationen plus Bindungs-, Replay- und Grenztests
+Pilotdrift mit 5-Jahres-Szenarien, 7 lokale Rückkopplungspfade mit max. Kontraktionsschranke 0.95
+Dialogmetriken JS/KL/PSI, CUSUM-Grenzwert und Wiederholungstrace reproduziert
+HY10-Entwurfsreferenz: PASS
+Exit-Code 0
+
+> "PowerShell $($PSVersionTable.PSVersion)"
+> Test-Json -LiteralPath .\Rollenvertrag.json -SchemaFile .\Rollenvertrag.schema.json
+PowerShell 7.6.9
+True
+Exit-Code 0
+
+Python-Syntaxcheck beider Skripte mit compile() im Exec-Modus
+Syntax PASS hy10_mola.py
+Syntax PASS hy10_pruefen.py
+
+Die Entscheidungskombinationen gelten für das mitgeprüfte endliche Referenzmodell.
+Der Strahlungscheck reproduziert die publizierten Geant4-Archivwerte mit der HY9-Auswertung.
+Die geografischen Profile werden aus den gespeicherten PDS-Rasterzellen neu berechnet.
+Für die physische Abnahme gelten HY10-Spezifikation A9, E46 und E47.
