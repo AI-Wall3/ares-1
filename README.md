@@ -4,13 +4,17 @@ Browser-Simulation einer geschlossenen Mars-Kolonie mit autonomen Agenten, dazu 
 
 Aktueller Stand: **HY10** (Dezember 2026). Oberfläche und Dokumentation sind deutsch.
 
-**English:** ARES-1 is a browser simulation of a closed Mars colony with autonomous agents. It includes a standalone isometric building sprite generator for browser games: one JavaScript file, no dependencies, 31 building and path types, PNG export. Open `asset_preview.html` to try it. The rest of the documentation is in German.
+**English:** ARES-1 is a browser simulation of a closed Mars colony with autonomous agents. It includes a standalone isometric building sprite generator for browser games: one JavaScript file, no dependencies, 31 building and path types, PNG export. [Try it in your browser](https://ai-wall3.github.io/ares-1/asset_preview.html). The rest of the documentation is in German.
 
 ## Für Spieleentwickler: der Asset-Generator
 
-`mars_asset_generator.js` funktioniert ohne die Simulation. `asset_preview.html` öffnen, Gebäude einstellen, PNG laden. Einbau in ein eigenes Spiel: [docs/asset-generator.md](docs/asset-generator.md).
+[![Galerie des Asset-Generators mit Habitat, Gewächshaus, Solarfeld und weiteren Gebäuden](docs/images/asset-generator.png)](https://ai-wall3.github.io/ares-1/asset_preview.html)
+
+**[Galerie im Browser öffnen](https://ai-wall3.github.io/ares-1/asset_preview.html)**, Gebäude einstellen, PNG laden. `mars_asset_generator.js` funktioniert ohne die Simulation. Einbau in ein eigenes Spiel: [docs/asset-generator.md](docs/asset-generator.md).
 
 ## Simulation starten
+
+Zum Reinschauen: [Simulation im Browser](https://ai-wall3.github.io/ares-1/ares1_labor_hy10.html), ohne Sprachmodelle. Lokal:
 
 Voraussetzung ist Python 3.10 oder neuer. Der Code nutzt nur die Standardbibliothek.
 
